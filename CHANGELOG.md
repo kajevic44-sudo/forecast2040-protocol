@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.17, 29 November 2026
+
+Editorial alignment after the second review. The abstract labels the GARCH model as post hoc, so the pre-specified test and the post hoc test are distinguished at first mention. The note to Table 8 records that betas differ across firms, and that suppliers such as ElringKlinger and Valeo have different betas from the vehicle makers, so part of the peer gap may reflect beta heterogeneity. The callout for Figure 5 now precedes the figure, as the other callouts do. No data, result, table value or figure changes. The manuscript is 56 pages.
+
 ## v1.3.16, 27 November 2026
 
 P05 version 2.5, final corrections after review. The Bayesian probability range is stated as 0.70 to 0.81 throughout. The abstract and the conclusion report the pre-specified Patell test and the post hoc GARCH model without ranking them. The limitations note that peer betas differ, so part of the measured gap may reflect beta heterogeneity. Figures 5 and 7 are called out in the body text. No data, table or result changes.
