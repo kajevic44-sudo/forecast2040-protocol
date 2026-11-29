@@ -6,7 +6,7 @@ Ingolstadt, Germany
 
 ORCID 0009-0004-1241-8313
 
-Version 2.5, 27 November 2026
+Version 2.6, 29 November 2026
 
 ## Executive summary
 
@@ -28,7 +28,7 @@ What does this mean for a decision? First, do not read the absence of a signific
 
 | Finding | Confidence | Why |
 |:--|:--|:--|
-| The three day mean reaction is negative | Moderate | The point estimate is negative in every specification, but it is not significant |
+| The three day mean reaction is negative | Weak | The point estimate is negative in all 128 specifications, but it is not significant and the design has 14.4 percent power at the observed effect |
 | The five day mean reaction is negative | Weak | The Patell test rejects, the BMP and exact tests do not |
 | The Everllence reaction is specific to Volkswagen | Weak | Patell Z minus 2.36, but broad peer rank 6 of 24 and GARCH Z minus 1.38 |
 | The drift is negative but not significant | Weak | t statistic minus 1.62; BMW and Mercedes also fell |
@@ -54,7 +54,7 @@ What does this mean for a decision? First, do not read the absence of a signific
 
 ### What would change the conclusion
 
-The conclusion would become stronger if a fourth disposal of similar size produced a three day reaction below minus 6.2 log points, because the mean would then become detectable. It would weaken if the next sale produced a positive reaction after the group announced a concrete use of proceeds, such as debt reduction or a buyback. The firm-specific interpretation would strengthen if a broader peer set placed Volkswagen at the bottom, not sixth, and if the GARCH z remained below minus 1.96. It would weaken further if the next disposal produced a similar reaction across the sector. It would be overturned if a corrected benchmark or a longer estimation window produced a positive and significant mean across the three events.
+The conclusion would become stronger if a fourth disposal of similar size produced a negative reaction, because the minimum detectable effect recomputed for four events falls from 6.20 to 4.04 log points, so a four event mean of about minus 4 log points would be distinguishable from zero at 80 percent power. It would weaken if the next sale produced a positive reaction after the group announced a concrete use of proceeds, such as debt reduction or a buyback. The firm-specific interpretation would strengthen if a broader peer set placed Volkswagen at the bottom, not sixth, and if the GARCH z remained below minus 1.96. It would weaken further if the next disposal produced a similar reaction across the sector. It would be overturned if a corrected benchmark or a longer estimation window produced a positive and significant mean across the three events.
 
 ### Limitations at a glance
 

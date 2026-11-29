@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.18, 29 November 2026
+
+P05 version 2.6. The version label and date now match the archived text, which is 56 pages. The confidence table rates the three day mean as weak rather than moderate, because the estimate is not significant and the design has 14.4 percent power at the observed effect. The paragraph on what would change the conclusion no longer claims that a single fourth event below minus 6.2 log points would make the mean detectable; it reports the recomputed four event minimum detectable effect of 4.04 log points. No data, result, table value or figure changes.
+
 ## v1.3.17, 29 November 2026
 
 Editorial alignment after the second review. The abstract labels the GARCH model as post hoc, so the pre-specified test and the post hoc test are distinguished at first mention. The note to Table 8 records that betas differ across firms, and that suppliers such as ElringKlinger and Valeo have different betas from the vehicle makers, so part of the peer gap may reflect beta heterogeneity. The callout for Figure 5 now precedes the figure, as the other callouts do. No data, result, table value or figure changes. The manuscript is 56 pages.
