@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.19, 29 November 2026
+
+P05 version 2.6, wording only. The paragraph on what would change the conclusion now says that a four event mean of about minus 4 log points would be detected in 80 percent of repeated samples, so power is described as a probability of detection rather than a certainty. No data, result, table value or figure changes.
+
 ## v1.3.18, 29 November 2026
 
 P05 version 2.6. The version label and date now match the archived text, which is 56 pages. The confidence table rates the three day mean as weak rather than moderate, because the estimate is not significant and the design has 14.4 percent power at the observed effect. The paragraph on what would change the conclusion no longer claims that a single fourth event below minus 6.2 log points would make the mean detectable; it reports the recomputed four event minimum detectable effect of 4.04 log points. No data, result, table value or figure changes.
