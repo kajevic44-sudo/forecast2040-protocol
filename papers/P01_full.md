@@ -4,7 +4,7 @@ Armin Kajevic
 
 ORCID 0009-0004-1241-8313
 
-Correspondence: armin.kajevic@proton.me
+Correspondence: armin.kajevic@outlook.de
 
 Version 2.5, 25 November 2026
 
