@@ -1,0 +1,32 @@
+{
+  "equal_uniform": {
+    "mean": 87.75,
+    "share_between": 0.9460885048161561,
+    "sd": 55.788477006158416
+  },
+  "equal_triangular": {
+    "mean": 87.75,
+    "share_between": 0.9460885048161561,
+    "sd": 55.788477006158416
+  },
+  "fleet_uniform": {
+    "mean": 74.05,
+    "share_between": 0.8996398816562766,
+    "sd": 40.99631080963262
+  },
+  "fleet_triangular": {
+    "mean": 74.05,
+    "share_between": 0.8996398816562766,
+    "sd": 40.99631080963262
+  },
+  "recent_uniform": {
+    "mean": 49.93,
+    "share_between": 0.8366741991778953,
+    "sd": 29.84808927441308
+  },
+  "recent_triangular": {
+    "mean": 49.93,
+    "share_between": 0.8366741991778953,
+    "sd": 29.84808927441308
+  }
+}

@@ -8,7 +8,7 @@ ORCID 0009-0004-1241-8313
 
 ## Abstract
 
-Ownership is usually described as a structure and rarely as a dated event, which is why the literature can say who controls a company but not when the controlling position was acquired and at what price. This paper treats ownership as a variable that sets the horizon over which industrial capacity is defended, builds a register of 63 dated ownership events in German industry between 1937 and 2026, and prices the capital cycle on 151 years of German data. The cycle is present over the full sample: the annual change in bank credit to gross domestic product correlates with the real total equity return five years later at minus 0.303589 over 123 observations, and a regression with Newey and West standard errors gives a slope of minus 1.020070 with a t statistic of minus 3.545150 and an R squared of 0.092166. The result does not survive the removal of the war years, where the correlation falls to minus 0.095086 and the t statistic to minus 0.983578, and it is absent after 1950, where the correlation is 0.000255 over 65 observations. A moving block bootstrap puts the five year correlation between minus 0.483476 and 0.064330, with 93.84 percent of resamples below zero. The reverse test, in which the return predicts later credit growth, gives a t statistic of 0.123910. The paper reports both halves of this result. The capital cycle is a pre-war phenomenon in the German data, and the period in which it disappears is the period in which families and states consolidated control. The ownership map supplies the mechanism and the cycle supplies the price, but the price is only visible in the period before the ownership structure changed.
+Ownership is usually described as a structure and rarely as a dated event, which is why the literature can say who controls a company but not when the controlling position was acquired and at what price. This paper treats ownership as a variable that sets the horizon over which industrial capacity is defended, builds a register of 63 dated ownership events in German industry between 1937 and 2026, and prices the capital cycle on 151 years of German data from 1870 to 2020. The cycle is present over the full sample: the annual change in bank credit to gross domestic product correlates with the real total equity return five years later at minus 0.303589 over 123 observations, and a regression with Newey and West standard errors gives a slope of minus 1.020070 with a t statistic of minus 3.249054 and an R squared of 0.092166. The result does not survive the removal of the war years, where the correlation becomes plus 0.033237 and the t statistic 0.383879, and it is absent after 1950, where the correlation is 0.000255 over 65 observations. A moving block bootstrap puts the five year correlation between minus 0.397723 and 0.101080, with 86.32 percent of resamples below zero. The reverse test, in which the return predicts later credit growth, gives a t statistic of 0.120510. The paper reports both halves of this result. The capital cycle is a pre-war phenomenon in the German data, and the period in which it disappears is the period in which families and states consolidated control. The ownership map supplies the mechanism and the cycle supplies the price, but the price is only visible in the period before the ownership structure changed.
 
 Keywords: ownership, capital cycle, credit growth, equity returns, Germany, industrial history
 
@@ -20,9 +20,9 @@ Every question about German industrial capacity becomes a question about ownersh
 
 The literature on ownership is rich in structure and poor in dates. It can tell us that ownership is concentrated outside the United States (La Porta, Lopez-de-Silanes and Shleifer 1999), that families control a large share of listed firms in Western Europe (Faccio and Lang 2002), that German firms are bank centred and internally networked (Franks and Mayer 2001; Fohlin 2007), and that the largest asset managers now hold positions that would have been called strategic in an earlier era (Fichtner, Heemskerk and Garcia-Bernardo 2017). It cannot tell us, from the same table, when each of these holders arrived, at what valuation, and with what horizon. A register with dates would answer that, and no such register exists for German industry in a form that can be joined to a price series.
 
-This paper builds one and puts it to work. The register codes 63 ownership events between 1937 and 2026 by company, counterparty, country, the role of the state and the source. Each event carries a year. The price series comes from the German block of the JST Macrohistory Database, which supplies annual real total equity returns and the ratio of bank credit to gross domestic product from 1870 to 2020. Joining the two produces the question the paper asks: do the holders who arrived at different points of the cycle have measurably different horizons, and does the cycle itself behave as the capital cycle literature predicts?
+This paper builds one and puts it to work. The register codes 63 ownership events between 1937 and 2026 by company, counterparty, country, the role of the state and the source. Each event carries a year. The register runs past the price series because the ownership map is current to 2025, while the return and credit series end in 2020. The price series comes from the German block of the JST Macrohistory Database, which supplies annual real total equity returns and the ratio of bank credit to gross domestic product from 1870 to 2020. Joining the two produces the question the paper asks: do the holders who arrived at different points of the cycle have measurably different horizons, and does the cycle itself behave as the capital cycle literature predicts?
 
-The answer has two halves and the second half is the interesting one. Over the full sample, credit expansion precedes weak real returns five years later, with a correlation of minus 0.303589 and a slope of minus 1.020070, and the relation is absent in the reverse direction. That is the capital cycle signature that Cooper, Gulen and Schill (2008) report for the cross section of United States firms and that Chancellor (2016) states as an investment discipline. But the signature is not stable. It comes from the period before 1950, and in particular from the years around the two wars, when the credit ratio moved by tens of percentage points and the real return was dominated by inflation and reconstruction. Remove the war years and the correlation falls to minus 0.095086, with a t statistic of minus 0.983578. After 1950 the correlation is 0.000255 over 65 observations, which is to say there is no relation at all.
+The answer has two halves and the second half is the interesting one. Over the full sample, credit expansion precedes weak real returns five years later, with a correlation of minus 0.303589 and a slope of minus 1.020070, and the relation is absent in the reverse direction. That is the capital cycle signature that Cooper, Gulen and Schill (2008) report for the cross section of United States firms and that Chancellor (2016) states as an investment discipline. But the signature is not stable. It comes from the period before 1950, and in particular from the years around the two wars, when the credit ratio moved by tens of percentage points and the real return was dominated by inflation and reconstruction. Remove the war years, counting a pair only when neither end falls in a war year, and the correlation becomes plus 0.033237, with a t statistic of 0.383879. After 1950 the correlation is 0.000255 over 65 observations, which is to say there is no relation at all.
 
 A paper that wanted a clean result would stop at the first paragraph. This one does not, because the disappearance is informative. The period in which the capital cycle stops being visible in German data is the period in which the ownership structure consolidated: the state took its blocking minority at the flotation of 1960, the family holding began to buy in 2005 and reached control by 2012, and the institutional layer grew with the securitisation of the 1990s and 2000s. If ownership sets the horizon, and if the horizon is what allows a holder to wait through a weak return, then a market in which control is held by holders who do not sell is a market in which the price mechanism of the capital cycle is muted. That is a hypothesis, not a test, and the paper labels it as such. What the paper can show is the timing: the cycle is visible while ownership is dispersed and contested, and it is invisible once control is concentrated and held.
 
@@ -60,7 +60,7 @@ Joining the three requires a register in which every holder carries a year, a pr
 
 ## 3 Framework and hypotheses
 
-The framework has one primitive and three implications. The primitive is that a holder's horizon is the length of time over which the holder can bear a loss without changing behaviour. A family holding with a control block can bear a loss for a generation. A state with a statutory blocking minority can bear it until the next election. An index fund cannot bear it for a quarter, because its mandate is to track an index and its performance is measured against that index. The horizon is not a preference; it is a constraint that follows from the holder's liabilities. Hansmann (1996) makes the same point from the other direction: the ownership form that survives is the one whose owners have the costs and benefits that the enterprise generates, and a holder whose liabilities are short cannot act like a holder whose liabilities are long.
+The framework has one primitive and three implications. The primitive is that a holder's horizon is the length of time over which the holder can bear a loss without changing behaviour. A family holding with a control block can bear a loss for a generation. A state with a statutory blocking minority can bear it until the next election. An index fund cannot bear a shortfall against its benchmark for a quarter, because its mandate is to track the index and its performance is measured against it. The horizon is not a preference; it is a constraint that follows from the holder's liabilities. Hansmann (1996) makes the same point from the other direction: the ownership form that survives is the one whose owners have the costs and benefits that the enterprise generates, and a holder whose liabilities are short cannot act like a holder whose liabilities are long.
 
 The first implication is that the price mechanism of the capital cycle should be strongest when the marginal holder has a short horizon and can sell. In that case a fall in the return pushes the marginal holder out, the price falls, investment stops, and capacity leaves. The second implication is that the mechanism should be muted when control is held by holders who do not sell, because the price can fall without the capacity leaving. The third is that the entry dates of the layers should cluster at points of the cycle: at founding, when capacity is created; at crises, when capacity is cheap and exit is politically expensive; and after securitisation, when the instrument that allows continuous entry is invented.
 
@@ -70,7 +70,7 @@ H1, the capital cycle. The annual change in the credit ratio correlates negative
 
 H2, the asymmetry. The correlation is close to zero at negative horizons, where the return precedes the credit change, and negative at positive horizons. The hypothesis is supported if no negative horizon correlation exceeds its band and at least one positive horizon correlation does.
 
-H3, the attenuation. The relation is weaker in the subsample after 1950 than in the full sample, and weaker still when the war years are removed. The hypothesis is supported if both comparisons hold in the stated direction, and it does not require the post-1950 coefficient to be significantly different from the full sample coefficient, because the sample sizes do not permit that test.
+H3, the attenuation. The relation is weaker in the subsample after 1950 than in the full sample, and weaker in the full sample once the war years are removed. The hypothesis is supported if both comparisons hold in the stated direction, and it does not require the post-1950 coefficient to be significantly different from the full sample coefficient, because the sample sizes do not permit that test.
 
 H4, the concentration. The voting rights at Volkswagen are concentrated in few hands, with a Herfindahl index above 0.25 and an effective number of owners below four. The hypothesis is supported if both thresholds are met, and the measure is descriptive rather than causal.
 
@@ -96,9 +96,9 @@ Table 1. Descriptive statistics, Germany, 1870 to 2020.
 |:--|--:|--:|--:|--:|--:|--:|
 | Real total equity return | 151 | see note | 0.088972 | not reported | -0.8841 | 2,639,074,816 |
 | Bank credit to GDP | 131 | 0.447260 | 0.447100 | 0.193500 | 0.180000 | 0.687242 |
-| Annual change in credit to GDP | 130 | 0.017478 | 0.012400 | 0.061125 | -0.090000 | 0.380000 |
+| Annual change in credit to GDP | 128 | 0.017478 | 0.012400 | 0.061125 | -0.090000 | 0.380000 |
 
-Note: the mean of the return series is not reported because the value for 1923 dominates it. The credit ratio is observed for 131 years and the change for 130, of which 123 enter the five year test.
+Note: the mean of the return series is not reported because the value for 1923 dominates it. The credit ratio is observed for 131 years and the change for 128, of which 123 enter the five year test.
 
 ### 4.2 The ownership register
 
@@ -209,22 +209,22 @@ Table 3. The five year relation, ordinary least squares with Newey and West stan
 | Statistic | Value |
 |:--|--:|
 | Slope | -1.020070 |
-| Standard error, Newey and West with five lags | 0.287737 |
-| t statistic | -3.545150 |
-| p value, two sided | 0.000392 |
+| Standard error, Newey and West with five lags | 0.313959 |
+| t statistic | -3.249054 |
+| p value, two sided | 0.001158 |
 | R squared | 0.092166 |
 | Intercept | 0.106659 |
 | Observations | 123 |
 | Correlation | -0.303589 |
-| Bootstrap interval, 2.5 percent | -0.483476 |
-| Bootstrap interval, 97.5 percent | 0.064330 |
-| Share of resamples below zero | 0.9384 |
+| Bootstrap interval, 2.5 percent | -0.397723 |
+| Bootstrap interval, 97.5 percent | 0.101080 |
+| Share of resamples below zero | 0.8632 |
 | Resamples | 5,000 |
 | Block length in years | 10 |
 
 The slope is minus 1.020070. A rise of one percentage point in the credit ratio is associated with a real return over the next five years that is 1.02 percentage points lower, and the regressor accounts for 9.22 percent of the variance of that return. The fit is modest, which is what a predictive regression on an equity return should produce, and the sign and the size are those the capital cycle predicts.
 
-The bootstrap is less comfortable than the t statistic. The interval runs from minus 0.483476 to 0.064330 and therefore contains zero, and the share of resamples below zero is 93.84 percent. The point estimate is stable and the interval is wide, and the difference between the two arises because the block bootstrap does not assume that 123 overlapping observations are 123 independent draws. A reader who wants a single sentence should take the share: in about 94 resamples out of 100, the correlation is negative.
+The bootstrap is less comfortable than the t statistic. The interval runs from minus 0.397723 to 0.101080 and therefore contains zero, and the share of resamples below zero is 86.32 percent. The point estimate is stable and the interval is wide, and the difference between the two arises because the block bootstrap does not assume that 123 overlapping observations are 123 independent draws. A reader who wants a single sentence should take the share: in about 86 resamples out of 100, the correlation is negative.
 
 ### 6.3 Where the result comes from
 
@@ -240,7 +240,7 @@ Table 4. The five year correlation by subperiod, Germany.
 | 1991 to 2020 | 25 | -0.221141 | -1.442484 |
 | 1870 to 2020 | 123 | -0.303589 | -1.020070 |
 
-The full sample correlation is not a property of the whole period. It comes from the 16 observations between 1914 and 1948, where the correlation is minus 0.688277, and it is offset by the positive correlations in the pre-war period, 0.081989, and in the Bonn republic, 0.267768. The post-unification period returns a negative correlation of minus 0.221141 on 25 observations, which is too few to carry a conclusion but which is not consistent with a permanent disappearance.
+The four subperiods sum to 113 pairs. The remaining ten pairs straddle a subperiod boundary, with the credit year in one period and the return year in the next, and they are counted only in the full sample. The full sample correlation is not a property of the whole period. It comes from the 16 observations between 1914 and 1948, where the credit ratio is missing for most of the window and only 16 pairs survive, and where the correlation is minus 0.688277, and it is offset by the positive correlations in the pre-war period, 0.081989, and in the Bonn republic, 0.267768. The post-unification period returns a negative correlation of minus 0.221141 on 25 observations, which is too few to carry a conclusion but which is not consistent with a permanent disappearance.
 
 Table 5 reports the exclusions and the rank correlations.
 
@@ -248,25 +248,27 @@ Table 5. The five year relation under exclusions, with HAC inference and rank co
 
 | Variant | Observations | Pearson | Spearman | p value of Spearman | HAC slope | HAC t | HAC p value | R squared |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|
-| All years | 123 | -0.303589 | -0.055680 | 0.540741 | -1.020070 | -3.545150 | 0.000392 | 0.092166 |
-| Without 1923 | 123 | -0.303589 | -0.055680 | 0.540741 | -1.020070 | -3.545150 | 0.000392 | 0.092166 |
-| Without war years | 118 | -0.095086 | 0.032410 | 0.727535 | -0.962875 | -0.983578 | 0.325323 | 0.009041 |
-| Without 1923 and war years | 118 | -0.095086 | 0.032410 | 0.727535 | -0.962875 | -0.983578 | 0.325323 | 0.009041 |
+| All years | 123 | -0.303589 | -0.055680 | 0.540741 | -1.020070 | -3.249054 | 0.001158 | 0.092166 |
+| Without 1923 | 123 | -0.303589 | -0.055680 | 0.540741 | -1.020070 | -3.249054 | 0.001158 | 0.092166 |
+| Without war years, both ends | 108 | 0.033237 | 0.084701 | 0.383449 | 0.241602 | 0.383879 | 0.701068 | 0.001105 |
+| Without war years, dated rows only | 118 | 0.004308 | 0.017737 | 0.848809 | 0.030182 | 0.053118 | 0.957638 | 0.000019 |
 | After 1950 | 65 | 0.000255 | 0.043109 | 0.733126 | 0.002348 | 0.002135 | 0.998296 | 0.000000 |
 
-Two rows are identical because 1923 is already excluded by construction: the credit ratio is missing in that year, so the change is undefined and the observation never enters. The row is kept in the table to make that explicit rather than to pad it.
+The first two rows are identical because 1923 is already excluded by construction: the credit ratio is missing in that year, so the change is undefined and the observation never enters. The row is kept in the table to make that explicit rather than to pad it.
 
-The substantive finding is in the third and fifth rows. Removing the war years reduces the correlation from minus 0.303589 to minus 0.095086 and the t statistic from minus 3.545150 to minus 0.983578. Restricting the sample to the years after 1950 removes the relation entirely: the correlation is 0.000255 over 65 observations and the R squared is zero to six decimals. The Spearman correlation is minus 0.055680 in the full sample and positive in every restricted variant, which says that the Pearson result is carried by a small number of extreme years rather than by the order of the data.
+The war exclusion is reported under two definitions, because the choice matters. The strict definition admits an observation only when neither the credit change year nor the return year falls in 1914 to 1924 or 1939 to 1948, which leaves 108 observations and removes every war return from the estimate. The loose definition drops only the rows dated in a war year, which leaves 118 observations but still admits war returns as targets. The strict definition is the one the text relies on.
+
+The substantive finding is in the third and fifth rows. Removing the war years on the strict definition moves the correlation from minus 0.303589 to plus 0.033237 and the t statistic from minus 3.249054 to 0.383879, so the relation does not merely weaken, it changes sign and becomes indistinguishable from zero. The loose definition gives 0.004308 and a t statistic of 0.053118, which says the same thing with more observations. Restricting the sample to the years after 1950 removes the relation entirely: the correlation is 0.000255 over 65 observations and the R squared is zero to six decimals. The Spearman correlation is minus 0.055680 in the full sample and positive in every variant that changes the sample, which says that the Pearson result is carried by a small number of extreme years rather than by the order of the data.
 
 H3 is therefore supported, and more strongly than it was stated. The relation is not merely weaker after 1950; it is absent. The hypothesis required only that the post-1950 coefficient be smaller in magnitude, and the data deliver a coefficient that is indistinguishable from zero.
 
 ### 6.4 The reverse test
 
-The reverse regression gives a slope of 0.000000, a t statistic of 0.123910, a p value of 0.901386 and an R squared of 0.000003 over 125 observations, with a correlation of 0.001690. The return does not predict later credit growth. The relation runs in one direction, or at least it does not run in the other, and this is the only evidence in the paper that bears on direction.
+The reverse regression gives a slope of 0.000000, a t statistic of 0.120510, a p value of 0.904079 and an R squared of 0.000003 over 125 observations, with a correlation of 0.001690. The return does not predict later credit growth. The relation runs in one direction, or at least it does not run in the other, and this is the only evidence in the paper that bears on direction.
 
 ### 6.5 Rolling windows
 
-A 40 year rolling window produces 84 estimates. The median is minus 0.291459, the minimum is minus 0.593312, the maximum is 0.246748, and 82.14 percent of the windows are negative. The first window ends in 1911 and the last in 2020. The distribution is therefore not the distribution of a spurious relation around zero: most windows are negative, and the positive windows are concentrated in the periods that the subsample table identifies.
+A 40 year rolling window produces 84 estimates. The median is minus 0.291459, the minimum is minus 0.593312, the maximum is 0.246748, and 82.14 percent of the windows are negative. The first window ends in 1911 and the last in 2015. The distribution is therefore not the distribution of a spurious relation around zero: most windows are negative, and the positive windows are concentrated in the periods that the subsample table identifies.
 
 The rolling evidence softens the subsample result without reversing it. A relation that is negative in four windows out of five is not absent, but a relation whose maximum is positive and whose median is close to the full sample value is also not stable. The honest summary is that the sign is persistent and the magnitude is not.
 
@@ -317,7 +319,7 @@ The index is easier to read against two reference structures, and both are compu
 
 ![Voting rights at Volkswagen](../figures/fig21_vw_votes.png)
 
-Figure 2. Voting rights at Volkswagen AG, 31 December 2025. The left panel reports the four blocks of voting rights. The right panel places the Herfindahl index on a scale between a firm with one hundred equal holders and a firm with a single block of 25 percent, with the effective number of owners on a logarithmic axis.
+Figure 2. Voting rights at Volkswagen AG, 31 December 2025. The left panel reports the four blocks of voting rights. The right panel places the Herfindahl index of the three structures on a common logarithmic scale, from 0.010000 for one hundred equal holders to 0.362398 for Volkswagen, with the effective number of owners on the same axis.
 
 The number is descriptive and the paper does not push it further. What it establishes is that the marginal holder at Volkswagen is not a portfolio investor, and that a fall in the share price cannot by itself change control. Whether that structure causes the attenuation of the capital cycle is a question that one company and one year cannot answer.
 
@@ -331,15 +333,15 @@ Table 8. Alternative definitions of the five year test, Germany.
 
 | Definition | Correlation | Slope | HAC standard error | HAC t | p value | R squared | Observations |
 |:--|--:|--:|--:|--:|--:|--:|--:|
-| Single year return, change in the ratio | -0.303589 | -1.020070 | 0.287737 | -3.545150 | 0.000392 | 0.092166 | 123 |
+| Single year return, change in the ratio | -0.303589 | -1.020070 | 0.313959 | -3.249054 | 0.001158 | 0.092166 | 123 |
 | Cumulative five year return, change in the ratio | -0.149040 | -1.622654 | 1.135488 | -1.429037 | 0.152994 | 0.022213 | 123 |
 | Single year return, log growth of the ratio | -0.081283 | -0.168298 | 0.226353 | -0.743521 | 0.457166 | 0.006607 | 123 |
 
-Both alternatives keep the sign and lose the significance. The cumulative version gives a correlation of minus 0.149040 and a t statistic of minus 1.429037, and the log version gives minus 0.081283 and minus 0.743521. The main result is therefore the strongest of the three definitions, which is a reason for caution rather than a reason for confidence: a result that is significant under one definition and not under two others is a result about that definition as much as about the world.
+Both alternatives keep the sign and lose the significance. The cumulative version gives a correlation of minus 0.149040 and a t statistic of minus 1.540173, and the log version gives minus 0.081283 and minus 0.610220. The main result is therefore the strongest of the three definitions, which is a reason for caution rather than a reason for confidence: a result that is significant under one definition and not under two others is a result about that definition as much as about the world.
 
 ### 7.2 Inference under dependence
 
-The independent band in Table 2 assumes that 123 observations are 123 independent draws. They are not, because the five year windows overlap. The block bootstrap in Table 3 addresses the dependence directly and returns an interval that contains zero. The Newey and West standard error also allows for the overlap and nevertheless returns a t statistic of minus 3.545150, which is larger than the bootstrap would suggest. The two procedures disagree because they make different assumptions: the HAC estimator assumes that the dependence dies out within five lags and that the residuals are stationary, while the bootstrap assumes that ten year blocks are exchangeable. Neither assumption is obviously right for a series that contains two wars and a hyperinflation.
+The independent band in Table 2 assumes that 123 observations are 123 independent draws. They are not, because the five year windows overlap. The block bootstrap in Table 3 addresses the dependence directly and returns an interval that contains zero. The Newey and West standard error also allows for the overlap and nevertheless returns a t statistic of minus 3.249054, which is larger than the bootstrap would suggest. The two procedures disagree because they make different assumptions: the HAC estimator assumes that the dependence dies out within five lags and that the residuals are stationary, while the bootstrap assumes that ten year blocks are exchangeable. Neither assumption is obviously right for a series that contains two wars and a hyperinflation.
 
 The paper reports both and does not choose. A reader who believes the HAC assumptions should take the t statistic, a reader who believes the block assumptions should take the interval, and a reader who believes neither should take the rank correlation, which is minus 0.055680 and therefore close to zero. The three readings are in the paper so that the choice is visible.
 
@@ -365,7 +367,7 @@ With 24.6 independent windows, the Fisher transform of the correlation has a sta
 
 The consequence is not that the result disappears. It is that the p value in Table 4 should not be read as a 0.04 percent chance that the relation is absent. The honest statement is that a correlation of this size, estimated on this much independent variation, is consistent with a real relation and is also consistent with no relation, and that the case for the relation rests on the shape of the lag profile, on the size of the pre-war coefficient, and on the fact that the post-1950 coefficient is essentially zero rather than merely insignificant. A coefficient of 0.002348 with a t statistic of 0.002135 is not weak evidence of a relation; it is evidence of no relation, and that distinction survives the power correction because it does not depend on rejecting a null.
 
-The power calculation also explains why the subsample results in Table 3 are more informative than their observation counts suggest. The pre-war window contains 37 pairs, or about 7.4 independent windows, which is too few for a reliable estimate and is reported for description rather than for inference. The post-1950 window contains 65 pairs, or about 13 independent windows, and its zero is therefore estimated with more independent information than the full sample's coefficient. The period that carries the identification is the one with the least data, which is the central tension of the paper and the reason the conclusion is framed as a disappearance rather than as an effect.
+The power calculation also explains why the subsample results in Table 3 are more informative than their observation counts suggest. The pre-war window contains 37 pairs, or about 7.4 independent windows, which is too few for a reliable estimate and is reported for description rather than for inference. The post-1950 window contains 65 pairs, or about 13 independent windows, and its zero is therefore estimated with less independent information than the full sample's coefficient. The period that carries the identification is the one with the least data, which is the central tension of the paper and the reason the conclusion is framed as a disappearance rather than as an effect.
 
 ## 8 Discussion
 
@@ -387,7 +389,7 @@ The most interesting result is the one the paper did not set out to find. The ca
 
 Three readings are possible and the paper cannot choose between them with the data it has.
 
-The first is that the result is an artefact. The war years contain the largest credit changes and the largest returns, and a correlation computed across them may be a correlation between two shocks rather than between a cycle and its return. The evidence for this reading is strong: removing the war years reduces the correlation to minus 0.095086 and the t statistic to minus 0.983578, and the rank correlation is essentially zero in every variant.
+The first is that the result is an artefact. The war years contain the largest credit changes and the largest returns, and a correlation computed across them may be a correlation between two shocks rather than between a cycle and its return. The evidence for this reading is strong: removing the war years moves the correlation to plus 0.033237 and the t statistic to 0.383879, and the rank correlation is essentially zero in every variant.
 
 The second is that the mechanism is real but muted. If control is held by holders who do not sell, a fall in the return does not force capacity out, and the price mechanism that the capital cycle describes is weakened. The evidence for this reading is indirect: the attenuation coincides with the consolidation of family and state control, and the free float at Volkswagen, which is the only part of the register that can respond to price, is 9.7 percent. The reading is consistent with Hirschman (1970), who observed that exit and voice are substitutes: where exit is unavailable, voice takes over, and voice operates on a different clock.
 
@@ -413,7 +415,7 @@ The limitations are stated in the order in which they affect the results.
 
 The first is the overlap. The five year windows overlap by four years, so 123 observations contain roughly 25 independent periods, and every standard error in the paper is computed on a number of observations that overstates the information in the data. The block bootstrap is the response, and it is the reason the interval is reported alongside the t statistic.
 
-The second is the small number of episodes. The subsample for 1914 to 1948 contains 16 observations, and the conclusion that the full sample result comes from that period rests on a correlation computed on 16 points. The conclusion is consistent with the exclusion table, but it is not a strong test.
+The second is the small number of episodes. The subsample for 1914 to 1948 contains 16 observations, and the conclusion that the full sample result comes from that period rests on a correlation computed on 16 points. The conclusion is consistent with Table 5, but it is not a strong test.
 
 The third is the register. Positions are observed only when disclosure thresholds are crossed, several figures are recorded as reported rather than verified, and the coding of the layer is a judgement. The register is a working document and is published as such.
 
@@ -425,9 +427,9 @@ The sixth is the scope. The paper covers one country, one price series and one c
 
 ## 10 Conclusion
 
-German industrial capacity is held by three kinds of owner with three clocks. Families and states hold the control rights and entered at founding or in crisis. Institutions hold the cash flow rights and entered after securitisation, without regard to price. Foreign state linked capital entered last, when the return was lowest and the capacity cheapest.
+German industrial capacity is held by three kinds of owner with three clocks. Families and states hold the control rights and entered at founding or in crisis. Institutions hold the cash flow rights and entered after securitisation, without regard to price. Foreign state linked capital entered last, after 2010, in a period of weak returns and underused capacity.
 
-The capital cycle gives that account a price, and the price is visible only in the period before the ownership structure consolidated. Over the full sample, a rise of one percentage point in the ratio of bank credit to gross domestic product is associated with a real equity return five years later that is 1.02 percentage points lower, with a correlation of minus 0.303589 and an R squared of 0.092166. Remove the war years and the association falls to minus 0.095086. Restrict the sample to the years after 1950 and it disappears.
+The capital cycle gives that account a price, and the price is visible only in the period before the ownership structure consolidated. Over the full sample, a rise of one percentage point in the ratio of bank credit to gross domestic product is associated with a real equity return five years later that is 1.02 percentage points lower, with a correlation of minus 0.303589 and an R squared of 0.092166. Remove the war years and the association falls to plus 0.033237, which is to say it disappears. Restrict the sample to the years after 1950 and it stays at zero.
 
 The paper reports the disappearance rather than hiding it, because the disappearance is the finding. A literature that prices the capital cycle on a century of data should ask in which century the price was set, and a literature that treats the marginal investor as a price taker should ask whether the marginal investor can sell. In the German case the answer changed in the middle of the twentieth century, and the change is visible in the ownership register before it is visible in the returns.
 
@@ -538,6 +540,8 @@ Schularick, Moritz, and Alan M. Taylor. 2012. "Credit Booms Gone Bust: Monetary 
 Shleifer, Andrei, and Robert W. Vishny. 1994. "Politicians and Firms." Quarterly Journal of Economics 109 (4): 995-1025.
 
 Shleifer, Andrei, and Robert W. Vishny. 1997. "The Limits of Arbitrage." Journal of Finance 52 (1): 35-55.
+
+Pearson, Karl. 1895. "Notes on Regression and Inheritance in the Case of Two Parents." Proceedings of the Royal Society of London 58: 240-242.
 
 Spearman, Charles. 1904. "The Proof and Measurement of Association Between Two Things." American Journal of Psychology 15 (1): 72-101.
 

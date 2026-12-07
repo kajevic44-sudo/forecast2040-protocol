@@ -1,0 +1,5 @@
+case,credit,impact
+none,0.0,83.5
+low,0.05,79.325
+central,0.1,75.15
+high,0.15,70.975

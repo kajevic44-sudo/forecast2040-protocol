@@ -1,0 +1,141 @@
+{
+  "vintages": [
+    {
+      "vintage": 2017,
+      "low": 150.0,
+      "high": 200.0,
+      "mean": 175.0,
+      "sd": 14.433756729740645,
+      "source": "IVL 2017"
+    },
+    {
+      "vintage": 2019,
+      "low": 61.0,
+      "high": 106.0,
+      "mean": 83.5,
+      "sd": 12.99038105676658,
+      "source": "IVL 2019"
+    },
+    {
+      "vintage": 2020,
+      "low": 41.0,
+      "high": 89.0,
+      "mean": 65.0,
+      "sd": 13.85640646055102,
+      "source": "Xu et al. 2022"
+    },
+    {
+      "vintage": 2030,
+      "low": 10.0,
+      "high": 45.0,
+      "mean": 27.5,
+      "sd": 10.103629710818451,
+      "source": "Xu et al. 2022 projection"
+    }
+  ],
+  "monte_carlo": {
+    "draws": 200000,
+    "mean": 87.75,
+    "sd_total": 55.788477006158416,
+    "sd_within": 12.95344227094353,
+    "sd_between": 54.26382312369817,
+    "var_within": 167.79166666666669,
+    "var_between": 2944.5625,
+    "share_within": 0.053911495183843965,
+    "share_between": 0.9460885048161561,
+    "p05": 16.987627852831583,
+    "p50": 74.57127307904221,
+    "p95": 189.8568271963521,
+    "pack_mean_t": 6.58125,
+    "pack_p05_t": 1.2740720889623687,
+    "pack_p95_t": 14.239262039726407,
+    "fleet_mt_mean": 6.58125,
+    "fleet_mt_p05": 1.2740720889623687,
+    "fleet_mt_p95": 14.239262039726407
+  },
+  "revision": {
+    "ratio_2017_2019_centre": 2.095808383233533,
+    "ratio_2017_2019_conservative": 1.4150943396226414,
+    "ratio_2019_2020_centre": 1.2846153846153847,
+    "ratio_2020_2030_centre": 2.3636363636363638,
+    "absolute_fall_2017_2019": 91.5
+  },
+  "payback": [
+    {
+      "scenario": "clean grid, 50 g per kWh",
+      "grid": 50.0,
+      "battery_t": 6.2625,
+      "bev_g_per_km": 10.0,
+      "ice_g_per_km": 144.0,
+      "gap": 134.0,
+      "payback_km": 46735.07462686567,
+      "payback_years": 3.115671641791045,
+      "lifetime_saving_t": 20.5375
+    },
+    {
+      "scenario": "EU average, 210 g per kWh",
+      "grid": 210.0,
+      "battery_t": 6.2625,
+      "bev_g_per_km": 41.99999999999999,
+      "ice_g_per_km": 144.0,
+      "gap": 102.0,
+      "payback_km": 61397.05882352941,
+      "payback_years": 4.0931372549019605,
+      "lifetime_saving_t": 14.1375
+    },
+    {
+      "scenario": "coal heavy, 400 g per kWh",
+      "grid": 400.0,
+      "battery_t": 6.2625,
+      "bev_g_per_km": 80.0,
+      "ice_g_per_km": 144.0,
+      "gap": 64.0,
+      "payback_km": 97851.5625,
+      "payback_years": 6.5234375,
+      "lifetime_saving_t": 6.5375
+    },
+    {
+      "scenario": "coal, 700 g per kWh",
+      "grid": 700.0,
+      "battery_t": 6.2625,
+      "bev_g_per_km": 140.0,
+      "ice_g_per_km": 144.0,
+      "gap": 4.0,
+      "payback_km": 1565625.0,
+      "payback_years": 104.375,
+      "lifetime_saving_t": -5.4625
+    }
+  ],
+  "recycling": [
+    {
+      "case": "none",
+      "credit": 0.0,
+      "impact": 83.5
+    },
+    {
+      "case": "low",
+      "credit": 0.05,
+      "impact": 79.325
+    },
+    {
+      "case": "central",
+      "credit": 0.1,
+      "impact": 75.15
+    },
+    {
+      "case": "high",
+      "credit": 0.15,
+      "impact": 70.975
+    }
+  ],
+  "parameters": {
+    "pack_kwh": 75.0,
+    "fleet": 1000000,
+    "lifetime_km": 200000.0,
+    "kwh_per_km": 0.18,
+    "charge_efficiency": 0.9,
+    "ice_g_per_km": 120.0,
+    "ice_upstream_factor": 1.2,
+    "vehicle_glider_t": 5.0
+  }
+}
