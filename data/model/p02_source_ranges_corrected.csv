@@ -1,0 +1,5 @@
+key,year,low,high,family,status,unit,boundary_note
+IVL_2017_published,2017,150.0,200.0,IVL battery-capacity estimates,published literature review,kg CO2e per kWh battery capacity,The 2019 IVL report states that the earlier range included about 15 kg CO2e/kWh associated with recycling.
+IVL_2019_published,2019,61.0,106.0,IVL battery-capacity estimates,published estimate on selected transparent data,kg CO2e per kWh battery capacity,The 61 to 106 range excludes the recycling contribution included in the earlier range.
+Xu_2020_baseline,2020,41.0,89.0,Xu et al. prospective cell-production model,modelled 2020 baseline,kg CO2e per kWh cell production,Prospective model across eight chemistries and three regions; not interchangeable with the IVL capacity ranges.
+Xu_2050_projection,2050,10.0,45.0,Xu et al. prospective cell-production model,2050 scenario projection,kg CO2e per kWh cell production,"The source reports 10 to 45 kg CO2e/kWh for 2050, not 2030."

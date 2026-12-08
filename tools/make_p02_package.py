@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path("/home/ubuntu/battery_phd/thesis")
 PKG = ROOT / "dist" / "pkg_p02"
-VERSION = "2.2"
+VERSION = "2.3"
 
 README = f"""# The date travels with the number, version {VERSION}
 
@@ -25,7 +25,7 @@ vehicles", version {VERSION}, 8 December 2026, by Armin Kajevic.
 - `tools/p02_figures.py`: figure generation.
 - `data/`: model outputs, including the summary JSON, the vintage table, the
   payback table, the recycling table and the two robustness files.
-- `docs/P02_V22_CHANGELOG.md`: what changed from version 2.1 and why.
+- `docs/P02_V23_CHANGELOG.md`: what changed from version 2.1 and why.
 - `SHA256SUMS`: checksums for every file except itself.
 
 ## Reproduction
@@ -75,9 +75,9 @@ def main():
         shutil.copy2(ROOT / "figures" / name, PKG / "figures" / name)
     for name in ("p02_vintage_model.py", "p02_figures.py"):
         shutil.copy2(ROOT / "tools" / name, PKG / "tools" / name)
-    for name in ("p02_summary.json", "p02_vintages.csv", "p02_payback.csv",
-                 "p02_payback_by_vintage.csv", "p02_recycling.csv",
-                 "p02_sensitivity.json", "p02_robustness.json"):
+    for name in ("p02_summary.json", "p02_vintages.csv", "p02_payback_by_vintage.csv",
+                 "p02_payback_scenarios.csv", "p02_pairwise_decomposition.csv",
+                 "p02_robustness_variants.csv", "p02_source_ranges_corrected.csv"):
         shutil.copy2(ROOT / "data" / "model" / name, PKG / "data" / name)
     shutil.copy2(ROOT / "docs" / "P02_V22_CHANGELOG.md", PKG / "docs" / "P02_V22_CHANGELOG.md")
     (PKG / "README.md").write_text(README, encoding="utf-8")

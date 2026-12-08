@@ -16,7 +16,7 @@ Keywords: life cycle assessment, lithium-ion battery, vintage uncertainty, carbo
 
 JEL codes: Q54, Q55, L62, O33
 
-Word count: about 10,950 words including the abstract, references and appendix. The main text, from the introduction to the conclusion, is about 9,400 words. The manuscript contains five tables and two figures.
+Word count: about 10,979 words including the abstract, references and appendix. The main text, from the introduction to the conclusion, is about 9,454 words. The manuscript contains five tables and three figures.
 
 ## Declarations
 
@@ -26,7 +26,7 @@ Competing interests: The author declares no competing interests.
 
 Ethics approval: Not applicable. The study uses published life cycle inventory data and does not involve human participants or animals.
 
-Scenario note: the 2050 value of Xu et al. (2022) is a projection. It is treated as a scenario, is reported separately, and is not part of the primary estimate, which rests on the three measured editions of 2017, 2019 and 2020.
+Source-family note: the IVL and Xu et al. (2022) estimates are analysed separately, because their functional units and modelling status differ. The 2050 value of Xu et al. (2022) is a projection and is paired only with the 2020 baseline of the same model.
 
 Data availability: The manuscript source, the extracted inventory, the model code, the simulation outputs and the figure scripts are archived at Zenodo under concept DOI 10.5281/zenodo.24937943, which resolves to the current version and at https://github.com/kajevic44-sudo/forecast2040-protocol. The archive contains a README and SHA256 checksums, and the scripts reproduce every table and figure from the archived inputs.
 

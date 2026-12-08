@@ -1,7 +1,7 @@
 # Highlights
 
-- Battery LCA values are dated objects, and age carries most of the uncertainty.
-- Between-edition variance is 92.4 percent in the three measured editions.
-- The 2017 to 2019 IVL revision moves the carbon footprint by a factor of 2.10.
-- Battery-production payback falls from 128,676 km in 2017 to 47,794 km in 2020.
-- A vintage refresh rule is proposed for the EU battery passport and class limits.
+- Battery footprint values are dated and should be cited with their source.
+- Between-source variance is 91.7 percent in the IVL pair.
+- A recycling sensitivity reduces the IVL share to 88.6 percent.
+- Payback falls from 128,676 km in 2017 to 61,397 km in 2019.
+- A provenance and refresh rule is proposed for battery footprint values.
