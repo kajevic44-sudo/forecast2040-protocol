@@ -28,12 +28,12 @@ Doctoral programme, "Forecasting the German automotive industry and Volkswagen t
 
 ## Professional experience
 
-- Director and Manager, T&S, Germany.
-- Vice President, Sincars.
+- Founder and Advisor, AI-Ministry.eu.
+- Vice President, Sincars Industry, and Chief Operating Officer, Lcity GmbH.
+- Director for Strategy and Business Development, T&S, Germany.
+- Robert Bosch GmbH, internal auditor and global program manager for ASPICE.
+- Audi, development of the complete vehicle, project manager and homologation.
 - Consultant to the boards of leading European vehicle manufacturers.
-- Audi, Germany, development, design and homologation.
-- Bosch, Germany.
-- Senior roles in top management consultancies.
 - Keynote speaker on automotive strategy, electrification and industrial transformation.
 
 ## Publications
