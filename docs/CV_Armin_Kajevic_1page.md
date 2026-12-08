@@ -1,9 +1,9 @@
 # Armin Kajevic, Dipl.-Ing.
 
-Independent researcher, automotive industry and long-horizon forecasting
-Ingolstadt, Germany
-armin.kajevic@outlook.de
-LinkedIn: https://www.linkedin.com/in/armin-ky/
+Independent researcher, automotive industry and long-horizon forecasting\
+Ingolstadt, Germany\
+armin.kajevic@outlook.de\
+LinkedIn: https://www.linkedin.com/in/armin-ky/\
 ORCID: https://orcid.org/0009-0004-1241-8313
 
 ## Profile
@@ -17,7 +17,7 @@ Doctoral programme, "Forecasting the German automotive industry and Volkswagen t
 - P01, pre-registered protocol with a machine-checked information split, under review at Technological Forecasting and Social Change, manuscript TFS-D-26-12006.
 - P05, event study of the Volkswagen divestment programme, SSRN abstract 7769139 and Zenodo record 24572738.
 - P02, battery life-cycle assessment and vintage uncertainty, Zenodo record 24982816.
-- P10, ownership transitions in the German automotive industry, 1937 to 2026, event register and capital-cycle application, Zenodo record 24937832.
+- P10, ownership transitions in the German automotive industry, 1937 to 2026, event register and capital-cycle application, Zenodo record 24983803.
 
 ## Education
 
@@ -41,7 +41,7 @@ Doctoral programme, "Forecasting the German automotive industry and Volkswagen t
 - Kajevic, A. 2012. Conference paper, proceedings of the Center for Multidisciplinary Studies, University of Belgrade. https://cent.mas.bg.ac.rs/jupiter/zbornik_2012.pdf (accessed 8 December 2026). Supervisor: Prof. Svetislav Markovic, https://www.ftn.kg.ac.rs/svetislav.markovic.
 - Kajevic, A. 2026. Pricing the sale of engineering businesses: an event study of the Volkswagen divestment programme, 2025 to 2026. SSRN working paper 7769139. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139.
 - Kajevic, A. 2026. Battery life-cycle assessment and vintage uncertainty. Zenodo. https://doi.org/10.5281/zenodo.24982816.
-- Kajevic, A. 2026. Ownership transitions in the German automotive industry, 1937 to 2026. Zenodo. https://doi.org/10.5281/zenodo.24937832.
+- Kajevic, A. 2026. Ownership transitions in the German automotive industry, 1937 to 2026. Zenodo. https://doi.org/10.5281/zenodo.24983803.
 
 ## Methods and tools
 
