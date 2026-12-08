@@ -1,16 +1,23 @@
 # The date travels with the number: vintage uncertainty in battery life cycle assessment and the carbon payback of electric vehicles
 
-Working paper, version 2.0, 7 December 2026
+Working paper, version 2.1, 8 December 2026
 
 Armin Kajevic
 
 ## Abstract
 
-Life cycle assessments of lithium-ion batteries are quoted for years after publication, and the value that a product planner carries is usually the midpoint of the range in the edition that happened to be open. This paper treats the estimate as a dated object and asks how much of the uncertainty in the impact per kilowatt hour is between vintages rather than within one. Four vintages with a common cradle-to-gate boundary are assembled: the 2017 and 2019 editions of the IVL study and the 2020 measurement and 2030 projection of Xu et al. (2022). A law of total variance decomposition with 200,000 Monte Carlo draws gives a mean of 87.75 kilograms of carbon dioxide equivalent per kilowatt hour, a within-vintage standard deviation of 12.95 and a between-vintage standard deviation of 54.26. The between share is 94.6 percent under equal weights and remains between 83.7 and 97.2 percent across six weighting and distribution variants. The 2017 to 2019 revision is a factor of 2.10 at the centre and 1.42 in the conservative pairing of endpoints, which is larger than the effect of a 10 percent recycling credit and larger than the width of either published range. For a 75 kilowatt hour pack the carbon payback on an EU average grid falls from 128,676 kilometres for the 2017 value to 61,397 kilometres for the 2019 value and 47,794 for the 2020 value. The paper supplies a dated distribution, a refresh rule and a regulatory reading that connects the estimate to the carbon footprint declaration, the performance class and the battery passport of Regulation (EU) 2023/1542.
+Life cycle assessments of lithium-ion batteries are quoted for years after publication, and the value that a product planner carries is usually the midpoint of the range in the edition that happened to be open. This paper treats the estimate as a dated object and asks how much of the uncertainty in the impact per kilowatt hour is between vintages rather than within one. Four vintages with a common cradle-to-gate boundary are assembled: the 2017 and 2019 editions of the IVL study and the 2020 measurement and 2030 projection of Xu et al. (2022). The 2017 to 2019 revision is a factor of 2.10 at the centre and 1.42 in the conservative pairing of endpoints, which is larger than the effect of a 10 percent recycling credit and larger than the width of either published range. For a 75 kilowatt hour pack the carbon payback on an EU average grid falls from 128,676 kilometres for the 2017 value to 61,397 kilometres for the 2019 value and 47,794 for the 2020 value. A law of total variance decomposition with 200,000 Monte Carlo draws gives a distributional midpoint of 87.75 kilograms of carbon dioxide equivalent per kilowatt hour, a within-vintage standard deviation of 12.95 and a between-vintage standard deviation of 54.26. The between share is 91.74 percent on the two-IVL pair, the cleanest same-team comparison, and 92.42 percent on the three measured vintages. The reference case with all four vintages, including the 2030 projection, gives 94.61 percent. The paper supplies a dated distribution, a refresh rule and a regulatory reading that connects the estimate to the carbon footprint declaration, the performance class and the battery passport of Regulation (EU) 2023/1542.
 
 Keywords: life cycle assessment, lithium-ion battery, vintage uncertainty, carbon payback, battery regulation, reproducibility
 
 JEL codes: Q54, Q55, L62, O33
+
+Version note. Version 2.1 corrects the carbon footprint declaration date to
+18 February 2025, replaces the order-of-magnitude statement with the measured
+factor of 4.31, labels 87.75 as a distributional midpoint rather than a
+physical estimate, moves the two-IVL result of 91.74 percent to the front of
+the abstract, and states the class-width condition instead of a comparison with
+an unpublished delegated act. The simulation results are unchanged.
 
 ## 1 Introduction
 
@@ -28,7 +35,7 @@ The standard response to uncertainty in life cycle assessment is a sensitivity a
 
 The reason is that a within-study sensitivity analysis holds the production system fixed. It asks what would happen if the grid were cleaner, not what happened when the grid became cleaner. The parameter that changed between 2017 and 2019, which is the scale and utilisation of the factory, is not a parameter in either study's sensitivity table. It is the system itself. The uncertainty that matters for a long-horizon decision is therefore outside the frame of the method that is used to quantify uncertainty.
 
-The same blind spot appears in reviews. Aichberger and Jungmeier (2020) collected a large set of battery estimates and reported a wide spread, usually interpreted as disagreement about method or boundary. Part of it is disagreement, but part of it is time. Two studies with the same boundary, chemistry and functional unit can differ by a factor of two if they were measured five years apart, and a meta-analysis that does not record the year cannot separate the two sources.
+The same blind spot appears in reviews. Aichberger and Jungmeier (2020) collected a large set of battery estimates and reported a wide spread, usually interpreted as disagreement about method or boundary. Part of it is disagreement, but part of it is time. Two studies with the same boundary, chemistry and functional unit can differ by a factor of two if they were measured several years apart, and a meta-analysis that does not record the year cannot separate the two sources.
 
 ### 1.3 What this paper does
 
@@ -38,13 +45,13 @@ The decomposition answers a question that a planner can act on. If most of the v
 
 The second contribution is a translation of the impact into a decision variable that a product planner already uses. The carbon payback distance is the distance over which the battery impact equals the net emissions saved, after deducting the electricity used in driving. It is computed for each vintage, for four grid intensities and for a 75 kilowatt hour pack, and it is compared with the effect of a recycling credit and with the width of the published ranges. The payback is not a new metric, but it makes the vintage effect legible in kilometres and years, which is the language of a product plan.
 
-The third contribution is a regulatory reading. Regulation (EU) 2023/1542 (European Parliament and Council 2023) requires a carbon footprint declaration from 18 August 2025, a performance class label from 18 August 2026 and a battery passport from 18 February 2027. Each of these is a dated object: it reports a value for a reporting period, not a value for the literature. The paper shows that the class assignment is stable to the vintage only when the class width exceeds the revision, and that the published class widths are narrower than the revision observed in the IVL pair. The regulation therefore does not solve the vintage problem. It makes the date mandatory, which is a necessary but not a sufficient condition.
+The third contribution is a regulatory reading. Regulation (EU) 2023/1542 (European Parliament and Council 2023) requires a carbon footprint declaration for electric vehicle batteries from 18 February 2025, or 12 months after the delegated or implementing act, whichever is later; a performance class label from 18 August 2026; and a battery passport from 18 February 2027. Each of these is a dated object: it reports a value for a reporting period, not a value for the literature. The paper shows that the class assignment is stable to the vintage only when the class width exceeds the revision. The delegated act that sets the number of classes and the width of each class had not been published at the time of writing, so the paper states the condition rather than a comparison with a published width. The regulation therefore does not solve the vintage problem. It makes the date mandatory, which is a necessary but not a sufficient condition.
 
 ### 1.4 Contribution and positioning
 
 The paper sits between three literatures that rarely meet. The life cycle assessment literature has produced a large set of battery estimates, reviewed by Peters et al. (2017), Arshad et al. (2022) and Xia et al. (2022). The uncertainty literature has developed a taxonomy of parameter, scenario and model uncertainty (Reap et al. 2008; Finnveden et al. 2009). The regulation literature has begun to treat life cycle information as a compliance object (Sanyé-Mengual et al. 2022). What is missing is a treatment of the estimate as a time series, in which editions are the observations and the revision is the quantity of interest.
 
-The paper's claim is narrow and, I think, defensible. For one well documented lineage, the between-vintage component dominates the variance of the impact per kilowatt hour, and the size of the revision is large enough to change a payback by more than 40 percent and to cross a regulatory class boundary. The paper does not claim that the IVL ratio is a universal rate of decay. It claims that the ratio is a size, that the size is measurable, and that a planner who ignores it is carrying a distribution that is too narrow by an order of magnitude.
+The paper's claim is narrow and, I think, defensible. For one well documented lineage, the between-vintage component dominates the variance of the impact per kilowatt hour, and the size of the revision is large enough to change a payback by more than 40 percent and to cross a regulatory class boundary. The paper does not claim that the IVL ratio is a universal rate of decay. It claims that the ratio is a size, that the size is measurable, and that a planner who ignores it is carrying a distribution that is too narrow by a factor of about four.
 
 The paper proceeds from the literature to the framework, the data, the method, the results, the case, the robustness checks and the discussion. The appendix records the reproduction commands and the output files.
 
@@ -231,7 +238,7 @@ The ratio has a direct interpretation for a citation. A study that quotes the 20
 
 ### 6.2 The variance decomposition
 
-The decomposition is reported in Table 2. The mean impact is 87.75 kilograms per kilowatt hour. The within-vintage standard deviation is 12.95 and the between-vintage standard deviation is 54.26. The total standard deviation is 55.79. The between share is 94.61 percent.
+The decomposition is reported in Table 2. The distributional midpoint is 87.75 kilograms per kilowatt hour. It is the mean of the simulated mixture, not a physical estimate for a current battery, because the mixture gives weight to the 2017 measurement and the 2030 projection. The within-vintage standard deviation is 12.95 and the between-vintage standard deviation is 54.26. The total standard deviation is 55.79. The between share is 94.61 percent in the reference case with all four vintages.
 
 Table 2. Variance decomposition, reference case
 
@@ -243,7 +250,7 @@ Table 2. Variance decomposition, reference case
 
 The result is the opposite of the usual intuition. The published ranges are wide, and a reader who sees a range of 61 to 106 would reasonably expect the within-vintage uncertainty to dominate. It does not, because the distance between the midpoints is larger than the width of either range. The 2017 range ends at 200 and the 2019 range begins at 61, so the two ranges do not overlap at all. A draw from the 2017 distribution is always above a draw from the 2019 distribution, which is the definition of a between-vintage difference that the within-vintage spread cannot explain.
 
-The distribution of the simulated impact has a mean of 87.75, a median of 74.57, a 5th percentile of 16.99 and a 95th percentile of 189.86. The distribution is wide and it is not symmetric, because the four ranges have different widths and the lowest range is far from the highest. The 90 percent interval spans a factor of 11, which is the range that a planner should carry if the vintage is not known in advance.
+The distribution of the simulated impact has a distributional midpoint of 87.75, a median of 74.57, a 5th percentile of 16.99 and a 95th percentile of 189.86. The distribution is wide and it is not symmetric, because the four ranges have different widths and the lowest range is far from the highest. The 90 percent interval spans a factor of 11, which is the range that a planner should carry if the vintage is not known in advance.
 
 ![Figure 1. The four vintages and their ranges](../figures/p02_vintages.png)
 
@@ -325,7 +332,7 @@ The case makes the vintage effect concrete. The three vintages support three dif
 
 ### 8.1 Weights and distribution shape
 
-Table 5 reports the between share for the six variants. The reference case is 94.61 percent. The triangular distribution raises it to 97.23 percent, because the triangular shape concentrates the within-vintage mass near the midpoint and reduces the within component. The three measured vintages give 92.42 percent. The two IVL vintages give 91.74 percent, which is the cleanest same-team comparison and the closest to a controlled comparison. The fleet weights give 89.96 percent and the recent weights give 83.67 percent.
+Table 5 reports the between share for the six variants. The two-IVL pair gives 91.74 percent and the three measured vintages give 92.42 percent. The reference case with all four vintages, including the 2030 projection, gives 94.61 percent. The triangular distribution raises the reference case to 97.23 percent, because the triangular shape concentrates the within-vintage mass near the midpoint and reduces the within component. The fleet weights give 89.96 percent and the recent weights give 83.67 percent. The two-IVL pair is the cleanest same-team comparison and the closest to a controlled comparison. The reference case is an upper bound that includes the projection.
 
 Table 5. Between-vintage share under alternative assumptions
 
@@ -340,7 +347,7 @@ Table 5. Between-vintage share under alternative assumptions
 
 The range is 83.67 to 97.23 percent. Every variant is above 80 percent, and the lowest variant is the one that gives half the weight to the 2030 projection and 40 percent to 2020, which is the most favourable weighting for the within component. The conclusion that the between component dominates does not depend on the shape, the weights or the inclusion of the projection.
 
-The two-vintage case is the most important check. It uses only the 2017 and 2019 IVL editions, which share the institute, the method and the boundary, and gives 91.74 percent. The result cannot be attributed to the mix of sources, because the two sources are the same team measuring the same object five years apart.
+The two-vintage case is the most important check. It uses only the 2017 and 2019 IVL editions, which share the institute, the method and the boundary, and gives 91.74 percent. The result cannot be attributed to the mix of sources, because the two sources are the same team measuring the same object two years apart.
 
 ### 8.2 What would change the conclusion
 
@@ -395,7 +402,7 @@ The fourth limitation is the boundary. All four vintages are cell level. A pack 
 
 The fifth limitation is the projection. The 2030 value is a scenario, not a measurement. It enters the decomposition as a vintage with a weight, which is a strong assumption. The robustness check without the projection shows that the result does not depend on it, but the reference decomposition does include it.
 
-The sixth limitation is publication practice. A revision that raises an estimate is less likely to be reissued than one that lowers it, so the observed fall may overstate the typical revision. The paper therefore claims a direction and an order of magnitude for one well documented case, not a general rate of decay.
+The sixth limitation is publication practice. A revision that raises an estimate is less likely to be reissued than one that lowers it, so the observed fall may overstate the typical revision. The paper therefore claims a direction and a magnitude for one well documented case, not a general rate of decay.
 
 The seventh limitation is the regulatory analysis. The class boundaries are set by delegated acts and were not published in the text of the regulation at the time of writing. The paper tests the stability property that any boundary would require, not compliance with a specific threshold.
 
@@ -403,9 +410,13 @@ The seventh limitation is the regulatory analysis. The class boundaries are set 
 
 An impact estimate is a measurement of a production system at a moment, and it should be quoted with that moment attached. The two IVL editions show a revision of about a factor of two in two years, caused by scale, utilisation and the electricity mix rather than by a change in the physical process. A study quoted in 2026 with 2017 values therefore overstates the impact of a current battery by about a factor of two, and a sensitivity analysis inside one vintage cannot detect the error at all.
 
-The quantitative result is that the between vintage component accounts for 83.7 to 97.2 percent of the variance of the impact, depending on the weights and the shape, and that the within component is a small part of the total. For a 75 kilowatt hour pack the central impact falls from 13.13 to 6.26 tonnes between 2017 and 2019, and the carbon payback on an EU average grid falls from 128,676 to 61,397 kilometres. The vintage effect is larger than the effect of a 10 percent recycling credit and larger than the width of either published range.
+The quantitative result is that the between vintage component accounts for 91.74 percent of the variance on the two-IVL pair and 92.42 percent on the three measured vintages, with a range of 83.7 to 97.2 percent across the weighting and shape variants, and that the within component is a small part of the total. For a 75 kilowatt hour pack the central impact falls from 13.13 to 6.26 tonnes between 2017 and 2019, and the carbon payback on an EU average grid falls from 128,676 to 61,397 kilometres. The vintage effect is larger than the effect of a 10 percent recycling credit and larger than the width of either published range.
 
 The rule is short. Carry the impact per kilowatt hour as a dated distribution. Decompose the uncertainty into a within vintage and a between vintage part. Re-estimate the between part at every new edition. Let the regulation supply the date and the boundary that a citation omits. For a product plan to 2040 the binding quantities are cost per kilowatt hour and the compliance constraint, and both are dated like the carbon number.
+
+## Data and code availability
+
+The data are the four published ranges in Table 1, each cited to the document that reports it. The code that reproduces the decomposition, the payback and the figures is in the public repository at https://github.com/kajevic44-sudo/forecast2040-protocol, under `tools/p02_vintage_model.py` and `tools/p02_figures.py`. The archived version is available at https://doi.org/10.5281/zenodo.24937943. The support package contains the model outputs, the figures and the SHA256 manifest. No proprietary database is used.
 
 ## References
 

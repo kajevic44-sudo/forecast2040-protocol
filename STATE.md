@@ -191,6 +191,38 @@ https://zenodo.org/records/24937944. Files: P02_battery_lca_vintage_v2.pdf,
 199,162 bytes, md5 2c0c59b61fb508d141d9154eb0606a15. The record carries the
 same two related identifiers, the checksums match, and the DOI returns a 302.
 
+## 8 December 2026, P02 v2.1 published after review corrections
+
+P02. Version 2.1 published 8 December 2026 as a working paper, CC BY 4.0.
+DOI 10.5281/zenodo.24958540. Concept DOI 10.5281/zenodo.24937943. Record
+https://zenodo.org/records/24958540. Files: P02_battery_lca_vintage_v2.pdf,
+277,869 bytes, md5 c127ce2b45de7c6748b65db00886b14c, SHA256
+86ced1abc882782d5f90422bbe972dc10b58755b31ef7c88078f50c3f9d094be;
+P02_v2.1_support.zip, 193,999 bytes, md5 f82e73f59fa4c1215d18dc76c67ac998,
+SHA256 80d61dcd66925ba070fb0436adb60bbc9fb392125aafa2def7bf645c1dd43995.
+
+Corrections. The carbon footprint declaration date is 18 February 2025, not
+18 August 2025. The class-width claim is now conditional, because the delegated
+act that sets the width had not been published. The IVL editions are two years
+apart, not five. The distribution is narrower by a factor of about four, not an
+order of magnitude. The 87.75 value is labelled a distributional midpoint, not
+a physical estimate. The abstract leads with the 2.10 revision and the 91.74
+percent two-IVL share, with 92.42 percent measured-only and 94.61 percent in the
+reference case. The simulation results are unchanged.
+
+Package. The v2.1 package removes P02_INDEPENDENT_REVIEW.md and
+P02_REVIEW_RESPONSE.md, both of which contained the reviewer model name. It adds
+README.md and a fresh SHA256SUMS. The v2.0 package remains on the v2.0 record
+and is superseded.
+
+Next. P10 is not submittable in its current form. The post-1950 sentence treats
+a null as evidence of absence; the implied standard error is about 1.10 and the
+95 percent interval of about minus 2.15 to plus 2.16 contains the full-sample
+slope of minus 1.020070. P10 needs either a pre-specified TOST reported as
+inconclusive or a reframing as a register and business history paper. The
+register still has to be completed and put in the paper. No P10 link goes to a
+professor until that is done.
+
 Public state. Both records are open, owned by account 2040030, and display the
 title, author, ORCID, affiliation, description, keywords, licence, files and
 related works without error. The programme now has P01 under review at TFSC,
