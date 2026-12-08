@@ -1,0 +1,14 @@
+{
+  "voting_blocks": {
+    "Porsche_SE": 0.533,
+    "Lower_Saxony": 0.2,
+    "Qatar_Holding": 0.17,
+    "free_float_aggregate": 0.097
+  },
+  "top_three_share": 0.9030000000000001,
+  "hhi_lower_limit": 0.35298900000000005,
+  "hhi_upper_limit": 0.36239800000000005,
+  "effective_number_lower_limit": 2.759397126915711,
+  "effective_number_upper_limit": 2.8329494686803267,
+  "note": "The free-float aggregate is not one beneficial owner. The lower HHI is the limiting case as the residual is dispersed across many small holders; the upper HHI treats the whole free float as one block. The true HHI requires beneficial-owner-level voting data."
+}

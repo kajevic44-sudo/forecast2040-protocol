@@ -1,0 +1,252 @@
+{
+  "analysis_version": "review_reanalysis_2026-12-08",
+  "primary_definition": "annual change in bank-credit/GDP in calendar year t versus the single-year real equity return in calendar year t+5",
+  "complete_pair_count": 123,
+  "primary_regression": {
+    "n": 123,
+    "slope": -1.0200704066201562,
+    "intercept": 0.10665914999665689,
+    "hac_se_slope": 0.31395919063710187,
+    "hac_z_slope": -3.249054135189283,
+    "hac_p_normal_approx": 0.0011578944003242458,
+    "r_squared": 0.09216629718582359,
+    "hac_lags": 5,
+    "covariance_calendar_aware": true,
+    "pearson_correlation": -0.3035890267875696,
+    "spearman_correlation": -0.0556802126704042,
+    "spearman_p_unadjusted": 0.5407408516269211,
+    "first_start_year": 1872,
+    "last_start_year": 2015
+  },
+  "block_bootstrap_sensitivity": [
+    {
+      "block_length_calendar_years": 5,
+      "valid_block_starts": 111,
+      "reps": 5000,
+      "correlation_ci_low_2_5": -0.4048491896601627,
+      "correlation_ci_high_97_5": 0.07437332210473042,
+      "correlation_share_bootstrap_below_zero": 0.8888,
+      "slope_ci_low_2_5": -1.3225988057537272,
+      "slope_ci_high_97_5": 0.5933085665167737,
+      "slope_share_bootstrap_below_zero": 0.8888,
+      "status": "ok"
+    },
+    {
+      "block_length_calendar_years": 10,
+      "valid_block_starts": 96,
+      "reps": 5000,
+      "correlation_ci_low_2_5": -0.3958407814862781,
+      "correlation_ci_high_97_5": 0.09824146637715027,
+      "correlation_share_bootstrap_below_zero": 0.8676,
+      "slope_ci_low_2_5": -1.948081854627892,
+      "slope_ci_high_97_5": 0.8815319985998543,
+      "slope_share_bootstrap_below_zero": 0.8676,
+      "status": "ok"
+    },
+    {
+      "block_length_calendar_years": 15,
+      "valid_block_starts": 81,
+      "reps": 5000,
+      "correlation_ci_low_2_5": -0.3716168523587793,
+      "correlation_ci_high_97_5": 0.12136907139175883,
+      "correlation_share_bootstrap_below_zero": 0.853,
+      "slope_ci_low_2_5": -2.3509326223804763,
+      "slope_ci_high_97_5": 1.2175568890264152,
+      "slope_share_bootstrap_below_zero": 0.853,
+      "status": "ok"
+    },
+    {
+      "block_length_calendar_years": 20,
+      "valid_block_starts": 69,
+      "reps": 5000,
+      "correlation_ci_low_2_5": -0.2587369838056559,
+      "correlation_ci_high_97_5": 0.12285677811441204,
+      "correlation_share_bootstrap_below_zero": 0.8328,
+      "slope_ci_low_2_5": -2.49862285867519,
+      "slope_ci_high_97_5": 1.2312734639624079,
+      "slope_share_bootstrap_below_zero": 0.8328,
+      "status": "ok"
+    }
+  ],
+  "hac_lag_sensitivity": [
+    {
+      "hac_lags_calendar_years": 1,
+      "n": 123,
+      "slope": -1.0200704066201562,
+      "hac_se_slope": 0.44765558533105704,
+      "hac_z_slope": -2.2786946930769965,
+      "hac_p_normal_approx": 0.022685220439106743,
+      "r_squared": 0.09216629718582359
+    },
+    {
+      "hac_lags_calendar_years": 3,
+      "n": 123,
+      "slope": -1.0200704066201562,
+      "hac_se_slope": 0.34985417526006735,
+      "hac_z_slope": -2.9157016801696805,
+      "hac_p_normal_approx": 0.0035488965406814464,
+      "r_squared": 0.09216629718582359
+    },
+    {
+      "hac_lags_calendar_years": 5,
+      "n": 123,
+      "slope": -1.0200704066201562,
+      "hac_se_slope": 0.31395919063710187,
+      "hac_z_slope": -3.249054135189283,
+      "hac_p_normal_approx": 0.0011578944003242458,
+      "r_squared": 0.09216629718582359
+    },
+    {
+      "hac_lags_calendar_years": 10,
+      "n": 123,
+      "slope": -1.0200704066201562,
+      "hac_se_slope": 0.26984404319360833,
+      "hac_z_slope": -3.7802220665967186,
+      "hac_p_normal_approx": 0.00015668854356534203,
+      "r_squared": 0.09216629718582359
+    }
+  ],
+  "sample_sensitivity": [
+    {
+      "sample_definition": "all_available_pairs",
+      "n": 123,
+      "slope": -1.0200704066201562,
+      "intercept": 0.10665914999665689,
+      "hac_se_slope": 0.31395919063710187,
+      "hac_z_slope": -3.249054135189283,
+      "hac_p_normal_approx": 0.0011578944003242458,
+      "r_squared": 0.09216629718582359,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": -0.3035890267875696,
+      "spearman_correlation": -0.0556802126704042,
+      "spearman_p_unadjusted": 0.5407408516269211,
+      "first_start_year": 1872,
+      "last_start_year": 2015
+    },
+    {
+      "sample_definition": "exclude_actual_war_endpoint_years",
+      "n": 108,
+      "slope": 0.24160155769131675,
+      "intercept": 0.0990502908271801,
+      "hac_se_slope": 0.6293697800643856,
+      "hac_z_slope": 0.3838785485801376,
+      "hac_p_normal_approx": 0.701068466277903,
+      "r_squared": 0.0011047174200790044,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": 0.03323728960187492,
+      "spearman_correlation": 0.08470054644699315,
+      "spearman_p_unadjusted": 0.38344903707363553,
+      "first_start_year": 1872,
+      "last_start_year": 2015
+    },
+    {
+      "sample_definition": "exclude_broad_macro_disruption_endpoint_years",
+      "n": 113,
+      "slope": 0.0665045823652115,
+      "intercept": 0.10266218933484951,
+      "hac_se_slope": 0.5807288539627338,
+      "hac_z_slope": 0.11451916313681083,
+      "hac_p_normal_approx": 0.9088262563449216,
+      "r_squared": 9.206328497646243e-05,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": 0.009594961436937343,
+      "spearman_correlation": 0.04473650939463052,
+      "spearman_p_unadjusted": 0.6379951499211628,
+      "first_start_year": 1872,
+      "last_start_year": 2015
+    },
+    {
+      "sample_definition": "post_1950_start_and_target",
+      "n": 65,
+      "slope": 0.0023481787831316904,
+      "intercept": 0.11394937941902361,
+      "hac_se_slope": 1.0997767332556183,
+      "hac_z_slope": 0.002135141353809591,
+      "hac_p_normal_approx": 0.9982964049730633,
+      "r_squared": 6.519190609566294e-08,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": 0.00025532705711450704,
+      "spearman_correlation": 0.04310897599608906,
+      "spearman_p_unadjusted": 0.7331257582051557,
+      "first_start_year": 1951,
+      "last_start_year": 2015
+    },
+    {
+      "sample_definition": "post_1980_start_and_target",
+      "n": 36,
+      "slope": -1.5354049520437774,
+      "intercept": 0.13276705228494817,
+      "hac_se_slope": 1.0451464553492746,
+      "hac_z_slope": -1.4690811456951882,
+      "hac_p_normal_approx": 0.14181078103052008,
+      "r_squared": 0.036580553016730355,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": -0.19126043243894028,
+      "spearman_correlation": -0.24325546547771393,
+      "spearman_p_unadjusted": 0.15283182933502248,
+      "first_start_year": 1980,
+      "last_start_year": 2015
+    },
+    {
+      "sample_definition": "pre_1914_start_and_target",
+      "n": 37,
+      "slope": 0.2587670846958758,
+      "intercept": 0.07387402200497795,
+      "hac_se_slope": 0.2696377465741173,
+      "hac_z_slope": 0.9596841984612364,
+      "hac_p_normal_approx": 0.3372141783665261,
+      "r_squared": 0.006722271978184646,
+      "hac_lags": 5,
+      "covariance_calendar_aware": true,
+      "pearson_correlation": 0.08198946260456225,
+      "spearman_correlation": 0.032517608872670446,
+      "spearman_p_unadjusted": 0.8484798598645692,
+      "first_start_year": 1872,
+      "last_start_year": 1908
+    }
+  ],
+  "rolling_calendar_windows": {
+    "window_years": 40,
+    "minimum_complete_pairs": 20,
+    "n_windows": 103,
+    "median_correlation": -0.19815372326279257,
+    "share_negative": 0.7864077669902912
+  },
+  "volkswagen_hhi": {
+    "voting_blocks": {
+      "Porsche_SE": 0.533,
+      "Lower_Saxony": 0.2,
+      "Qatar_Holding": 0.17,
+      "free_float_aggregate": 0.097
+    },
+    "top_three_share": 0.9030000000000001,
+    "hhi_lower_limit": 0.35298900000000005,
+    "hhi_upper_limit": 0.36239800000000005,
+    "effective_number_lower_limit": 2.759397126915711,
+    "effective_number_upper_limit": 2.8329494686803267,
+    "note": "The free-float aggregate is not one beneficial owner. The lower HHI is the limiting case as the residual is dispersed across many small holders; the upper HHI treats the whole free float as one block. The true HHI requires beneficial-owner-level voting data."
+  },
+  "hac_lag_sensitivity_values": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "removed_method": "No n_eff = 123/5, Fisher interval or minimum-detectable-effect estimate is reported, because the primary outcome is one annual return at t+5, not a cumulative five-year return window. Dependence is handled through calendar-aware HAC and a block-length sensitivity analysis.",
+  "war_year_definitions": {
+    "actual_war_years": [
+      "1914-1918",
+      "1939-1945"
+    ],
+    "broader_macro_data_disruption_windows": [
+      "1914-1926",
+      "1944-1949"
+    ],
+    "warning": "Do not label the broader data-disruption windows as war years."
+  }
+}
