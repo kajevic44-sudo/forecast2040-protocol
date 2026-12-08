@@ -28,8 +28,13 @@ VINTAGES = {
     2017: (150.0, 200.0, "IVL 2017"),
     2019: (61.0, 106.0, "IVL 2019"),
     2020: (41.0, 89.0, "Xu et al. 2022"),
-    2030: (10.0, 45.0, "Xu et al. 2022 projection"),
+    2050: (10.0, 45.0, "Xu et al. 2022 projection"),
 }
+
+# The 2050 entry is a scenario, not a measurement. The primary decomposition
+# uses the three measured editions; the reference case adds the scenario.
+MEASURED_YEARS = (2017, 2019, 2020)
+SCENARIO_YEARS = (2050,)
 
 PACK_KWH = 75.0
 FLEET = 1_000_000
@@ -38,7 +43,6 @@ KWH_PER_KM = 0.18
 CHARGE_EFF = 0.90
 ICE_G_PER_KM = 120.0
 ICE_UPSTREAM = 1.20
-VEHICLE_GLIDER_T = 5.0
 GRID_SCENARIOS = {
     "clean grid, 50 g per kWh": 50.0,
     "EU average, 210 g per kWh": 210.0,
@@ -62,12 +66,13 @@ def vintage_stats() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def monte_carlo(n: int = 200_000) -> dict:
-    years = np.array(list(VINTAGES.keys()))
+def monte_carlo(years=None, n: int = 200_000, seed: int = 20261207) -> dict:
+    years = np.array(list(VINTAGES.keys()) if years is None else years)
+    rng = np.random.default_rng(seed)
     lo = np.array([VINTAGES[y][0] for y in years])
     hi = np.array([VINTAGES[y][1] for y in years])
-    idx = RNG.integers(0, len(years), n)
-    draws = RNG.uniform(lo[idx], hi[idx])
+    idx = rng.integers(0, len(years), n)
+    draws = rng.uniform(lo[idx], hi[idx])
     means = (lo + hi) / 2
     within = ((hi - lo) ** 2) / 12.0
     overall_mean = float(means.mean())
@@ -76,6 +81,7 @@ def monte_carlo(n: int = 200_000) -> dict:
     total = within_mean + between
     return {
         "draws": n,
+        "years": [int(y) for y in years],
         "mean": overall_mean,
         "sd_total": float(np.sqrt(total)),
         "sd_within": float(np.sqrt(within_mean)),
@@ -100,12 +106,12 @@ def revision() -> dict:
     m17 = np.mean(VINTAGES[2017][:2])
     m19 = np.mean(VINTAGES[2019][:2])
     m20 = np.mean(VINTAGES[2020][:2])
-    m30 = np.mean(VINTAGES[2030][:2])
+    m50 = np.mean(VINTAGES[2050][:2])
     return {
         "ratio_2017_2019_centre": m17 / m19,
         "ratio_2017_2019_conservative": VINTAGES[2017][0] / VINTAGES[2019][1],
         "ratio_2019_2020_centre": m19 / m20,
-        "ratio_2020_2030_centre": m20 / m30,
+        "ratio_2020_2050_centre": m20 / m50,
         "absolute_fall_2017_2019": m17 - m19,
     }
 
@@ -143,7 +149,8 @@ def payback(grid_g_per_kwh: float, battery_kg_per_kwh: float) -> dict:
 def main() -> None:
     stats = vintage_stats()
     stats.to_csv(OUT / "p02_vintages.csv", index=False)
-    mc = monte_carlo()
+    mc = monte_carlo(SCENARIO_YEARS + MEASURED_YEARS)
+    mc_measured = monte_carlo(MEASURED_YEARS)
     rev = revision()
     pay = pd.DataFrame([
         payback(g, (lo + hi) / 2)
@@ -162,6 +169,8 @@ def main() -> None:
     summary = {
         "vintages": stats.to_dict(orient="records"),
         "monte_carlo": mc,
+        "monte_carlo_measured": mc_measured,
+        "monte_carlo_reference": mc,
         "revision": rev,
         "payback": pay.to_dict(orient="records"),
         "recycling": recycling,
@@ -173,13 +182,18 @@ def main() -> None:
             "charge_efficiency": CHARGE_EFF,
             "ice_g_per_km": ICE_G_PER_KM,
             "ice_upstream_factor": ICE_UPSTREAM,
-            "vehicle_glider_t": VEHICLE_GLIDER_T,
+            "projection_year": 2050,
+            "measured_years": list(MEASURED_YEARS),
+            "scenario_years": list(SCENARIO_YEARS),
         },
     }
     (OUT / "p02_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
     print(stats.to_string(index=False))
-    print("\nMonte Carlo")
+    print("\nMonte Carlo, measured only")
+    for k, v in mc_measured.items():
+        print(f"  {k}: {v:.6g}" if isinstance(v, float) else f"  {k}: {v}")
+    print("\nMonte Carlo, reference with 2050")
     for k, v in mc.items():
         print(f"  {k}: {v:.6g}" if isinstance(v, float) else f"  {k}: {v}")
     print("\nRevision")

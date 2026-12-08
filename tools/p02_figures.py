@@ -28,26 +28,27 @@ S = json.loads((OUT / "p02_summary.json").read_text())
 
 # Figure 1: published ranges by vintage
 fig, ax = plt.subplots(figsize=(6.4, 3.4))
-for _, r in V.iterrows():
-    ax.plot([r["low"], r["high"]], [r["vintage"]] * 2, lw=7, solid_capstyle="butt",
+for i, (_, r) in enumerate(V.iterrows()):
+    ax.plot([r["low"], r["high"]], [i] * 2, lw=7, solid_capstyle="butt",
             color="#1f4e79" if r["vintage"] < 2025 else "#8faadc")
-    ax.plot([r["mean"]], [r["vintage"]], "o", color="white", mec="#1f4e79", ms=5)
-ax.set_yticks(V["vintage"].tolist())
+    ax.plot([r["mean"]], [i], "o", color="white", mec="#1f4e79", ms=5)
+ax.set_yticks(range(len(V)))
+ax.set_yticklabels([str(int(y)) for y in V["vintage"]])
 ax.set_xlabel("kg CO2 equivalent per kWh of cell capacity, cradle to gate")
-ax.set_ylabel("Vintage of the estimate")
-ax.set_title("Published impact ranges move more between vintages than inside one")
+ax.set_ylabel("Year of the estimate")
+ax.set_title("Published impact ranges move more between editions than inside one")
 ax.set_xlim(0, 215)
 fig.tight_layout()
 fig.savefig(FIG / "p02_vintages.png", bbox_inches="tight")
 plt.close(fig)
 
 # Figure 2: variance decomposition
-mc = S["monte_carlo"]
+mc = S["monte_carlo_measured"]
 fig, ax = plt.subplots(figsize=(6.4, 2.6))
-ax.barh(["Total variance"], [mc["var_within"]], color="#8faadc", label="Within vintage")
-ax.barh(["Total variance"], [mc["var_between"]], left=[mc["var_within"]], color="#1f4e79", label="Between vintages")
+ax.barh(["Total variance"], [mc["var_within"]], color="#8faadc", label="Within edition")
+ax.barh(["Total variance"], [mc["var_between"]], left=[mc["var_within"]], color="#1f4e79", label="Between editions")
 ax.set_xlabel("Variance of impact per kWh, squared kg per kWh")
-ax.set_title("Between vintage variance is " + f"{mc['share_between']*100:.1f}" + " percent of the total")
+ax.set_title("Between-edition variance is " + f"{mc['share_between']*100:.1f}" + " percent in the three measured editions")
 ax.legend(loc="lower right", frameon=False)
 fig.tight_layout()
 fig.savefig(FIG / "p02_variance.png", bbox_inches="tight")
@@ -58,7 +59,7 @@ grid = np.linspace(0, 700, 141)
 fig, ax = plt.subplots(figsize=(6.4, 3.4))
 colors = {2017: "#9e2a2b", 2019: "#1f4e79", 2020: "#2e7d32"}
 for _, r in V.iterrows():
-    if r["vintage"] == 2030:
+    if r["vintage"] == 2050:
         continue
     battery_t = r["mean"] * 75 / 1000
     bev = 0.18 * grid / 0.90
