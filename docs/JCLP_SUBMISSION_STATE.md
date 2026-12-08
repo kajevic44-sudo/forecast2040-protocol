@@ -50,3 +50,11 @@ Registration succeeded. Confirmation email from Journal of Cleaner Production re
 The earlier failure was caused by the free text institution, exactly as diagnosed. Nothing else in the form was wrong.
 
 Next: log in at https://www.editorialmanager.com/jclepro/ with the username above, choose Author Login, then Submit New Manuscript.
+
+## Submission attempt from the sandbox, 8 December 2026, 23:50
+
+Credentials verified: a scripted login to https://www.editorialmanager.com/jclepro/LoginAction.ashx with username kajevic44@gmail.com and the recorded password returns the author session and redirects to AuthorMainMenu.aspx. The account is active and the author role works.
+
+The submission itself could not be completed from the cloud browser. The Editorial Manager shell loads, but the content frame stays blank after login, and the article type list on SubSelectArticle.aspx is populated by client side code that never runs. The upload therefore has to be done in Armin's own browser, where the page renders correctly and the session is already open.
+
+Order of upload in Editorial Manager: Submit New Manuscript, article type Research paper, title, abstract, keywords, add author, then attach files as Cover Letter, Title Page, Manuscript, Highlights, then declarations, Build PDF, Approve.
