@@ -11,7 +11,7 @@ Ovaj dokument je radna verzija. Sve što piše provereno je na dan 8. decembra 2
 | P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Predat, u recenziji | Technological Forecasting and Social Change, broj TFS-D-26-12006 |
 | P05 | Prodaja inženjerskih firmi VW, event study | Objavljen radni papir | SSRN 7769139, Zenodo 24572738 |
 | P02 | Životni ciklus baterija, neizvesnost između generacija studija | Objavljena verzija 2.3, paket za časopis spreman | Zenodo 24982816, GitHub tag v1.3.23 |
-| P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Objavljena verzija 3.1, paket za časopis spreman | Zenodo 24937832 |
+| P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Objavljena verzija 3.1 | Zenodo 24983803, koncept 24937832, GitHub v1.3.24 |
 
 P01 je jedini rad koji je u pravoj recenziji. To znači da ga čita urednik i najverovatnije dva do tri recenzenta, i da će posle nekoliko nedelja ili meseci stići odluka: odbijanje, vraćanje na doradu ili prihvatanje. Status se prati u Editorial Manageru, ne po mejlu.
 
@@ -127,7 +127,6 @@ Ne šalje se disertacija u prvom mejlu. Ne obećava se da je rad prihvaćen. Ne 
 
 ## 8. Šta ja radim dalje
 
-- Objavljujem P10 v3.1 na Zenodo i GitHub, sa podrškom i heševima.
 - Prepravljam anonimizovanu verziju P10 za Business History.
 - Držim paket za Journal of Cleaner Production spreman i predajem ga čim pristup proradi.
 - Ažuriram ovaj dokument posle svake predaje.
