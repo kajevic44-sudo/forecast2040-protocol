@@ -1,0 +1,10 @@
+@page { size: A4; margin: 20mm 18mm 20mm 18mm; }
+body { font-family: "DejaVu Serif", Georgia, serif; font-size: 10.2pt; line-height: 1.42; color: #111; }
+header#title-block-header { display: none; }
+h1 { font-size: 17pt; margin: 0 0 4pt 0; }
+h2 { font-size: 12pt; margin: 14pt 0 4pt 0; }
+p { margin: 0 0 6pt 0; text-align: justify; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; margin: 6pt 0 8pt 0; }
+th, td { border: 0.4pt solid #777; padding: 3pt 4pt; text-align: left; vertical-align: top; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 14pt; }
+li { margin-bottom: 2.5pt; }
