@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 node_modules/
 *.html
+
+# Local one-time backup created by the P10 register builder
+data/reference/oem_history_v1.csv

@@ -1,11 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this protocol or the archived results, cite the repository and the paper."
-title: "Forecast 2040: a time-stamped panel protocol with a machine-checked split for long-horizon car demand"
+title: "Forecast 2040: forecasting, ownership and divestment evidence on the German automotive industry"
 abstract: >-
-  Code, data and results for a pre-registered rolling-origin forecast comparison of
-  thirteen models on a panel of seventeen European car markets, with two-way clustered
-  inference, split conformal intervals, a projection to 2040, and the information split
-  and the selection rule checked in Lean 4.
+  Code, data and results for four papers: a pre-registered rolling-origin comparison of
+  thirteen models on seventeen European car markets, with two-way clustered inference,
+  split conformal intervals, a projection to 2040, and the information split checked in
+  Lean 4; a vintage analysis of battery life cycle assessment; a dated ownership register
+  for German industry from 1937 to 2026 with a capital-cycle application; and an event
+  study of the Volkswagen divestment programme of 2025 and 2026.
 type: software
 authors:
   - family-names: Kajevic
@@ -13,8 +15,8 @@ authors:
     city: Ingolstadt
     country: DE
     orcid: "https://orcid.org/0009-0004-1241-8313"
-version: 2.6.0
-date-released: 2026-11-29
+version: 1.3.21
+date-released: 2026-12-08
 repository-code: "https://github.com/kajevic44-sudo/forecast2040-protocol"
 doi: "10.5281/zenodo.24516636"
 identifiers:
@@ -39,3 +41,7 @@ keywords:
   - formal verification
   - forecasting protocol
   - automotive demand
+  - ownership register
+  - capital cycle
+  - battery life cycle assessment
+  - event study

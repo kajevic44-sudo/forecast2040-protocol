@@ -4,6 +4,13 @@ Every number that appears in the manuscript is produced here and written to
 data/model/. The script is deliberately explicit: it prints what it computes,
 it writes the tables, and it fails loudly if a series is missing.
 
+Leads are joined on the calendar year, not on the row position. The source
+series has gaps, and dropping the war years creates more. A row shift would
+turn a five year lead into a two year lead across such a gap without any
+warning, which is the defect this version removes. Every lead is now the value
+of the target series in year t plus k, and it is missing when that year is
+missing from the source.
+
 Run with the project virtual environment:
     thesis/.venv/bin/python tools/p10_analysis.py
 """
@@ -23,6 +30,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 RNG = np.random.default_rng(20261124)
 WAR_YEARS = set(range(1914, 1925)) | set(range(1939, 1949))
+HORIZON = 5
 
 
 def load() -> pd.DataFrame:
@@ -31,8 +39,56 @@ def load() -> pd.DataFrame:
     # bridge the gaps and turn a five year change into a one year change, which
     # is the mistake this comment exists to prevent.
     d = d[["year", "eq_tr", "debtgdp"]].sort_values("year").reset_index(drop=True)
-    d["dcredit"] = d["debtgdp"].diff()
+    d["dcredit"] = calendar_diff(d, "debtgdp")
+    d["eq_lead5"] = lead(d, "eq_tr", HORIZON)
+    d["dcredit_lead5"] = lead(d, "dcredit", HORIZON)
+    d["eq_lag5"] = lead(d, "eq_tr", -HORIZON)
     return d
+
+
+def _by_year(d: pd.DataFrame, col: str) -> pd.Series:
+    return d.set_index("year")[col].sort_index()
+
+
+def lead(d: pd.DataFrame, col: str, k: int) -> pd.Series:
+    """Value of col in calendar year t plus k, missing when that year is absent."""
+    s = _by_year(d, col)
+    target = d["year"] + k
+    return pd.Series(s.reindex(target).to_numpy(), index=d.index)
+
+
+def calendar_diff(d: pd.DataFrame, col: str) -> pd.Series:
+    """Change against the previous calendar year, missing when it is absent."""
+    s = _by_year(d, col)
+    now = s.reindex(d["year"]).to_numpy()
+    before = s.reindex(d["year"] - 1).to_numpy()
+    return pd.Series(now - before, index=d.index)
+
+
+def forward_cumulative(d: pd.DataFrame, col: str, horizon: int = HORIZON) -> pd.Series:
+    """Cumulative return from year t plus 1 to year t plus horizon."""
+    s = _by_year(d, col)
+    out = []
+    for year in d["year"]:
+        window = [s.get(year + j, np.nan) for j in range(1, horizon + 1)]
+        if any(pd.isna(w) for w in window):
+            out.append(np.nan)
+        else:
+            out.append(float(np.prod([1.0 + w for w in window]) - 1.0))
+    return pd.Series(out, index=d.index)
+
+
+def gap_report(d: pd.DataFrame) -> dict:
+    """How many five year leads are lost because the target year is missing."""
+    rows = int(d["eq_tr"].notna().sum())
+    present = int(d["eq_lead5"].notna().sum())
+    shift_present = int(d["eq_tr"].shift(-HORIZON).notna().sum())
+    return {
+        "years_with_return": rows,
+        "leads_present_by_year": present,
+        "leads_present_by_row_shift": shift_present,
+        "difference": shift_present - present,
+    }
 
 
 def lag_table(d: pd.DataFrame) -> pd.DataFrame:
@@ -40,7 +96,7 @@ def lag_table(d: pd.DataFrame) -> pd.DataFrame:
     rows = []
     for k in range(-5, 6):
         x = d["dcredit"]
-        y = d["eq_tr"].shift(-k)
+        y = lead(d, "eq_tr", k)
         m = x.notna() & y.notna()
         n = int(m.sum())
         r = float(np.corrcoef(x[m], y[m])[0, 1])
@@ -55,19 +111,41 @@ def lag_table(d: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def hac_regression(y: np.ndarray, x: np.ndarray, lags: int) -> dict:
-    """OLS with Newey and West standard errors, computed directly."""
+def hac_regression(
+    y: np.ndarray, x: np.ndarray, lags: int, years: np.ndarray | None = None
+) -> dict:
+    """OLS with Newey and West standard errors, computed directly.
+
+    When years are supplied, a lag l pairs observations whose calendar years
+    differ by exactly l. Without them the estimator pairs rows, which is only
+    correct when every calendar year is present. The distinction matters here
+    because the credit ratio is missing for 1914 to 1926 and 1944 to 1949, so
+    the estimation sample has gaps even when no rows were dropped.
+    """
     n = len(y)
     X = np.column_stack([np.ones(n), x])
     beta, *_ = np.linalg.lstsq(X, y, rcond=None)
     resid = y - X @ beta
     xtx_inv = np.linalg.inv(X.T @ X)
+    Xe = X * resid[:, None]
     # Newey and West with Bartlett weights
-    S = (X * resid[:, None]).T @ (X * resid[:, None])
-    for lag in range(1, lags + 1):
-        w = 1 - lag / (lags + 1)
-        gamma = (X[lag:] * resid[lag:, None]).T @ (X[:-lag] * resid[:-lag, None])
-        S += w * (gamma + gamma.T)
+    S = Xe.T @ Xe
+    if years is None:
+        for lag in range(1, lags + 1):
+            w = 1 - lag / (lags + 1)
+            gamma = Xe[lag:].T @ Xe[:-lag]
+            S += w * (gamma + gamma.T)
+    else:
+        years = np.asarray(years)
+        position = {int(year): i for i, year in enumerate(years)}
+        for lag in range(1, lags + 1):
+            w = 1 - lag / (lags + 1)
+            gamma = np.zeros((X.shape[1], X.shape[1]))
+            for i, year in enumerate(years):
+                j = position.get(int(year) + lag)
+                if j is not None:
+                    gamma += np.outer(Xe[i], Xe[j])
+            S += w * (gamma + gamma.T)
     cov = xtx_inv @ S @ xtx_inv
     se = np.sqrt(np.diag(cov))
     t = beta / se
@@ -85,19 +163,35 @@ def hac_regression(y: np.ndarray, x: np.ndarray, lags: int) -> dict:
     }
 
 
-def block_bootstrap(d: pd.DataFrame, k: int = 5, block: int = 10, reps: int = 5000) -> dict:
-    """Moving block bootstrap for the correlation at horizon k."""
-    x = d["dcredit"].to_numpy()
-    y = d["eq_tr"].shift(-k).to_numpy()
-    m = ~np.isnan(x) & ~np.isnan(y)
-    x, y = x[m], y[m]
+def block_bootstrap(d: pd.DataFrame, k: int = HORIZON, block: int = 10, reps: int = 5000) -> dict:
+    """Moving block bootstrap for the correlation at horizon k.
+
+    Blocks are windows of consecutive calendar years, not windows of consecutive
+    rows. A block therefore never jumps a gap: every year inside it is present
+    in the pair sample. Drawing row blocks instead would treat 1913 and 1927 as
+    neighbours, which is the defect this version removes.
+    """
+    frame = pd.DataFrame(
+        {"year": d["year"], "x": d["dcredit"], "y": lead(d, "eq_tr", k)}
+    ).dropna()
+    frame = frame.sort_values("year").reset_index(drop=True)
+    x = frame["x"].to_numpy()
+    y = frame["y"].to_numpy()
+    years = frame["year"].to_numpy()
     n = len(x)
     point = float(np.corrcoef(x, y)[0, 1])
+    present = set(int(v) for v in years)
+    position = {int(year): i for i, year in enumerate(years)}
+    starts = [int(year) for year in years if all(int(year) + j in present for j in range(block))]
+    if not starts:
+        raise SystemExit("no consecutive calendar block of the requested length")
     draws = np.empty(reps)
     n_blocks = int(np.ceil(n / block))
     for i in range(reps):
-        starts = RNG.integers(0, n - block + 1, n_blocks)
-        idx = np.concatenate([np.arange(s, s + block) for s in starts])[:n]
+        chosen = RNG.choice(np.array(starts), n_blocks, replace=True)
+        idx = np.concatenate(
+            [[position[s + j] for j in range(block)] for s in chosen]
+        )[:n]
         draws[i] = np.corrcoef(x[idx], y[idx])[0, 1]
     return {
         "point": point,
@@ -106,6 +200,7 @@ def block_bootstrap(d: pd.DataFrame, k: int = 5, block: int = 10, reps: int = 50
         "share_below_zero": float((draws < 0).mean()),
         "reps": reps,
         "block": block,
+        "valid_starts": int(len(starts)),
     }
 
 
@@ -119,9 +214,12 @@ def subsamples(d: pd.DataFrame) -> pd.DataFrame:
     }
     rows = []
     for label, (a, b) in windows.items():
-        s = d[(d["year"] >= a) & (d["year"] <= b)]
+        # A pair belongs to the window only if both endpoints do. Otherwise a
+        # return from outside the window would be attributed to a credit change
+        # inside it, which is the same class of error as a row shift.
+        s = d[(d["year"] >= a) & (d["year"] + HORIZON <= b)]
         x = s["dcredit"]
-        y = s["eq_tr"].shift(-5)
+        y = s["eq_lead5"]
         m = x.notna() & y.notna()
         n = int(m.sum())
         r = float(np.corrcoef(x[m], y[m])[0, 1]) if n > 3 else np.nan
@@ -135,21 +233,30 @@ def subsamples(d: pd.DataFrame) -> pd.DataFrame:
 def exclusions(d: pd.DataFrame) -> pd.DataFrame:
     rows = []
     base = d.copy()
+    # Two definitions of the war exclusion. The strict one drops a pair when
+    # either endpoint falls in a war year, so no war return enters the estimate.
+    # The loose one drops only rows dated in a war year and is kept as a
+    # robustness row, because it still admits war returns as targets.
+    strict = base[
+        (~base["year"].isin(WAR_YEARS)) & (~(base["year"] + HORIZON).isin(WAR_YEARS))
+    ]
     variants = {
         "all years": base,
         "without 1923": base[base["year"] != 1923],
-        "without war years": base[~base["year"].isin(WAR_YEARS)],
-        "without 1923 and war years": base[(base["year"] != 1923) & (~base["year"].isin(WAR_YEARS))],
+        "without war years, both ends": strict,
+        "without war years, dated rows only": base[~base["year"].isin(WAR_YEARS)],
         "after 1950": base[base["year"] >= 1950],
     }
     for label, s in variants.items():
         x = s["dcredit"]
-        y = s["eq_tr"].shift(-5)
+        y = s["eq_lead5"]
         m = x.notna() & y.notna()
         n = int(m.sum())
         r = float(np.corrcoef(x[m], y[m])[0, 1])
         rho, p = stats.spearmanr(x[m], y[m])
-        reg = hac_regression(y[m].to_numpy(), x[m].to_numpy(), lags=5)
+        reg = hac_regression(
+            y[m].to_numpy(), x[m].to_numpy(), lags=5, years=s.loc[m, "year"].to_numpy()
+        )
         rows.append(
             {
                 "variant": label,
@@ -169,41 +276,45 @@ def exclusions(d: pd.DataFrame) -> pd.DataFrame:
 def reverse_test(d: pd.DataFrame) -> dict:
     """Does the five year return predict later credit growth?"""
     x = d["eq_tr"]
-    y = d["dcredit"].shift(-5)
+    y = d["dcredit_lead5"]
     m = x.notna() & y.notna()
-    reg = hac_regression(y[m].to_numpy(), x[m].to_numpy(), lags=5)
+    reg = hac_regression(
+        y[m].to_numpy(), x[m].to_numpy(), lags=5, years=d.loc[m, "year"].to_numpy()
+    )
     reg["correlation"] = float(np.corrcoef(x[m], y[m])[0, 1])
     return reg
 
 
-def cumulative_test(d: pd.DataFrame, horizon: int = 5) -> dict:
+def cumulative_test(d: pd.DataFrame, horizon: int = HORIZON) -> dict:
     """The five year cumulative real return instead of the single year return."""
-    growth = (1 + d["eq_tr"]).rolling(horizon).apply(np.prod, raw=True).shift(-horizon) - 1
-    pair = pd.concat([d["dcredit"], growth], axis=1).dropna()
-    x, y = pair.iloc[:, 0].to_numpy(), pair.iloc[:, 1].to_numpy()
-    reg = hac_regression(y, x, lags=horizon)
+    growth = forward_cumulative(d, "eq_tr", horizon)
+    pair = pd.concat([d[["year", "dcredit"]], growth.rename("growth")], axis=1).dropna()
+    x, y = pair["dcredit"].to_numpy(), pair["growth"].to_numpy()
+    reg = hac_regression(y, x, lags=horizon, years=pair["year"].to_numpy())
     reg["correlation"] = float(np.corrcoef(x, y)[0, 1])
     return reg
 
 
-def log_credit_test(d: pd.DataFrame, horizon: int = 5) -> dict:
-    """Log growth of the credit ratio as the regressor."""
-    lc = np.log(d["debtgdp"]).diff()
-    pair = pd.concat([lc, d["eq_tr"].shift(-horizon)], axis=1).dropna()
-    x, y = pair.iloc[:, 0].to_numpy(), pair.iloc[:, 1].to_numpy()
-    reg = hac_regression(y, x, lags=horizon)
+def log_credit_test(d: pd.DataFrame, horizon: int = HORIZON) -> dict:
+    """Log growth of the credit ratio as the regressor, on calendar years."""
+    lc = calendar_diff(d.assign(log_debt=np.log(d["debtgdp"])), "log_debt")
+    pair = pd.concat([d[["year"]], lc.rename("lc"), d["eq_lead5"]], axis=1).dropna()
+    x, y = pair["lc"].to_numpy(), pair["eq_lead5"].to_numpy()
+    reg = hac_regression(y, x, lags=horizon, years=pair["year"].to_numpy())
     reg["correlation"] = float(np.corrcoef(x, y)[0, 1])
     return reg
 
 
 def rolling_correlation(d: pd.DataFrame, window: int = 40) -> dict:
     x = d["dcredit"]
-    y = d["eq_tr"].shift(-5)
-    s = pd.DataFrame({"x": x, "y": y}).dropna()
+    y = d["eq_lead5"]
+    s = pd.DataFrame({"year": d["year"], "x": x, "y": y}).dropna()
     r = s["x"].rolling(window).corr(s["y"]).dropna()
+    years = s["year"].iloc[window - 1:].reset_index(drop=True)
     return {
         "window": window,
-        "first_year": int(s.index[min(window - 1, len(s) - 1)] + d["year"].iloc[0]),
+        "first_year": int(years.iloc[0]) if len(years) else None,
+        "last_year": int(years.iloc[-1]) if len(years) else None,
         "min": float(r.min()),
         "max": float(r.max()),
         "median": float(r.median()),
@@ -272,6 +383,10 @@ def main() -> None:
     d = load()
     print(f"years {int(d['year'].min())} to {int(d['year'].max())}, rows {len(d)}")
 
+    gaps = gap_report(d)
+    print("\nfive year leads, by calendar year against by row position")
+    print(json.dumps(gaps, indent=2))
+
     pw = power_block(123, 5, -0.303589)
     print("\npower and effective sample size")
     print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in pw.items()}, indent=2))
@@ -281,9 +396,14 @@ def main() -> None:
     print("\nlag correlations")
     print(lags.to_string(index=False))
 
-    pair5 = pd.concat([d["dcredit"], d["eq_tr"].shift(-5)], axis=1).dropna()
-    reg5 = hac_regression(pair5.iloc[:, 1].to_numpy(), pair5.iloc[:, 0].to_numpy(), lags=5)
-    reg5["correlation"] = float(pair5.iloc[:, 0].corr(pair5.iloc[:, 1]))
+    pair5 = pd.concat([d[["year", "dcredit"]], d["eq_lead5"]], axis=1).dropna()
+    reg5 = hac_regression(
+        pair5["eq_lead5"].to_numpy(),
+        pair5["dcredit"].to_numpy(),
+        lags=5,
+        years=pair5["year"].to_numpy(),
+    )
+    reg5["correlation"] = float(pair5["dcredit"].corr(pair5["eq_lead5"]))
     print("\nHAC regression, horizon 5")
     print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in reg5.items()}, indent=2))
 
@@ -326,10 +446,14 @@ def main() -> None:
     print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in own.items()}, indent=2))
 
     summary = {
+        "calendar_year_leads": True,
+        "gap_report": gaps,
         "lag_table": lags.to_dict(orient="records"),
         "regression_h5": reg5,
         "power": pw,
         "bootstrap_h5": boot,
+        "subsamples": subs.to_dict(orient="records"),
+        "exclusions": exc.to_dict(orient="records"),
         "reverse": rev,
         "cumulative": cum,
         "log_credit": logc,

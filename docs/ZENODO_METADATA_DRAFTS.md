@@ -2,16 +2,18 @@
 
 ## P10
 
-Status: published 7 December 2026. DOI 10.5281/zenodo.24937833. Record
-https://zenodo.org/records/24937833. Concept DOI 10.5281/zenodo.24937832.
+Status: published 8 December 2026 as version 3.0. DOI
+10.5281/zenodo.24976665. Record https://zenodo.org/records/24976665. Concept
+DOI 10.5281/zenodo.24937832. Supersedes version 2.0, DOI
+10.5281/zenodo.24937833, record 24937833, published 7 December 2026.
 
-Title: Who owns the plant and when they arrived: ownership layers and the capital cycle in German industry, 1870 to 2020
+Title: Who owns the plant and when they arrived: a dated ownership register for German industry, 1937 to 2026, with an application to the capital cycle
 
 Upload type: Publication, Working paper
 
-Publication date: 2026-12-07
+Publication date: 2026-12-08
 
-Version: 2.0
+Version: 3.0
 
 Language: English
 
@@ -19,17 +21,17 @@ License: Creative Commons Attribution 4.0 International
 
 Creator: Kajevic, Armin. ORCID 0009-0004-1241-8313. Independent researcher, Ingolstadt, Germany.
 
-Description: Ownership is usually described as a structure and rarely as a dated event. This paper builds a register of 63 dated ownership events in German industry between 1937 and 2026 and prices the capital cycle on 151 years of German data from 1870 to 2020. The annual change in bank credit to gross domestic product correlates with the real total equity return five years later at minus 0.303589 over 123 observations, with a HAC t statistic of minus 3.249054. The result does not survive the removal of the war years, where the correlation is plus 0.033237, and it is absent after 1950, where the correlation is 0.000255. The paper reports both halves of the result and treats the capital cycle as a pre-war phenomenon. Working paper, version 2.0, 7 December 2026. Code and data: https://github.com/kajevic44-sudo/forecast2040-protocol.
+Description: Ownership is usually described as a structure and rarely as a dated event. This paper builds a register of 38 ownership events and 25 context events in German industry between 1937 and 2026, with the seller, buyer, country, layer, instrument, stake, value, source and access date for each row. It then applies the register to the capital cycle on 151 years of German data from 1870 to 2020. The full-sample Pearson correlation between the annual change in the bank credit ratio and the real total equity return five years later is minus 0.303589 over 123 pairs, with a slope of minus 1.020070 and a HAC t statistic of minus 3.249054. The moving block bootstrap interval is minus 0.397723 to plus 0.101080 and contains zero. The effective-sample Fisher interval is minus 0.626 to plus 0.108 and also contains zero. The post-1950 coefficient is 0.002348 with a standard error of 1.0998 and a 95 percent interval of minus 2.153 to plus 2.158, which contains both zero and the full-sample slope. The paper treats the post-1950 estimate as uninformative, not as evidence that the relation is absent. The register distinguishes six layers (state, family, strategic, mixed, institutional and foreign state) and five control instruments (common shares, blocking minority, dual class shares, pyramid and joint venture contract). At Volkswagen, the voting rights at 31 December 2025 give a Herfindahl index of 0.362398 and an effective number of owners of 2.76. Working paper, version 3.0, 8 December 2026. Code and data: https://github.com/kajevic44-sudo/forecast2040-protocol.
 
-Keywords: ownership, corporate control, capital cycle, German industry, economic history, Volkswagen, reproducibility
+Keywords: ownership, ownership register, capital cycle, German industry, business history, corporate governance, Volkswagen, reproducibility
 
 Related identifiers:
-- isPartOf: 10.5281/zenodo.24516636 (the doctoral programme record)
 - isSupplementedBy: https://github.com/kajevic44-sudo/forecast2040-protocol (GitHub)
+- isSupplementedBy: https://github.com/kajevic44-sudo/forecast2040-protocol/releases/tag/v1.3.21 (release)
 
 Files:
-- P10_full.pdf, 35 pages, SHA256 e676dbfd2057af4cb2ae13d41e41f8656b31c9f1681939ba31fe35a4f91cbb4d
-- P10_v2.0_support.zip, SHA256 830f0039d2ddeb46775f547df572037b0e4080fae67419ac0d32bd79255f923f
+- P10_v3.0.pdf, 30 pages, 235,994 bytes, MD5 655fd4232fa056fdd11942e8b1dc6f82, SHA256 869733fc876e814ca424064e091aecacd8e61d6720c7bce98eb7acc0e0ca3a18
+- P10_v3.0_support.zip, 436,818 bytes, MD5 e02eea9fbb417215644f9cf54e5ed7a1, SHA256 c5a1d0fb6bfdeb15b3c9d78b0892b3ee77985353cf8373df4d5b866e0185d305
 
 ## P02
 

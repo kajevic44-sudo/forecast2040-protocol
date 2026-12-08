@@ -1,6 +1,6 @@
 # State of the dissertation build
 
-Updated 24 November 2026, 02:37 UTC.
+Updated 8 December 2026, 15:05 UTC.
 
 ## Chapters written
 
@@ -36,7 +36,8 @@ German registrations 2040 point 3161958.51, 95 percent interval 2563157.85 to
 0.0051, per horizon DM not significant after the overlap correction (p 0.0203
 at four years and 0.0161 at five). China Holt MASE 7.7778, p 0.9615, paths
 1.33, 2.10, 3.20 million. Capital cycle minus 0.303589 on 123 observations,
-band 0.180334, fragile after 1950 (slope minus 0.019, p 0.976). Ownership
+band 0.180334, post-1950 coefficient 0.002348 with standard error 1.0998 and
+95 percent interval minus 2.153 to plus 2.158, uninformative rather than absent. Ownership
 53.3, 20.0, 17.0, 9.7 percent of votes.
 
 ## Open defects recorded in the chapters
@@ -228,3 +229,49 @@ title, author, ORCID, affiliation, description, keywords, licence, files and
 related works without error. The programme now has P01 under review at TFSC,
 P05 on SSRN and Zenodo, and P10 and P02 on Zenodo. The next work is the
 dissertation revision, beginning with the panel framing and chapter 10.
+
+## 8 December 2026, P10 v3.0 published
+
+P10. Version 3.0 published 8 December 2026 as a working paper, CC BY 4.0.
+DOI 10.5281/zenodo.24976665. Concept DOI 10.5281/zenodo.24937832. Record
+https://zenodo.org/records/24976665. Files: P10_v3.0.pdf, 235,994 bytes,
+SHA256 869733fc876e814ca424064e091aecacd8e61d6720c7bce98eb7acc0e0ca3a18;
+P10_v3.0_support.zip, 436,818 bytes, SHA256
+c5a1d0fb6bfdeb15b3c9d78b0892b3ee77985353cf8373df4d5b866e0185d305.
+
+Title. Who owns the plant and when they arrived: a dated ownership register
+for German industry, 1937 to 2026, with an application to the capital cycle.
+
+Register. 63 rows, 38 ownership events and 25 context or duplicate rows. The
+38 events are reproduced in Appendix B. Six layers: 4 state, 3 family, 20
+strategic, 8 mixed, 2 institutional, 1 foreign state. Event types: 13
+acquisitions, 7 divestments, 5 joint ventures, 3 minority stakes, 2 mergers,
+2 bankruptcies and one each of founding, control transfer, nationalisation,
+privatisation, initial public offering and failed acquisition.
+
+Numbers. Full sample correlation minus 0.303589, n 123, slope minus 1.020070,
+HAC t minus 3.249054, p 0.001158. Bootstrap interval minus 0.397723 to plus
+0.101080. Effective-sample Fisher interval minus 0.626 to plus 0.108. Post-1950
+coefficient 0.002348, t 0.002135, implied standard error 1.0998, 95 percent
+interval minus 2.153 to plus 2.158. Volkswagen Herfindahl 0.362398, effective
+owners 2.76.
+
+Corrections. The old claims that the relation is absent after 1950 and that
+the disappearance is the finding are removed. The post-1950 estimate is
+described as uninformative, not as evidence of absence. The register is rebuilt
+from 63 dated rows. Appendix B is a six-column table that fits the page and
+reproduces all 38 events. The reference list is sorted and checked, and the
+Pearson and Spearman entries are separated.
+
+Reproduction. The packaged scripts were run on a clean copy of the archive and
+reproduced the three register CSV files, the Appendix B table, the three output
+tables and the summary JSON byte for byte. The support package has 21 files,
+README.md and SHA256SUMS, and no review files or model names.
+
+GitHub. The manuscript, PDF, register CSV files, coding note, Appendix B table,
+scripts and release note are committed as one P10 unit and tagged v1.3.21.
+
+Next. P10 goes to Business History first, with Enterprise and Society as the
+fallback. P02 goes to the International Journal of Life Cycle Assessment first,
+with the Journal of Cleaner Production as the fallback. P02 can be shared with
+professors now. P10 can be shared now that the clean v3.0 package is public.

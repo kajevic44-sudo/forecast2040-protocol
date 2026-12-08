@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.21, 8 December 2026
+
+P10 version 3.0, published on Zenodo as record 24976665 with DOI 10.5281/zenodo.24976665. The ownership register is rebuilt with six layers, five control instruments, 38 ownership events and 25 context or duplicate rows. The capital cycle is re-estimated on 151 years of German data: the full-sample correlation is minus 0.303589 over 123 pairs, the slope is minus 1.020070 with a HAC t statistic of minus 3.249054, and the post-1950 coefficient is 0.002348 with a standard error of 1.0998. The paper reports the bootstrap and effective-sample intervals, the Volkswagen Herfindahl index of 0.362398 and the effective number of owners of 2.76. The manuscript is 30 pages with 38 references. The release adds the register CSV files, the ownership coding note, the Appendix B table, the release note, the register builder and the capital-cycle analysis scripts.
+
 ## v1.3.19, 29 November 2026
 
 P05 version 2.6, wording only. The paragraph on what would change the conclusion now says that a four event mean of about minus 4 log points would be detected in 80 percent of repeated samples, so power is described as a probability of detection rather than a certainty. No data, result, table value or figure changes.

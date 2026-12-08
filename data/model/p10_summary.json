@@ -1,4 +1,11 @@
 {
+  "calendar_year_leads": true,
+  "gap_report": {
+    "years_with_return": 151,
+    "leads_present_by_year": 146,
+    "leads_present_by_row_shift": 146,
+    "difference": 0
+  },
   "lag_table": [
     {
       "horizon": -5,
@@ -70,9 +77,9 @@
   "regression_h5": {
     "slope": -1.0200704066201562,
     "intercept": 0.10665914999665689,
-    "se_slope": 0.2877368793410022,
-    "t_slope": -3.5451500306683044,
-    "p_slope": 0.0003923896724316034,
+    "se_slope": 0.31395919063710187,
+    "t_slope": -3.249054135189283,
+    "p_slope": 0.001157894400324322,
     "r2": 0.09216629718582359,
     "n": 123,
     "lags": 5,
@@ -98,18 +105,108 @@
   },
   "bootstrap_h5": {
     "point": -0.3035890267875696,
-    "ci_low": -0.4834763048556059,
-    "ci_high": 0.06433009677663792,
-    "share_below_zero": 0.9384,
+    "ci_low": -0.3977233475206383,
+    "ci_high": 0.10108015077615709,
+    "share_below_zero": 0.8632,
     "reps": 5000,
-    "block": 10
+    "block": 10,
+    "valid_starts": 96
   },
+  "subsamples": [
+    {
+      "window": "1870 to 1913",
+      "n": 37,
+      "correlation": 0.081989,
+      "slope": 0.258767
+    },
+    {
+      "window": "1914 to 1948",
+      "n": 16,
+      "correlation": -0.688277,
+      "slope": -1.380261
+    },
+    {
+      "window": "1949 to 1990",
+      "n": 35,
+      "correlation": 0.267768,
+      "slope": 3.622206
+    },
+    {
+      "window": "1991 to 2020",
+      "n": 25,
+      "correlation": -0.221141,
+      "slope": -1.442484
+    },
+    {
+      "window": "1870 to 2020",
+      "n": 123,
+      "correlation": -0.303589,
+      "slope": -1.02007
+    }
+  ],
+  "exclusions": [
+    {
+      "variant": "all years",
+      "n": 123,
+      "pearson": -0.303589,
+      "spearman": -0.05568,
+      "spearman_p": 0.540741,
+      "hac_slope": -1.02007,
+      "hac_t": -3.249054,
+      "hac_p": 0.001158,
+      "r2": 0.092166
+    },
+    {
+      "variant": "without 1923",
+      "n": 123,
+      "pearson": -0.303589,
+      "spearman": -0.05568,
+      "spearman_p": 0.540741,
+      "hac_slope": -1.02007,
+      "hac_t": -3.249054,
+      "hac_p": 0.001158,
+      "r2": 0.092166
+    },
+    {
+      "variant": "without war years, both ends",
+      "n": 108,
+      "pearson": 0.033237,
+      "spearman": 0.084701,
+      "spearman_p": 0.383449,
+      "hac_slope": 0.241602,
+      "hac_t": 0.383879,
+      "hac_p": 0.701068,
+      "r2": 0.001105
+    },
+    {
+      "variant": "without war years, dated rows only",
+      "n": 118,
+      "pearson": 0.004308,
+      "spearman": 0.017737,
+      "spearman_p": 0.848809,
+      "hac_slope": 0.030182,
+      "hac_t": 0.053118,
+      "hac_p": 0.957638,
+      "r2": 1.9e-05
+    },
+    {
+      "variant": "after 1950",
+      "n": 65,
+      "pearson": 0.000255,
+      "spearman": 0.043109,
+      "spearman_p": 0.733126,
+      "hac_slope": 0.002348,
+      "hac_t": 0.002135,
+      "hac_p": 0.998296,
+      "r2": 0.0
+    }
+  ],
   "reverse": {
     "slope": 4.36241594090495e-13,
     "intercept": 0.018848725806313655,
-    "se_slope": 3.5206268179036445e-12,
-    "t_slope": 0.12391020595311344,
-    "p_slope": 0.9013863720458111,
+    "se_slope": 3.6199541051975487e-12,
+    "t_slope": 0.12051025549305641,
+    "p_slope": 0.9040789561434464,
     "r2": 2.854872226731864e-06,
     "n": 125,
     "lags": 5,
@@ -118,9 +215,9 @@
   "cumulative": {
     "slope": -1.6226538337650198,
     "intercept": 0.6075633671271882,
-    "se_slope": 1.1354879844364212,
-    "t_slope": -1.4290365516905004,
-    "p_slope": 0.15299372803543054,
+    "se_slope": 1.0535528146317925,
+    "t_slope": -1.5401732226704963,
+    "p_slope": 0.1235181351503436,
     "r2": 0.02221304005268554,
     "n": 123,
     "lags": 5,
@@ -129,9 +226,9 @@
   "log_credit": {
     "slope": -0.16829810981513793,
     "intercept": 0.09336877477313096,
-    "se_slope": 0.2263527700759285,
-    "t_slope": -0.7435213174492341,
-    "p_slope": 0.4571661201900197,
+    "se_slope": 0.2757991704250496,
+    "t_slope": -0.6102197825894989,
+    "p_slope": 0.5417162268860267,
     "r2": 0.006606926436950378,
     "n": 123,
     "lags": 5,
@@ -140,6 +237,7 @@
   "rolling": {
     "window": 40,
     "first_year": 1911,
+    "last_year": 2015,
     "min": -0.5933116643907581,
     "max": 0.24674842787558124,
     "median": -0.2914587614434083,
