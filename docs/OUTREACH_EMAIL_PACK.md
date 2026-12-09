@@ -25,7 +25,9 @@ I attach six documents, so that you can judge the work without opening the full 
 
 Three of these are under review at journals, one is published as a working paper and archived with a DOI. The record is at https://orcid.org/0009-0004-1241-8313, the working paper is at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139, the ownership paper is at https://doi.org/10.5281/zenodo.25017675, and the code and data are at https://github.com/kajevic44-sudo/forecast2040-protocol.
 
-I am looking for a supervisor and an institution where this programme could be examined as a doctorate. I am not asking for funding for the research, which is complete, but for academic supervision and an examination. I would also be glad to contribute as a guest lecturer without remuneration while the doctorate is prepared, on strategy, artificial intelligence strategy, the automotive industry, data science and the economics of the transition.
+I am looking for a supervisor and an institution where this programme could be examined as a doctorate. I am not asking for funding for the research, which is complete, but for academic supervision and an examination.
+
+Alongside the doctorate, I would be glad to teach. I can offer courses or single lectures on strategy, artificial intelligence strategy, the automotive industry, data science and the economics of the transition, built on twenty years of practice and on the data in this programme. I would do this without remuneration while the doctorate is prepared. The teaching can be delivered online, and I can travel to your institution when the schedule requires it, so distance is not an obstacle.
 
 The full dissertation is available on request. I have kept it out of this first message because it is 230 pages, and because I am aligning its annexes with the published versions of the papers before anyone reads it as a thesis.
 
