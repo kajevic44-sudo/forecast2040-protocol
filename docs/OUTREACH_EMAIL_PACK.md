@@ -27,7 +27,7 @@ Three of these are under review at journals, one is published as a working paper
 
 I am looking for a supervisor and an institution where this programme could be examined as a doctorate. I am not asking for funding for the research, which is complete, but for academic supervision and an examination.
 
-Alongside the doctorate, I would be glad to teach. I can offer courses or single lectures on strategy, artificial intelligence strategy, the automotive industry, data science and the economics of the transition, built on twenty years of practice and on the data in this programme. I would do this without remuneration while the doctorate is prepared. The teaching can be delivered online, and I can travel to your institution when the schedule requires it, so distance is not an obstacle.
+Separately, and independently of the doctorate, I would be glad to teach at your institution. I can offer a course or single lectures on strategy, artificial intelligence strategy, the automotive industry, data science and the economics of the transition, built on twenty years of practice and on the data in this programme. I would do this without remuneration, and if your department has a docent or visiting lecturer position, I would be glad to be considered for it. The teaching can be delivered online, and I can travel to your institution when the schedule requires it, so distance is not an obstacle. This offer stands on its own and does not depend on the outcome of my doctoral enquiry.
 
 The full dissertation is available on request. I have kept it out of this first message because it is 230 pages, and because I am aligning its annexes with the published versions of the papers before anyone reads it as a thesis.
 
@@ -62,3 +62,5 @@ Ako traži kod, šalje se GitHub link, nikad arhiva u prilogu.
 Ako traži kraće, šalje se samo CV, research statement i P01, a ostalo kroz linkove.
 
 Ne šalje se isti mejl na više adresa u istom danu, i ne stavlja se više profesora u CC.
+
+Ponuda za predavanja je namerno odvojena od doktorata i to u mejlu piše. Doktorat je cilj, docentura ili gostujuća nastava je zasebna ponuda koja ne zavisi od ishoda doktorata i ne služi kao zamena za njega. Ako profesor pita da li tražiš jedno ili drugo, odgovor je: prvo doktorat, a nastava je dodatna ponuda koju možeš da prihvatiš ili ne, i nijedno ne uslovljava drugo. Ako proceniš da za nekog profesora nastava ne treba da stoji u prvom mejlu, taj pasus se briše bez posledica po ostatak teksta, jer počinje sa Separately.
