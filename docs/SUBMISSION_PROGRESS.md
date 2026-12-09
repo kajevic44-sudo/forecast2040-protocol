@@ -1,6 +1,6 @@
 # Submission progress
 
-Last updated 8 December 2026.
+Last updated 9 December 2026.
 
 ## Papers
 
@@ -8,8 +8,8 @@ Last updated 8 December 2026.
 |---|---|---|---|---|---|
 | P01 | 2.5.1 | GitHub, tag v1.3.23 and later | Technological Forecasting and Social Change | Submitted, manuscript TFS-D-26-12006, under review | 27 November 2026 |
 | P05 | 2.6 | SSRN 7769139, Zenodo 24572738 | none planned | Working paper published | 29 November 2026 |
-| P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production | Pack ready, submission blocked at the Elsevier single sign on | pending |
-| P10 | 3.1 | Zenodo 24983803, concept 24937832, GitHub tag v1.3.24 | Business History | Pack not yet built, anonymised version needs updating from 3.0 to 3.1 | pending |
+| P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production | Submitted, manuscript JCLEPRO-D-26-42328, with editor | 9 December 2026 |
+| P10 | 3.2 | Zenodo 24983803 holds v3.1, concept 24937832, GitHub tag v1.3.24 | Business History | Register audit complete, anonymised v3.2 in preparation | 9 December 2026 |
 
 ## Log
 
@@ -37,3 +37,14 @@ P10 anonymised Business History version updated to v3.1: abstract reduced to 150
 ## 9 December 2026
 
 External review of P10 BH v3.1 raised historical coding issues in the ownership register: Volkswagen 1937 DAF structure, 1945 trusteeship, 1949 transfer, 1960 split of 60 percent private, 20 percent federal, 20 percent Lower Saxony; Porsche 2008 exposure of 42.6 percent shares plus 31.5 percent cash settled options, not 74 percent shares; Volkswagen 49.9 percent of Porsche AG in 2009 and 100 percent only in 2012; Geely is private, not foreign state linked; transaction status must separate announcement, signature and completion for Italdesign, IAV, Everllence and Bugatti Rimac. Statistical wording on overlapping windows and on HAC versus bootstrap also needs correction. Decision: hold the Business History submission and prepare P10 v3.2 as a historical ownership data audit.
+
+## 9 December 2026
+
+P10 version 3.2 completed. The register schema grew from 18 to 23 fields with announcement, agreement and completion dates, transaction status and stake type. Corrected records: Volkswagen 1937 coded as a party layer subsidiary founding, 1945 and 1949 as trusteeship and trusteeship transfer rather than purchase and nationalisation, 1960 as 60 percent private with two 20 percent state blocks and a statutory blocking minority, Porsche 2008 as 42.6 percent common shares plus options for 31.5 percent, Porsche AG split into 49.9 percent on 7 December 2009 and 50.1 percent on 1 August 2012, Geely and Volvo moved to the foreign private layer, Italdesign stake left undisclosed, IAV and Everllence coded as signed rather than completed, Bugatti Rimac and the Rimac Group stake added as separate 2026 events. Rows 63 to 65, ownership and control events 38 to 40, context rows 25 unchanged. The Herfindahl bound, the top-three voting share and every capital cycle coefficient are unchanged. Statistical wording on the HAC lag sensitivity, the overlapping windows and the pre-war claim corrected in line with the reviewer. Changelog docs/P10_V32_CHANGELOG.md. Manuscript papers/P10_v32.md, 21 pages rendered. The Business History version must be rebuilt in APA 7 within the 8,000 to 10,000 word limit.
+
+## Next actions, 9 December 2026
+
+1. Build and submit the anonymised Business History version from v3.2 in APA 7, abstract 150 words, seven keywords, three footnotes at most, register moved to supplemental material.
+2. Publish P10 v3.2 on Zenodo as a new version of the concept DOI 10.5281/zenodo.24937832 and tag the repository, so that the archived version matches the submitted manuscript.
+3. Check that ORCID lists five works, then add the P01 year and the SSRN link for P05 if the form allows.
+4. Send the first professor emails from docs/OUTREACH_MASTER_PLAN_SR.md once P10 is submitted.

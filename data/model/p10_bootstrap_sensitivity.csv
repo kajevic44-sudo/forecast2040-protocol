@@ -1,0 +1,5 @@
+block_length_calendar_years,valid_block_starts,reps,correlation_ci_low,correlation_ci_high,share_below_zero
+5,111,5000,-0.404849,0.074373,0.8888
+10,96,5000,-0.395841,0.098241,0.8676
+15,81,5000,-0.371617,0.121369,0.853
+20,69,5000,-0.258737,0.122857,0.8328

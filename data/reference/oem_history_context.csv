@@ -1,26 +1,26 @@
-id,year,target,event,event_type,ownership_event,seller,buyer,country,layer,instrument,stake_pct,value_eur_m,source,source_url,access_date,confidence,notes
-8,1972,Audi,Audi 80 launched,model_launch,0,,,DE,none,none,,,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-08,Context event.,
-9,1973,Auto industry,First oil shock,crisis,0,,,GLOBAL,none,none,,,JST Macrohistory Database; oil price history,https://www.macrohistory.net/database/,2026-12-08,Context event.,
-10,1980,Audi,Quattro launched,model_launch,0,,,DE,none,none,,,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-08,Context event.,
-12,1985,Audi,Audi AG established as a separate brand,restructuring,0,,,DE,none,none,,,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-08,Context event.,
-15,1994,China,Automotive industry policy: 50/50 rule for foreign assemblers,regulation,0,,,CN,none,none,,,China automotive industry policy 1994,https://www.gov.cn/,2026-12-08,Context event.,
-21,2002,Volkswagen,Transparent factory opened in Dresden,plant_open,0,,,DE,none,none,,,"Volkswagen Group, history",https://www.volkswagen-group.com/en/company/history-15562,2026-12-08,Context event.,
-25,2008,Global industry,Financial crisis and state aid,crisis,0,,,GLOBAL,none,none,,,JST Macrohistory Database,https://www.macrohistory.net/database/,2026-12-08,Context event.,
-29,2009,Germany,"Scrappage premium of 2,500 euro per vehicle",regulation,0,,,DE,none,none,,,"KBA, scrappage programme",https://www.kba.de/EN/Home/home_node.html,2026-12-08,Context event.,
-32,2010,NUMMI,NUMMI plant closed,plant_close,0,,,US,none,none,,,"Toyota, press release, 2010",https://global.toyota/en/,2026-12-08,Context event.,
-34,2015,Volkswagen,Diesel emissions scandal,crisis,0,,,DE/US,none,none,,,"EPA, notice of violation, 2015",https://www.epa.gov/,2026-12-08,Context event.,
-37,2018,Lamborghini,Urus launched,model_launch,0,,,IT,none,none,,,"Lamborghini, history",https://www.lamborghini.com/en-en/history,2026-12-08,Context event.,
-38,2018,Renault Nissan,Ghosn arrest; alliance crisis,crisis,0,,,FR/JP,none,none,,,"Reuters, 2018",https://www.reuters.com/,2026-12-08,Context event.,
-39,2019,Volkswagen,Zwickau plant converted to electric vehicles,plant_open,0,,,DE,none,none,,,"Volkswagen Group, press release, 2019",https://www.volkswagen-group.com/en/company/history-15562,2026-12-08,Context event.,
-40,2020,Global industry,COVID-19 pandemic and plant shutdowns,crisis,0,,,GLOBAL,none,none,,,"ACEA, 2020",https://www.acea.auto/,2026-12-08,Context event.,
-41,2020,Cariad,Cariad founded as Volkswagen's software unit,restructuring,0,,,DE,none,none,,,"Volkswagen Group, press release, 2020",https://www.volkswagen-group.com/en/company/history-15562,2026-12-08,Context event.,
-43,2021,Nissan,Nissan closes its Barcelona plant,plant_close,0,,,ES,none,none,,,"Nissan, press release, 2021",https://global.nissannews.com/en/releases/,2026-12-08,Context event.,
-45,2022,Global industry,Supply chain and energy crisis,crisis,0,,,GLOBAL,none,none,,,"ACEA, 2022",https://www.acea.auto/,2026-12-08,Context event.,
-48,2023,BYD,"BYD announces a plant in Szeged, Hungary",plant_open,0,,,HU,none,none,,,"BYD, press release, 2023",https://www.bydglobal.com/,2026-12-08,Context event.,
-49,2023,CATL,CATL announces a 100 GWh plant in Debrecen,plant_open,0,,,HU,none,none,,,"CATL, press release, 2023",https://www.catl.com/en/,2026-12-08,Context event.,
-50,2024,European Union,Tariffs on Chinese electric vehicles,regulation,0,,,EU,none,none,,,"European Commission, 2024",https://ec.europa.eu/commission/presscorner/,2026-12-08,Context event.,
-53,2024,Volkswagen,Volkswagen announces German plant closures,plant_close,0,,,DE,none,none,,,"Volkswagen Group, press release, 2024",https://www.volkswagen-group.com/en/company/history-15562,2026-12-08,Context event.,
-54,2025,Audi,Audi closes its Brussels plant,plant_close,0,,,BE,none,none,,,"Audi, press release, 2025",https://www.audi.com/en/company/history.html,2026-12-08,Context event.,
-55,2025,Volkswagen,Volkswagen ends production in Dresden,plant_close,0,,,DE,none,none,,,"Volkswagen Group, press release, 2025",https://www.volkswagen-group.com/en/company/history-15562,2026-12-08,Context event.,
-56,2026,BYD,BYD starts production in Szeged,plant_open,0,,,HU,none,none,,,"Reuters, 9 June 2026",https://www.reuters.com/,2026-12-08,Context event.,
-61,2023,XPeng,Valuation detail for the XPeng minority stake,minority_stake,0,XPeng,Volkswagen,CN,strategic,common_share,4.99,640,"CNBC, 26 July 2023",https://www.cnbc.com/2023/07/26/volkswagen-xpeng-to-develop-two-new-evs-for-china.html,2026-12-08,Duplicate of event 47; retained for the USD valuation.,
+id,year,target,event,event_type,ownership_event,seller,buyer,country,layer,instrument,stake_pct,stake_type,value_eur_m,announcement_date,agreement_date,completion_date,transaction_status,source,source_url,access_date,confidence,notes
+8,1972,Audi,Audi 80 launched,model_launch,0,,,DE,none,none,,,,,,,not_applicable,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-09,high,Context event.
+9,1973,Auto industry,First oil shock,crisis,0,,,GLOBAL,none,none,,,,,,,not_applicable,JST Macrohistory Database; oil price history,https://www.macrohistory.net/database/,2026-12-09,high,Context event.
+10,1980,Audi,Quattro launched,model_launch,0,,,DE,none,none,,,,,,,not_applicable,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-09,high,Context event.
+12,1985,Audi,Audi AG established as a separate brand,restructuring,0,,,DE,none,none,,,,,,,not_applicable,"Audi, history",https://www.audi.com/en/company/history.html,2026-12-09,high,Context event.
+15,1994,China,Automotive industry policy: 50/50 rule for foreign assemblers,regulation,0,,,CN,none,none,,,,,,,not_applicable,China automotive industry policy 1994,https://www.gov.cn/,2026-12-09,high,Context event.
+21,2002,Volkswagen,Transparent factory opened in Dresden,plant_open,0,,,DE,none,none,,,,,,,not_applicable,"Volkswagen Group, history",https://www.volkswagen-group.com/en/history-15914,2026-12-09,high,Context event.
+25,2008,Global industry,Financial crisis and state aid,crisis,0,,,GLOBAL,none,none,,,,,,,not_applicable,JST Macrohistory Database,https://www.macrohistory.net/database/,2026-12-09,high,Context event.
+29,2009,Germany,"Scrappage premium of 2,500 euro per vehicle",regulation,0,,,DE,none,none,,,,,,,not_applicable,"KBA, scrappage programme",https://www.kba.de/EN/Home/home_node.html,2026-12-09,high,Context event.
+32,2010,NUMMI,NUMMI plant closed,plant_close,0,,,US,none,none,,,,,,,not_applicable,"Toyota, press release, 2010",https://global.toyota/en/,2026-12-09,high,Context event.
+34,2015,Volkswagen,Diesel emissions scandal,crisis,0,,,DE/US,none,none,,,,,,,not_applicable,"EPA, notice of violation, 2015",https://www.epa.gov/,2026-12-09,high,Context event.
+37,2018,Lamborghini,Urus launched,model_launch,0,,,IT,none,none,,,,,,,not_applicable,"Lamborghini, history",https://www.lamborghini.com/en-en/history,2026-12-09,high,Context event.
+38,2018,Renault Nissan,Ghosn arrest; alliance crisis,crisis,0,,,FR/JP,none,none,,,,,,,not_applicable,"Reuters, 2018",https://www.reuters.com/,2026-12-09,high,Context event.
+39,2019,Volkswagen,Zwickau plant converted to electric vehicles,plant_open,0,,,DE,none,none,,,,,,,not_applicable,"Volkswagen Group, press release, 2019",https://www.volkswagen-group.com/en/history-15914,2026-12-09,high,Context event.
+40,2020,Global industry,COVID-19 pandemic and plant shutdowns,crisis,0,,,GLOBAL,none,none,,,,,,,not_applicable,"ACEA, 2020",https://www.acea.auto/,2026-12-09,high,Context event.
+41,2020,Cariad,Cariad founded as Volkswagen's software unit,restructuring,0,,,DE,none,none,,,,,,,not_applicable,"Volkswagen Group, press release, 2020",https://www.volkswagen-group.com/en/history-15914,2026-12-09,high,Context event.
+43,2021,Nissan,Nissan closes its Barcelona plant,plant_close,0,,,ES,none,none,,,,,,,not_applicable,"Nissan, press release, 2021",https://global.nissannews.com/en/releases/,2026-12-09,high,Context event.
+45,2022,Global industry,Supply chain and energy crisis,crisis,0,,,GLOBAL,none,none,,,,,,,not_applicable,"ACEA, 2022",https://www.acea.auto/,2026-12-09,high,Context event.
+48,2023,BYD,"BYD announces a plant in Szeged, Hungary",plant_open,0,,,HU,none,none,,,,,,,not_applicable,"BYD, press release, 2023",https://www.bydglobal.com/,2026-12-09,high,Context event.
+49,2023,CATL,CATL announces a 100 GWh plant in Debrecen,plant_open,0,,,HU,none,none,,,,,,,not_applicable,"CATL, press release, 2023",https://www.catl.com/en/,2026-12-09,high,Context event.
+50,2024,European Union,Tariffs on Chinese electric vehicles,regulation,0,,,EU,none,none,,,,,,,not_applicable,"European Commission, 2024",https://ec.europa.eu/commission/presscorner/,2026-12-09,high,Context event.
+53,2024,Volkswagen,Volkswagen announces German plant closures,plant_close,0,,,DE,none,none,,,,,,,not_applicable,"Volkswagen Group, press release, 2024",https://www.volkswagen-group.com/en/history-15914,2026-12-09,high,Context event.
+54,2025,Audi,Audi closes its Brussels plant,plant_close,0,,,BE,none,none,,,,,,,not_applicable,"Audi, press release, 2025",https://www.audi.com/en/company/history.html,2026-12-09,high,Context event.
+55,2025,Volkswagen,Volkswagen ends production in Dresden,plant_close,0,,,DE,none,none,,,,,,,not_applicable,"Volkswagen Group, press release, 2025",https://www.volkswagen-group.com/en/history-15914,2026-12-09,high,Context event.
+56,2026,BYD,BYD starts production in Szeged,plant_open,0,,,HU,none,none,,,,,,,not_applicable,"Reuters, 9 June 2026",https://www.reuters.com/,2026-12-09,medium,Context event.
+61,2023,XPeng,Valuation detail for the XPeng minority stake,minority_stake,0,XPeng,Volkswagen,CN,strategic,common_share,4.99,common_shares,640,,,2023,completed,"CNBC, 26 July 2023",https://www.cnbc.com/2023/07/26/volkswagen-xpeng-to-develop-two-new-evs-for-china.html,2026-12-09,high,Duplicate of event 47; retained for the USD valuation.

@@ -28,7 +28,8 @@ DATA = ROOT / "data" / "historical" / "tidy" / "jst_germany.csv"
 OUT = ROOT / "data" / "model"
 OUT.mkdir(parents=True, exist_ok=True)
 
-RNG = np.random.default_rng(20261124)
+SEED = 20261208
+RNG = np.random.default_rng(SEED)
 WAR_YEARS = set(range(1914, 1925)) | set(range(1939, 1949))
 HORIZON = 5
 
@@ -163,7 +164,9 @@ def hac_regression(
     }
 
 
-def block_bootstrap(d: pd.DataFrame, k: int = HORIZON, block: int = 10, reps: int = 5000) -> dict:
+def block_bootstrap(
+    d: pd.DataFrame, k: int = HORIZON, block: int = 10, reps: int = 5000
+) -> dict:
     """Moving block bootstrap for the correlation at horizon k.
 
     Blocks are windows of consecutive calendar years, not windows of consecutive
@@ -187,8 +190,9 @@ def block_bootstrap(d: pd.DataFrame, k: int = HORIZON, block: int = 10, reps: in
         raise SystemExit("no consecutive calendar block of the requested length")
     draws = np.empty(reps)
     n_blocks = int(np.ceil(n / block))
+    rng = np.random.default_rng(SEED + block)
     for i in range(reps):
-        chosen = RNG.choice(np.array(starts), n_blocks, replace=True)
+        chosen = rng.choice(np.array(starts), n_blocks, replace=True)
         idx = np.concatenate(
             [[position[s + j] for j in range(block)] for s in chosen]
         )[:n]
@@ -202,6 +206,24 @@ def block_bootstrap(d: pd.DataFrame, k: int = HORIZON, block: int = 10, reps: in
         "block": block,
         "valid_starts": int(len(starts)),
     }
+
+
+def block_sensitivity(d: pd.DataFrame, blocks: tuple[int, ...] = (5, 10, 15, 20)) -> pd.DataFrame:
+    """Block-length profile of the correlation, with one seed per block length."""
+    rows = []
+    for block in blocks:
+        res = block_bootstrap(d, block=block)
+        rows.append(
+            {
+                "block_length_calendar_years": block,
+                "valid_block_starts": res["valid_starts"],
+                "reps": res["reps"],
+                "correlation_ci_low": round(res["ci_low"], 6),
+                "correlation_ci_high": round(res["ci_high"], 6),
+                "share_below_zero": round(res["share_below_zero"], 4),
+            }
+        )
+    return pd.DataFrame(rows)
 
 
 def subsamples(d: pd.DataFrame) -> pd.DataFrame:
@@ -305,16 +327,41 @@ def log_credit_test(d: pd.DataFrame, horizon: int = HORIZON) -> dict:
     return reg
 
 
-def rolling_correlation(d: pd.DataFrame, window: int = 40) -> dict:
-    x = d["dcredit"]
-    y = d["eq_lead5"]
-    s = pd.DataFrame({"year": d["year"], "x": x, "y": y}).dropna()
-    r = s["x"].rolling(window).corr(s["y"]).dropna()
-    years = s["year"].iloc[window - 1:].reset_index(drop=True)
+def rolling_correlation(d: pd.DataFrame, window: int = 40, min_pairs: int = 20) -> dict:
+    """Correlation over windows of 40 calendar years, not 40 complete-case rows.
+
+    A window is a fixed span of calendar time, so a gap inside the span reduces
+    the number of usable pairs instead of shifting the window forward. The last
+    window ends in the last year with a five year outcome, not in the last year
+    of the price series.
+    """
+    pair = pd.DataFrame(
+        {"year": d["year"], "x": d["dcredit"], "y": d["eq_lead5"]}
+    ).dropna()
+    first = int(d["year"].min())
+    last = int(d["year"].max()) - HORIZON
+    rows = []
+    for start in range(first, last - window + 2):
+        end = start + window - 1
+        w = pair[(pair["year"] >= start) & (pair["year"] <= end)]
+        if len(w) < min_pairs:
+            continue
+        rows.append(
+            {
+                "window_start": start,
+                "window_end": end,
+                "pairs": int(len(w)),
+                "correlation": float(w["x"].corr(w["y"])),
+            }
+        )
+    frame = pd.DataFrame(rows)
+    r = frame["correlation"]
     return {
         "window": window,
-        "first_year": int(years.iloc[0]) if len(years) else None,
-        "last_year": int(years.iloc[-1]) if len(years) else None,
+        "minimum_pairs": min_pairs,
+        "first_year": int(frame["window_start"].iloc[0]),
+        "last_year": int(frame["window_start"].iloc[-1]),
+        "last_window_end": int(frame["window_end"].iloc[-1]),
         "min": float(r.min()),
         "max": float(r.max()),
         "median": float(r.median()),
@@ -350,33 +397,94 @@ def ownership_concentration() -> dict:
     return {"hhi": hhi, "top3": top3, "effective_number": 1 / hhi, "votes": votes}
 
 
-def power_block(n_pairs: int, overlap: int, observed: float) -> dict:
-    """Effective sample size and power for the overlapping five year windows."""
-    import math
-    from scipy.stats import norm
+CONTROL_INSTRUMENTS = {
+    "blocking_minority",
+    "statutory_blocking_minority",
+    "dual_class_share",
+    "pyramid",
+    "jv_contract",
+    "trusteeship",
+}
 
-    n_eff = n_pairs / overlap
-    se = 1.0 / math.sqrt(n_eff - 3)
-    mde = math.tanh((norm.ppf(0.975) + norm.ppf(0.80)) * se)
 
-    def power(r: float, s: float) -> float:
-        zr = math.atanh(r)
-        lo = norm.ppf(0.025) * s
-        hi = norm.ppf(0.975) * s
-        return float(norm.cdf((lo - zr) / s) + 1.0 - norm.cdf((hi - zr) / s))
+def register_summary() -> dict:
+    """Counts and shares in the ownership register, from the register CSV.
 
-    grid = {f"{r:.1f}": power(r, se) for r in (-0.2, -0.3, -0.4, -0.5, -0.6, -0.7)}
-    return {
-        "pairs": n_pairs,
-        "overlap": overlap,
-        "effective_n": n_eff,
-        "fisher_se": se,
-        "mde_80": mde,
-        "observed": observed,
-        "power_observed": power(observed, se),
-        "power_if_independent": power(observed, 1.0 / math.sqrt(n_pairs - 3)),
-        "power_grid": grid,
+    Every count in section 6.7 and in Appendix B of the manuscript is produced
+    here. The function reads the ownership subset written by
+    tools/build_p10_register.py, so a change to a coding rule changes the
+    manuscript numbers rather than leaving them behind in the text.
+    """
+    path = ROOT / "data" / "reference" / "oem_history_ownership.csv"
+    own = pd.read_csv(path, dtype=str, keep_default_na=False)
+    full = pd.read_csv(
+        ROOT / "data" / "reference" / "oem_history.csv",
+        dtype=str,
+        keep_default_na=False,
+    )
+    own["year"] = own["year"].astype(int)
+    n = len(own)
+
+    def counts(column: str) -> dict:
+        return {k: int(v) for k, v in own[column].value_counts().sort_index().items()}
+
+    def shares(column: str) -> dict:
+        return {k: round(v / n, 6) for k, v in counts(column).items()}
+
+    control = {}
+    for layer, sub in own.groupby("layer"):
+        used = int(sub["instrument"].isin(CONTROL_INSTRUMENTS).sum())
+        control[layer] = {
+            "events": int(len(sub)),
+            "control_instruments": used,
+            "share": round(used / len(sub), 6),
+        }
+
+    pre = own[own["year"] < 1980]
+    post = own[own["year"] >= 1980]
+    late = ("strategic", "institutional", "foreign_private")
+    period = {}
+    for label, sub in (("before_1980", pre), ("from_1980", post)):
+        k = int(sub["layer"].isin(late).sum())
+        period[label] = {
+            "events": int(len(sub)),
+            "strategic_institutional_foreign_private": k,
+            "share": round(k / len(sub), 6) if len(sub) else None,
+        }
+
+    summary = {
+        "rows_total": int(len(full)),
+        "ownership_events": n,
+        "context_rows": int(len(full)) - n,
+        "layer_counts": counts("layer"),
+        "layer_shares": shares("layer"),
+        "event_type_counts": counts("event_type"),
+        "instrument_counts": counts("instrument"),
+        "stake_type_counts": counts("stake_type"),
+        "status_counts": counts("transaction_status"),
+        "control_instruments_by_layer": control,
+        "period_composition": period,
     }
+
+    rows = []
+    for dimension in (
+        "layer_counts",
+        "event_type_counts",
+        "instrument_counts",
+        "stake_type_counts",
+        "status_counts",
+    ):
+        for value, count in summary[dimension].items():
+            rows.append(
+                {
+                    "dimension": dimension.replace("_counts", ""),
+                    "value": value,
+                    "count": count,
+                    "share_of_events": round(count / n, 6),
+                }
+            )
+    pd.DataFrame(rows).to_csv(OUT / "p10_register_summary.csv", index=False)
+    return summary
 
 
 def main() -> None:
@@ -386,10 +494,6 @@ def main() -> None:
     gaps = gap_report(d)
     print("\nfive year leads, by calendar year against by row position")
     print(json.dumps(gaps, indent=2))
-
-    pw = power_block(123, 5, -0.303589)
-    print("\npower and effective sample size")
-    print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in pw.items()}, indent=2))
 
     lags = lag_table(d)
     lags.to_csv(OUT / "p10_lag_correlations.csv", index=False)
@@ -410,6 +514,11 @@ def main() -> None:
     boot = block_bootstrap(d)
     print("\nblock bootstrap")
     print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in boot.items()}, indent=2))
+
+    boots = block_sensitivity(d)
+    boots.to_csv(OUT / "p10_bootstrap_sensitivity.csv", index=False)
+    print("\nblock length sensitivity")
+    print(boots.to_string(index=False))
 
     subs = subsamples(d)
     subs.to_csv(OUT / "p10_subsamples.csv", index=False)
@@ -445,13 +554,17 @@ def main() -> None:
     print("\nownership")
     print(json.dumps({k: round(v, 6) if isinstance(v, float) else v for k, v in own.items()}, indent=2))
 
+    reg = register_summary()
+    print("\nregister summary")
+    print(json.dumps(reg, indent=2))
+
     summary = {
         "calendar_year_leads": True,
         "gap_report": gaps,
         "lag_table": lags.to_dict(orient="records"),
         "regression_h5": reg5,
-        "power": pw,
         "bootstrap_h5": boot,
+        "bootstrap_sensitivity": boots.to_dict(orient="records"),
         "subsamples": subs.to_dict(orient="records"),
         "exclusions": exc.to_dict(orient="records"),
         "reverse": rev,
@@ -460,6 +573,7 @@ def main() -> None:
         "rolling": roll,
         "drawdowns": dd,
         "ownership": own,
+        "register": reg,
     }
     (OUT / "p10_summary.json").write_text(json.dumps(summary, indent=2))
     print(f"\nwritten to {OUT}")
