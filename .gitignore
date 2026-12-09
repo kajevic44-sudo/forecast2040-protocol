@@ -15,3 +15,4 @@ lean/.lake/
 
 # Research participant material, never committed
 data/secure/
+data/raw/p05_benchmarks_exv4_wrong.csv

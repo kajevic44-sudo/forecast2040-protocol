@@ -1,0 +1,3 @@
+2023 imputed as the arithmetic mean of 2022 (3,068,834) and 2024 (2,928,100), giving 2,998,467.
+Reason: the official 2023 figure was not verified at the time of writing.
+Rule: an imputed value is always recorded in a separate note next to the series, never silently.
