@@ -31,7 +31,7 @@ Separately, I would also be pleased to contribute guest lectures on strategy, ar
 
 The full dissertation is available on request. I have kept it out of this first message because it is 230 pages, and because I am completing the final alignment of its annexes and its empirical chapters with the published versions of the papers before anyone reads it as a thesis.
 
-I would be grateful if you could take a brief look at the attached materials and let me know whether you see a possible fit within your department, or whether there is a colleague whose research interests align more closely with this programme. Would you be open to a short conversation in the coming weeks?
+I would be grateful if you could take a brief look at the attached materials and let me know whether you see a possible fit within your department, or whether there is a colleague whose research interests align more closely with this programme. I would be grateful for your reply, and I would welcome the chance to speak with you.
 
 Kind regards,
 Armin Kajevic
@@ -55,7 +55,7 @@ Ukupno oko 3,6 MB, što prolazi kroz svaki mejl. Ako server odbije priloge, poš
 
 Ime profesora se proverava na stranici fakulteta istog dana kad se šalje. Ako je profesor iz Holandije ili Belgije, prvi pasus ostaje isti, jer pominjanje Audija i Boscha je prednost, ne mana.
 
-Ako profesor odgovori i traži disertaciju, šalje se dist/DISSERTATION_2026-12-09.pdf, 230 strana, uz rečenicu da su aneksi u usklađivanju sa objavljenim verzijama radova.
+Ako profesor odgovori i traži disertaciju, ne šalje se odmah. Prvo se završava usklađivanje poglavlja 10 sa objavljenim radom, pa se šalje dist/DISSERTATION_v33.pdf, 229 strana, uz rečenicu da su aneksi usklađeni sa objavljenim verzijama radova.
 
 Ako traži kod, šalje se GitHub link, nikad arhiva u prilogu.
 
