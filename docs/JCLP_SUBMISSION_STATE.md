@@ -72,3 +72,5 @@ P02 was submitted to Journal of Cleaner Production through the new Elsevier subm
 - Publishing option recorded as open access, covered by the DEAL agreement only because the affiliation was entered as Ingolstadt University of Applied Sciences. The manuscript states Independent researcher. A correction request to the editorial office is required, both to switch to subscription and to align the affiliation.
 
 Next: wait for the confirmation email with the manuscript number, then reply to it with the correction request. Log in at https://www.editorialmanager.com/jclepro/ with username kajevic44@gmail.com to track the submission.
+
+Manuscript number: JCLEPRO-D-26-42328, confirmation received 9 December 2026. Average time to first decision 4 weeks, to final decision 6.9 weeks.

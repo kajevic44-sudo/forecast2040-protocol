@@ -27,3 +27,5 @@ Last updated 8 December 2026.
 ## 9 December 2026
 
 P02 submitted to Journal of Cleaner Production at 15:33 through the new Elsevier submission service. Article type Original article. Files: manuscript PDF, title page DOCX, cover letter, highlights, support archive. Data statement points to Zenodo 10.5281/zenodo.24982816. Awaiting the confirmation email with the manuscript number. A follow up message to the editorial office is needed to change the publishing option from open access to subscription and to align the affiliation, which the submission record shows as Ingolstadt University of Applied Sciences.
+
+Manuscript number JCLEPRO-D-26-42328, confirmation received 9 December 2026.
