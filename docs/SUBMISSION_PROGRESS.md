@@ -33,3 +33,7 @@ Manuscript number JCLEPRO-D-26-42328, confirmation received 9 December 2026.
 ## 9 December 2026
 
 P10 anonymised Business History version updated to v3.1: abstract reduced to 150 words, author identifiers removed, self citation anonymised, rendered as 23 pages. Source papers/P10_BH_v31.md, outputs dist/submissions/P10_BH_v31_manuscript.pdf and .docx.
+
+## 9 December 2026
+
+External review of P10 BH v3.1 raised historical coding issues in the ownership register: Volkswagen 1937 DAF structure, 1945 trusteeship, 1949 transfer, 1960 split of 60 percent private, 20 percent federal, 20 percent Lower Saxony; Porsche 2008 exposure of 42.6 percent shares plus 31.5 percent cash settled options, not 74 percent shares; Volkswagen 49.9 percent of Porsche AG in 2009 and 100 percent only in 2012; Geely is private, not foreign state linked; transaction status must separate announcement, signature and completion for Italdesign, IAV, Everllence and Bugatti Rimac. Statistical wording on overlapping windows and on HAC versus bootstrap also needs correction. Decision: hold the Business History submission and prepare P10 v3.2 as a historical ownership data audit.
