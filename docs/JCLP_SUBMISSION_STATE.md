@@ -74,3 +74,5 @@ P02 was submitted to Journal of Cleaner Production through the new Elsevier subm
 Next: wait for the confirmation email with the manuscript number, then reply to it with the correction request. Log in at https://www.editorialmanager.com/jclepro/ with username kajevic44@gmail.com to track the submission.
 
 Manuscript number: JCLEPRO-D-26-42328, confirmation received 9 December 2026. Average time to first decision 4 weeks, to final decision 6.9 weeks.
+
+Elsevier support ticket 261209-025672 opened 9 December 2026 to change the publishing option to subscription and correct the affiliation on JCLEPRO-D-26-42328.
