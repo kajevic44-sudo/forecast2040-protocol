@@ -6,3 +6,12 @@ node_modules/
 
 # Local one-time backup created by the P10 register builder
 data/reference/oem_history_v1.csv
+
+# Build artefacts and rendered outputs, kept locally and in the private archive
+build/
+dist/
+*.egg-info/
+lean/.lake/
+
+# Research participant material, never committed
+data/secure/
