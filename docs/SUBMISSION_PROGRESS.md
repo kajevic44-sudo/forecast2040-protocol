@@ -9,7 +9,7 @@ Last updated 9 December 2026.
 | P01 | 2.5.1 | GitHub, tag v1.3.23 and later | Technological Forecasting and Social Change | Submitted, manuscript TFS-D-26-12006, under review | 27 November 2026 |
 | P05 | 2.6 | SSRN 7769139, Zenodo 24572738 | none planned | Working paper published | 29 November 2026 |
 | P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production | Submitted, manuscript JCLEPRO-D-26-42328, with editor | 9 December 2026 |
-| P10 | 3.2 | Zenodo 25017675, concept 24937832, GitHub tag v1.3.25 | Business History | Register audit complete and archived, anonymised v3.2 in preparation | 9 December 2026 |
+| P10 | 3.2 | Zenodo 25017675, concept 24937832, GitHub tag v1.3.25 | Business History | Submitted, submission ID 269412792, with editor | 9 December 2026 |
 
 ## Log
 
@@ -46,8 +46,11 @@ P10 version 3.2 completed. The register schema grew from 18 to 23 fields with an
 
 P10 version 3.2 published on Zenodo as version DOI 10.5281/zenodo.25017675 under the concept DOI 10.5281/zenodo.24937832. Files: manuscript PDF 21 pages, DOCX and the support archive with 24 hashed files, the changelog and the two scripts. GitHub tag v1.3.25.
 
+## 9 December 2026
+
+P10 submitted to Business History at 18:02 through the Routledge Submission Portal, article type Research Article, submission ID 269412792. Files: manuscript with author details, anonymous manuscript, cover letter. Data availability DOI https://doi.org/10.5281/zenodo.25017675. Keywords five: ownership transition, german automotive industry, corporate control, business history, capital cycle. Author: Armin Kajevic, Independent researcher, Germany, department Independent Research, ORCID 0009-0004-1241-8313, corresponding email armin.kajevic@outlook.de. Competing interests declared none, funding none, no human participants, generative AI declaration included.
+
 ## Next actions, 9 December 2026
 
-1. Build and submit the anonymised Business History version from v3.2 in APA 7, abstract 150 words, seven keywords, three footnotes at most, register moved to supplemental material.
 3. Check that ORCID lists five works, then add the P01 year and the SSRN link for P05 if the form allows.
 4. Send the first professor emails from docs/OUTREACH_MASTER_PLAN_SR.md once P10 is submitted.
