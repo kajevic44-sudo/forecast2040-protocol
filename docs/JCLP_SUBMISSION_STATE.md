@@ -58,3 +58,17 @@ Credentials verified: a scripted login to https://www.editorialmanager.com/jclep
 The submission itself could not be completed from the cloud browser. The Editorial Manager shell loads, but the content frame stays blank after login, and the article type list on SubSelectArticle.aspx is populated by client side code that never runs. The upload therefore has to be done in Armin's own browser, where the page renders correctly and the session is already open.
 
 Order of upload in Editorial Manager: Submit New Manuscript, article type Research paper, title, abstract, keywords, add author, then attach files as Cover Letter, Title Page, Manuscript, Highlights, then declarations, Build PDF, Approve.
+
+## Submitted, 9 December 2026, 15:33
+
+P02 was submitted to Journal of Cleaner Production through the new Elsevier submission service.
+
+- Article type: Original article.
+- Title: The date travels with the number: source-family comparisons of published lithium-ion battery footprints and an illustrative carbon payback.
+- Author: Armin Kajevic, corresponding author, armin.kajevic@outlook.de.
+- Files: manuscript PDF, title page DOCX, cover letter, highlights, support archive P02_v2.3_support.zip.
+- Classifications: Footprints and other assessment types, Dataset and inventories, Process based LCA.
+- Data link: https://doi.org/10.5281/zenodo.24982816, repository Zenodo.
+- Publishing option recorded as open access, covered by the DEAL agreement only because the affiliation was entered as Ingolstadt University of Applied Sciences. The manuscript states Independent researcher. A correction request to the editorial office is required, both to switch to subscription and to align the affiliation.
+
+Next: wait for the confirmation email with the manuscript number, then reply to it with the correction request. Log in at https://www.editorialmanager.com/jclepro/ with username kajevic44@gmail.com to track the submission.

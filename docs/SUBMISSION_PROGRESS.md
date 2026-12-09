@@ -24,3 +24,6 @@ Last updated 8 December 2026.
 1. Armin signs in to Editorial Manager for Journal of Cleaner Production with the account kajevic44@gmail.com, which Elsevier confirmed as the primary address for that journal, and submits the pack in dist/submissions/.
 2. Build the anonymised P10 version 3.1 for Business History, 8,000 to 10,000 words, abstract 150 words, five to twelve keywords, and create the Taylor and Francis account.
 3. Send the first five professor emails from the master plan, Netherlands and Belgium first.
+## 9 December 2026
+
+P02 submitted to Journal of Cleaner Production at 15:33 through the new Elsevier submission service. Article type Original article. Files: manuscript PDF, title page DOCX, cover letter, highlights, support archive. Data statement points to Zenodo 10.5281/zenodo.24982816. Awaiting the confirmation email with the manuscript number. A follow up message to the editorial office is needed to change the publishing option from open access to subscription and to align the affiliation, which the submission record shows as Ingolstadt University of Applied Sciences.
