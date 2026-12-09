@@ -12,7 +12,7 @@ Dear Professor [Surname],
 
 My name is Armin Kajevic. I am an independent researcher in Ingolstadt, with twenty years in the automotive industry at Audi, Bosch and as a consultant to European manufacturers, a master degree in mechanical engineering and a completed data science programme in Berlin. My first publication dates from 2012, in the proceedings of the Center for Multidisciplinary Studies at the University of Belgrade, and the present programme continues that line of work.
 
-Since 2022 I have built a doctoral programme on the long-horizon transformation of the German automotive industry and Volkswagen to 2040. It is written as a pre-registered protocol: the selection rule is fixed before the backtest, the information split is proved in Lean 4, and the code, the data and every derived table are public, each with a hash. The dissertation has 230 pages and twenty chapters, and twelve standalone papers sit behind it.
+Since 2022 I have built a doctoral programme on the long-horizon transformation of the German automotive industry and Volkswagen to 2040. It is written as a pre-registered protocol: the selection rule is fixed before the backtest, the information split is proved in Lean 4, and the code, the data and every derived table are public, each with a hash. The dissertation has about 230 pages and twenty chapters, and twelve standalone papers sit behind it.
 
 I attach six documents, so that you can judge the work without opening the full dissertation.
 
@@ -29,9 +29,9 @@ I am looking for a supervisor and an institution where this programme could be e
 
 Separately, I would also be pleased to contribute guest lectures on strategy, artificial intelligence, data science and the automotive industry should such opportunities arise.
 
-The full dissertation is available on request. I have kept it out of this first message because it is 230 pages, and because I am completing the final alignment of its annexes and its empirical chapters with the published versions of the papers before anyone reads it as a thesis.
+The full dissertation is available on request. I have kept it out of this first message because it is about 230 pages, and because I am completing the final alignment of its annexes and its empirical chapters with the published versions of the papers before anyone reads it as a thesis.
 
-I would be grateful if you could take a brief look at the attached materials and let me know whether you see a possible fit within your department, or whether there is a colleague whose research interests align more closely with this programme. I would be grateful for your reply, and I would welcome the chance to speak with you.
+I would be grateful if you could take a brief look at the attached materials and let me know whether you see a possible fit within your department, or whether there is a colleague whose research interests align more closely with this programme. I look forward to hearing from you, and I would welcome the chance to speak with you.
 
 Kind regards,
 Armin Kajevic
