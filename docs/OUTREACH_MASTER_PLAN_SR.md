@@ -1,8 +1,8 @@
 # Master plan za profesore i objavljivanje
 
-Armin Kajevic, 8. decembar 2026.
+Armin Kajevic, 9. decembar 2026.
 
-Ovaj dokument je radna verzija. Sve što piše provereno je na dan 8. decembra 2026. Dokument se ažurira posle svake predaje.
+Ovaj dokument je radna verzija. Sve što piše provereno je na dan 9. decembra 2026. Dokument se ažurira posle svake predaje.
 
 ## 1. Šta je do sada objavljeno i gde
 
@@ -10,10 +10,10 @@ Ovaj dokument je radna verzija. Sve što piše provereno je na dan 8. decembra 2
 |---|---|---|---|
 | P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Predat, u recenziji | Technological Forecasting and Social Change, broj TFS-D-26-12006 |
 | P05 | Prodaja inženjerskih firmi VW, event study | Objavljen radni papir | SSRN 7769139, Zenodo 24572738 |
-| P02 | Životni ciklus baterija, neizvesnost između generacija studija | Objavljena verzija 2.3, paket za časopis spreman | Zenodo 24982816, GitHub tag v1.3.23 |
-| P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Objavljena verzija 3.1 | Zenodo 24983803, koncept 24937832, GitHub v1.3.24 |
+| P02 | Životni ciklus baterija, neizvesnost između generacija studija | Predat, u recenziji | Journal of Cleaner Production, broj JCLEPRO-D-26-42328, Zenodo 24982816 |
+| P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Predat, u recenziji | Business History, submission 269412792, Zenodo 25017675, koncept 24937832 |
 
-P01 je jedini rad koji je u pravoj recenziji. To znači da ga čita urednik i najverovatnije dva do tri recenzenta, i da će posle nekoliko nedelja ili meseci stići odluka: odbijanje, vraćanje na doradu ili prihvatanje. Status se prati u Editorial Manageru, ne po mejlu.
+Tri rada su sada u pravoj recenziji: P01 kod Technological Forecasting and Social Change, P02 kod Journal of Cleaner Production i P10 kod Business History. Svaki čita urednik i najverovatnije dva do tri recenzenta, a odluka stiže posle nekoliko nedelja ili meseci. P01 i P02 se prate u Editorial Manageru, P10 u Author Portalu Routledgea.
 
 P05 nije u recenziji. SSRN je arhiv radnih papira, tamo nema recenzenata. Objava na SSRN znači da rad ima javni broj, stalni link i da ga ljudi mogu citirati. Kvalitet se ne proverava, ali se zato rad brzo vidi.
 
@@ -21,22 +21,30 @@ P02 i P10 su objavljeni na Zenodo, što je isto arhiv, ne časopis. Zenodo daje 
 
 ## 2. Šta je staro, a šta novo
 
-Stari rad je iz 2012, iz zbornika Centra za multidisciplinarne studije Univerziteta u Beogradu. Link je https://cent.mas.bg.ac.rs/jupiter/zbornik_2012.pdf. U CV ide kao jedina ranija publikacija, sa datumom pristupa. Mentor je bio prof. Svetislav Marković, https://www.ftn.kg.ac.rs/svetislav.markovic.
+Stari rad je iz 2012, iz zbornika Centra za multidisciplinarne studije Univerziteta u Beogradu. Link je https://cent.mas.bg.ac.rs/jupiter/zbornik_2012.pdf. U CV ide kao ranija publikacija, sa datumom pristupa. Mentor je bio prof. Svetislav Marković, https://www.ftn.kg.ac.rs/svetislav.markovic. U mejlu se pominje jednom rečenicom, kao početak iste linije rada, ne kao glavni dokaz: my first publication dates from 2012, in the proceedings of the Center for Multidisciplinary Studies at the University of Belgrade, and the present programme continues that line of work.
 
 Novo je sve ostalo: četiri rada iz 2026, javni repozitorijum, DOJI, protokol i kod. U CV to ide u jednu sekciju, hronološki.
 
 ## 3. Šta Armin šalje kome
 
-Postoje dva paketa. Nikad se ne šalje cela disertacija.
+Postoje dva paketa. Nikad se ne šalje cela disertacija u prvom mejlu.
 
-Paket A, za profesora kome se piše prvi put. Sadrži četiri stvari:
+Paket A, za profesora kome se piše prvi put. Tri priloga i dva linka.
 
-1. CV, jedna strana, PDF.
-2. P01, PDF. To je metodološki rad i pokazuje ozbiljnost.
-3. P05, PDF ili samo link na SSRN. Kratak je i pokazuje da ume da radi empirijski rad.
-4. Jedan pasus u mejlu sa linkom na Zenodo i GitHub.
+Prilozi:
 
-Paket B, za profesora koji je odgovorio i traži više. Dodaje se P02 i P10, po jedan PDF, i kratak opis doktorskog programa, jedna strana. Disertacija se ne šalje dok se ne pročisti, i to se u mejlu kaže otvoreno.
+1. CV, jedna strana, PDF. Fajl je dist/CV_Armin_Kajevic.pdf.
+2. Research statement, dve strane, PDF. Fajl je dist/RESEARCH_STATEMENT.pdf. Objašnjava problem, pitanje, metod, doprinos i šta se traži.
+3. P01, PDF. Metodološki rad, pokazuje ozbiljnost. Fajl je dist/submissions/P01_full.pdf.
+
+Linkovi u telu mejla:
+
+1. ORCID, https://orcid.org/0009-0004-1241-8313, gde se vide svi radovi i tipovi.
+2. SSRN za P05, https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139, i Zenodo za P10, https://doi.org/10.5281/zenodo.25017675.
+
+Paket B, za profesora koji je odgovorio i traži više. Dodaje se P02 i P10 kao PDF, plus kratak opis programa od jedne strane i link na GitHub, https://github.com/kajevic44-sudo/forecast2040-protocol. Disertacija se šalje tek u trećem koraku, kad profesor kaže da ga tema zanima, i tada se otvoreno kaže da je struktura kompletna a da se aneksi usklađuju sa objavljenim verzijama radova.
+
+Zašto baš tako. Profesor u prvom mejlu ne otvara 230 strana. Otvara CV, dve strane koje objašnjavaju ideju i jedan rad koji pokazuje da se metod drži. Ako to prođe, ostalo ima vremena. Linkovi služe da se za deset sekundi vidi da radovi postoje i da nisu samo tvrdnja u mejlu.
 
 Mejl se piše kratko, pet do sedam rečenica. Profesor ne čita dug mejl. U prvom pasusu ko je i šta radi, u drugom šta je poslao i gde, u trećem šta traži, u četvrtom jedna rečenica zahvalnosti i pitanje. Potpis sa ORCID i LinkedIn.
 
@@ -95,15 +103,17 @@ Imena profesora se ne pišu napamet. Za svaki fakultet uzima se rukovodilac kate
 
 ## 5. Šablon mejla, engleski
 
-Subject: Doctoral research on the German automotive industry, two manuscripts attached
+Subject: Doctoral research on the German automotive industry, supervisor enquiry
 
 Dear Professor [Surname],
 
-My name is Armin Kajevic. I am an independent researcher based in Ingolstadt, with twenty years in the automotive industry and a master degree in mechanical engineering. Since 2022 I have been building a doctoral programme on the long-horizon transformation of the German automotive industry and Volkswagen to 2040, written as a pre-registered protocol with public code and data.
+My name is Armin Kajevic. I am an independent researcher in Ingolstadt, with twenty years in the automotive industry and a master degree in mechanical engineering. My first publication dates from 2012, in the proceedings of the Center for Multidisciplinary Studies at the University of Belgrade, and the present programme continues that line of work.
 
-Two manuscripts from that programme are attached. The first is a methodological paper on pre-registered rolling-origin forecasting with a machine-checked information split, submitted to Technological Forecasting and Social Change in November 2026. The second is an event study of the Volkswagen divestment programme, published as an SSRN working paper and archived on Zenodo.
+Since 2022 I have built a doctoral programme on the long-horizon transformation of the German automotive industry and Volkswagen to 2040, written as a pre-registered protocol with public code, public data and a machine-checked information split.
 
-I am looking for a supervisor and an institution where I could complete and defend this work as a doctorate, and I would be glad to contribute as a guest lecturer in the meantime, without remuneration. The full programme, code and archives are at [GitHub link] and [Zenodo link].
+Four papers from it exist as standalone articles. One is under review at Technological Forecasting and Social Change, one at Journal of Cleaner Production, one at Business History, and one is a working paper on SSRN. I attach my CV, a two-page research statement and the methodological paper.
+
+I am looking for a supervisor and an institution where this work could be examined as a doctorate, and I would be glad to contribute as a guest lecturer without remuneration in the meantime. My record is at https://orcid.org/0009-0004-1241-8313 and the working paper is at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139.
 
 Would you be open to a short conversation in the coming weeks?
 
@@ -112,6 +122,8 @@ Armin Kajevic
 armin.kajevic@outlook.de
 ORCID 0009-0004-1241-8313
 https://www.linkedin.com/in/armin-ky/
+
+Napomene za slanje. Naslov mejla se menja po profesoru samo ako se menja i prvi pasus, inače ostaje isti. Ime profesora se proverava na stranici fakulteta istog dana kad se šalje. Ako profesor traži disertaciju, šalje se PDF od 230 strana i kaže se da su aneksi u usklađivanju. Ako traži kod, šalje se GitHub link, ne arhiva.
 
 ## 6. Šta se ne šalje i šta se ne obećava
 
@@ -127,7 +139,7 @@ Ne šalje se disertacija u prvom mejlu. Ne obećava se da je rad prihvaćen. Ne 
 
 ## 8. Šta ja radim dalje
 
-- Prepravljam anonimizovanu verziju P10 za Business History.
-- Držim paket za Journal of Cleaner Production spreman i predajem ga čim pristup proradi.
-- Ažuriram ovaj dokument posle svake predaje.
-- Pripremam kratak opis doktorskog programa, jedna strana, za paket B.
+- Usklađujem Aneks C disertacije sa objavljenim verzijama P01, P02, P05 i P10.
+- Usklađujem poglavlja 12 i 13 sa registrom verzije 3.2, 40 događaja i ispravljenim činjenicama.
+- Ažuriram ovaj dokument posle svake predaje i posle svakog odgovora profesora.
+- Pripremam spisak profesora sa proverenim mejlovima, po fakultetima i po krugu slanja.
