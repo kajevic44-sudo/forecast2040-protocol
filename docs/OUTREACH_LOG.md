@@ -33,3 +33,13 @@ What to ask Van Biesebroeck. Not about the executive programme. The question is 
 He read the four papers. His verdict: the work is far from standard economic analysis, and closer to corporate finance for the divestment and ownership papers, sustainability for the battery paper, and statistics for the car demand paper. His own fields are international trade and industrial organisation, and he recommends finding someone with methodologically similar work.
 
 Outcome: closed, politely. No further request goes to him. The consequence is that the programme has to be presented under one discipline with the others as applications, and the two candidate anchors are ORSTAT for forecasting and AFI for ownership and corporate finance. Targets and tailored openings are in KULEUVEN_TARGETS_EN.md.
+
+## First reply, Cees van Beers, TU Delft, 10 December 2026 at 18:05
+
+Declined for two stated reasons: the topic is far from his own research interests, and he retires in 2027, so he is not taking new supervision.
+
+Pattern after two replies. Both declined on field distance, not on quality. Van Biesebroeck named the fields the work actually sits in, corporate finance, sustainability and statistics. Van Beers is an innovation economist and said the topic is far away. The shortlist was built around who studies the automotive industry, and that is the wrong axis. Professors take candidates on method, not on sector, which is what Van Biesebroeck said in one sentence: the sector of application matters less than the scientific contribution.
+
+What this means for the remaining list. Of the twenty two names, the ones whose listed method matches a paper rather than the sector are Siem Jan Koopman at VU Amsterdam for time series and forecasting, Morten Bennedsen at Copenhagen and Ilir Haxhi at Amsterdam for ownership and corporate governance, and Daniele Rotolo at Sussex for technological forecasting. The rest are innovation management and innovation policy, which is the field that has now declined twice.
+
+Second filter, independent of field: anyone close to retirement will decline regardless of fit, because universities do not open new doctoral files for a supervisor who leaves before the defence. Check the date of the last PhD supervised and any emeritus or retirement notice on the page before sending.
