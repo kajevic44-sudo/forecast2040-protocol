@@ -89,3 +89,13 @@ Ostatak mejla ostaje isti, ukljucujuci recenicu o gostujucim predavanjima i rece
 > Armin Kajevic
 
 Napomena. Ne pominje se DBA, ne pominje se cena, ne nudi se besplatan rad. Jedan zahtev: usmerenje ili ko-supervizija.
+
+## Verzija kad se isti paket salje svima
+
+Ako se salje isti tekst i svi radovi, onda mejl mora sam da uradi selekciju, jer inace profesor vidi cetiri rada iz tri oblasti i pita koja je teza. Dve recenice resavaju to, i ubacuju se odmah posle spiska priloga.
+
+> The programme touches three fields, so I am approaching colleagues in several departments rather than one. The forecasting protocol is the spine of the dissertation, the divestment and ownership papers sit in corporate finance, and the battery paper sits in sustainability. If the work is closer to a colleague of yours than to you, I would be grateful if you could pass it on, or tell me who the right reader would be.
+
+Time se kaze profesorima da si svestan da saljes siroko, i da im dajes pravo da te proslede. To je za njih jeftinije od odgovora, pa ga i cesce urade.
+
+Jedno upozorenje. Ne salji isti tekst dvojici iz iste katedre istog dana. Croux i Claeskens sede u istoj grupi, Dewaelheyns i Schoubben u istoj katedri, i razgovaraju. Prvo jedan po katedri, pa posle odgovora drugi. Ako bas hoces oba istog dana, promeni prvu recenicu drugome, jer identican tekst u istoj sobi se primeti.
