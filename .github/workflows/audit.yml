@@ -22,7 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install numpy pandas scipy scikit-learn statsmodels pytest
+      - name: Install the package and the test dependencies
+        run: pip install -e . pytest numpy pandas scipy scikit-learn statsmodels
       - name: Property tests
         run: pytest -q tests
       - name: Verify frozen inputs
