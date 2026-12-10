@@ -64,3 +64,11 @@ Ako traži kraće, šalje se samo CV, research statement i P01, a ostalo kroz li
 Ne šalje se isti mejl na više adresa u istom danu, i ne stavlja se više profesora u CC.
 
 Nastava je svedena na jednu recenicu i to je namerno. Prvi mejl nosi jedan zahtev, a to je doktorat. Ako profesor sam pita za nastavu, tek tada se salje siri tekst iz ovog fajla. Recenica pocinje sa Separately i moze se izbrisati bez ikakve stete po ostatak mejla.
+
+## Varijanta za Van Biesebroecka, jer je vec odgovorio
+
+Umesto zadnjeg pasusa iz opsteg teksta, u njegov mejl ide ovaj. Razlog je pravilo iz doktorskog reglementa: doktorat po pravilu pripada programu katedre promoterа, a on je u Ekonomiji, pa bi promoter iz Ekonomije vratio rad u ekonomski program sa doktorskim kolokvijumom, to jest sa onim godinama kursa na koje me je upravo upozorio.
+
+> One point of procedure, which I raise because it settles the answer. The doctoral regulation makes the programme follow the department of the supervisor, so a promoter in Economics would place this work under the Economics programme and its coursework. If you see a fit, would you be willing to act as co-supervisor alongside a promoter in Management, Strategy and Innovation, or would you point me to the colleague there whose work is closest to industry dynamics and the automotive case? I would be glad to send the full dissertation and the code if that would help you judge.
+
+Ostatak mejla ostaje isti, ukljucujuci recenicu o gostujucim predavanjima i recenicu da se disertacija salje na zahtev.
