@@ -15,3 +15,15 @@ What the FEB rules say, read on 10 December 2026. The Business Economics doctora
 Why this matters for Armin. Four of the sixty credits are already earned by the papers, and the conference, teaching and review components are open. The only part that cannot be waived is the coursework and the comprehensive exam, and the question worth asking is whether the compulsory component can be kept to its minimum given a completed dissertation.
 
 Next move. One short reply with one question: whether he would act as promoter within the Business Economics programme, or point to a colleague at FEB whose work is closer to the automotive industry. No attachments, no defence of the work, no second ask.
+
+## The three routes and what each costs
+
+Read on 10 December 2026.
+
+The executive route. The Vlerick Executive PhD, which is the five year doctorate for experienced professionals run with Vlerick Business School, charges a tuition fee of 60,000 euro: 6,000 as a non refundable commitment fee, 18,000 after the first course week, 12,000 in the second year and the balance over the remaining years. This is the DBA style route and it is not what Van Biesebroeck pointed to.
+
+The regular route, funded. The Faculty of Economics and Business runs a doctoral call with funded positions of up to four years and a net stipend of at least 2,750 euro a month. Entry is competitive and the call is the normal door.
+
+The regular route, self funded. A candidate admitted with a promoter and without a scholarship pays the annual enrolment fee only. At KU Leuven the first registration for a doctorate was 614.60 euro in 2025 to 2026, there is no fee for re-registration in the intervening years, and a fee is charged again in the year of the defence. This is the realistic route for a candidate who already holds a completed dissertation, because the cost is the enrolment fee and the time, not a tuition contract.
+
+What to ask Van Biesebroeck. Not about the executive programme. The question is whether the regular Business Economics programme can admit a candidate with a completed dissertation and a promoter, and whether the compulsory coursework can be kept to its minimum of 21 ECTS.
