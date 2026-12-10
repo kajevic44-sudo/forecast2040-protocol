@@ -72,3 +72,20 @@ Umesto zadnjeg pasusa iz opsteg teksta, u njegov mejl ide ovaj. Razlog je pravil
 > One point of procedure, which I raise because it settles the answer. The doctoral regulation makes the programme follow the department of the supervisor, so a promoter in Economics would place this work under the Economics programme and its coursework. If you see a fit, would you be willing to act as co-supervisor alongside a promoter in Management, Strategy and Innovation, or would you point me to the colleague there whose work is closest to industry dynamics and the automotive case? I would be glad to send the full dissertation and the code if that would help you judge.
 
 Ostatak mejla ostaje isti, ukljucujuci recenicu o gostujucim predavanjima i recenicu da se disertacija salje na zahtev.
+
+## Kratak odgovor Van Biesebroecku, gotov za slanje
+
+> Dear Professor Van Biesebroeck,
+>
+> Thank you for the reply, and for the point about Business rather than Economics. That is the useful part for me, and it is the reason I am writing back with one question rather than a request.
+>
+> The doctoral regulation makes the programme follow the department of the supervisor. A promoter in Economics would therefore place this work back under the Economics programme and its coursework, which is exactly what you advised me to avoid. So my question is whether you would be willing to act as co-supervisor alongside a promoter in Management, Strategy and Innovation, or whether you would point me to the colleague there whose work is closest to industry dynamics and the automotive case.
+>
+> The research itself is complete: about 230 pages, twelve papers behind it, three under review at journals, one published as a working paper with a DOI, and the code and data public. I am not asking for funding. I am asking for supervision and an examination, and I am ready to follow whatever route the faculty considers correct.
+>
+> I can send the full dissertation and the repository if that would help you judge, and I would be glad to speak whenever it suits you.
+>
+> Kind regards,
+> Armin Kajevic
+
+Napomena. Ne pominje se DBA, ne pominje se cena, ne nudi se besplatan rad. Jedan zahtev: usmerenje ili ko-supervizija.
