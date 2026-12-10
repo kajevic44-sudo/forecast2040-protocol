@@ -27,3 +27,9 @@ The regular route, funded. The Faculty of Economics and Business runs a doctoral
 The regular route, self funded. A candidate admitted with a promoter and without a scholarship pays the annual enrolment fee only. At KU Leuven the first registration for a doctorate was 614.60 euro in 2025 to 2026, there is no fee for re-registration in the intervening years, and a fee is charged again in the year of the defence. This is the realistic route for a candidate who already holds a completed dissertation, because the cost is the enrolment fee and the time, not a tuition contract.
 
 What to ask Van Biesebroeck. Not about the executive programme. The question is whether the regular Business Economics programme can admit a candidate with a completed dissertation and a promoter, and whether the compulsory coursework can be kept to its minimum of 21 ECTS.
+
+## Second reply, Van Biesebroeck, 10 December 2026 at 14:35
+
+He read the four papers. His verdict: the work is far from standard economic analysis, and closer to corporate finance for the divestment and ownership papers, sustainability for the battery paper, and statistics for the car demand paper. His own fields are international trade and industrial organisation, and he recommends finding someone with methodologically similar work.
+
+Outcome: closed, politely. No further request goes to him. The consequence is that the programme has to be presented under one discipline with the others as applications, and the two candidate anchors are ORSTAT for forecasting and AFI for ownership and corporate finance. Targets and tailored openings are in KULEUVEN_TARGETS_EN.md.
