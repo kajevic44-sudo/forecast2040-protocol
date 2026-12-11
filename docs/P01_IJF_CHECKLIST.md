@@ -43,3 +43,9 @@ Update the sentence in the CV, in the research statement, in the professor email
 ## Why this journal, in one paragraph for the record
 
 The associate editor at TFS wrote that the work may be better suited to a journal specialising in forecasting methodology. The International Journal of Forecasting is that journal, it is published by the same house, it already published the M3 and M4 competitions that the paper engages with, and its readership treats pre-registration, two-way clustering and conformal intervals as ordinary instruments rather than as foreign ones.
+
+## The rules this package was built against
+
+Source: https://www.sciencedirect.com/journal/international-journal-of-forecasting/publish/guide-for-authors, read 11 December 2026.
+
+Double anonymized review, so the manuscript carries no author details and the title page is a separate file. Abstract of 100 to 150 words, which is why the 380 word abstract of the TFS version was cut to 139. At least five keywords, and the journal publishes a preferred keyword list. Four to six suggested reviewers outside the author's institution. A complete data set or instructions for obtaining it, with code encouraged. A competing interests statement even when there is nothing to declare. Disclosure of papers published or under review that rest on similar methods or data, with an explanation of how they differ.
