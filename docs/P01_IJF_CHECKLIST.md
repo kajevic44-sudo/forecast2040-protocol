@@ -1,0 +1,45 @@
+# P01 to the International Journal of Forecasting: what to do, in order
+
+## Before anything
+
+Decline the Elsevier transfer offer for TFS-D-26-12006. On the transfer page choose "Decline all". The paper must go to a forecasting journal, and the offer contains none.
+
+## The files
+
+The anonymised manuscript is papers/P01_IJF_manuscript.md, rendered as dist/submissions/P01_IJF_manuscript.pdf. It carries no name, no affiliation, no ORCID, no email and no repository link. The abstract is 139 words and there are six keywords.
+
+The title page is docs/P01_IJF_TITLE_PAGE.md, rendered as dist/submissions/P01_IJF_TITLE_PAGE.pdf. It carries the author, the affiliation, the corresponding author, the declarations and the five suggested reviewers.
+
+The cover letter is docs/P01_IJF_COVER_LETTER.md, rendered as dist/submissions/P01_IJF_COVER_LETTER.pdf. It is pasted into the comments box, not uploaded.
+
+The highlights are in docs/P01_IJF_HIGHLIGHTS.md.
+
+## The submission, step by step
+
+Go to https://www.editorialmanager.com/IJF and sign in with Continue with Elsevier, the same account as TFS.
+
+Choose Submit New Manuscript. Article type: Research Paper.
+
+Paste the title. Paste the abstract from the manuscript, the 139 word version. Paste the six keywords.
+
+Upload in this order: the anonymised manuscript as the main document, the title page as a separate file marked Title Page, and the highlights as Highlights.
+
+Author details: Armin Kajevic, Independent researcher, Ingolstadt, Germany, armin.kajevic@outlook.de, ORCID 0009-0004-1241-8313. Do not add a second affiliation.
+
+Suggested reviewers: the five names on the title page. The system asks for names, emails and fields. If an email is unknown, the field can be left empty and the editor will find the person.
+
+Declarations: no competing interests, no funding, data and code available at the repository, generative AI used for language editing and limited technical assistance on code.
+
+Comments to the editor: paste the cover letter.
+
+Build the PDF preview and read it once. Confirm that the word Kajevic appears nowhere in the anonymised file, that the repository link appears nowhere, and that the abstract is the short one.
+
+Submit. Write the manuscript number into docs/SUBMISSION_PROGRESS.md the same day.
+
+## After submission
+
+Update the sentence in the CV, in the research statement, in the professor email pack and in the dissertation from "prepared for submission" to "under review at the International Journal of Forecasting", with the new manuscript number. Rebuild the two PDFs of the professor pack and the dissertation render.
+
+## Why this journal, in one paragraph for the record
+
+The associate editor at TFS wrote that the work may be better suited to a journal specialising in forecasting methodology. The International Journal of Forecasting is that journal, it is published by the same house, it already published the M3 and M4 competitions that the paper engages with, and its readership treats pre-registration, two-way clustering and conformal intervals as ordinary instruments rather than as foreign ones.
