@@ -43,3 +43,15 @@ Pattern after two replies. Both declined on field distance, not on quality. Van 
 What this means for the remaining list. Of the twenty two names, the ones whose listed method matches a paper rather than the sector are Siem Jan Koopman at VU Amsterdam for time series and forecasting, Morten Bennedsen at Copenhagen and Ilir Haxhi at Amsterdam for ownership and corporate governance, and Daniele Rotolo at Sussex for technological forecasting. The rest are innovation management and innovation policy, which is the field that has now declined twice.
 
 Second filter, independent of field: anyone close to retirement will decline regardless of fit, because universities do not open new doctoral files for a supervisor who leaves before the defence. Check the date of the last PhD supervised and any emeritus or retirement notice on the page before sending.
+
+## P01 rejected at Technological Forecasting and Social Change, 11 December 2026
+
+The transfer service of Elsevier wrote that the manuscript TFS-D-26-12006 was recently rejected and offered a transfer to suggested journals. No decision letter text has been read yet, so it is not known whether the rejection came with reviews or was made by the editor without review.
+
+What the transfer service is. It moves the existing files to another Elsevier journal of the author's choice from their list, where the author can still revise before completing the submission. It is not an acceptance and not a guarantee of review. Declining costs nothing and stops the reminders.
+
+What to do before choosing. Read the decision letter in Editorial Manager and establish whether there are referee reports. A rejection with reports is a revise and resubmit elsewhere with the reports in hand. A desk rejection is a judgement about fit, and then the target is a journal where the method is the subject rather than the application.
+
+The natural target, if it appears on the list, is the International Journal of Forecasting, which is Elsevier and whose subject is exactly a pre-registered rolling-origin protocol with a machine-checked split. The Journal of Forecasting is Wiley and will not appear in an Elsevier transfer list.
+
+Consequence for the dissertation. Chapter 10, the abstract and the conclusion describe P01 as under review at Technological Forecasting and Social Change. That sentence becomes wrong as of today and has to be changed to the new outlet once the next submission is made.
