@@ -54,3 +54,15 @@ P10 submitted to Business History at 18:02 through the Routledge Submission Port
 
 3. Check that ORCID lists five works, then add the P01 year and the SSRN link for P05 if the form allows.
 4. Send the first professor emails from docs/OUTREACH_MASTER_PLAN_SR.md once P10 is submitted.
+
+## P01, decision at Technological Forecasting and Social Change, 10 December 2026
+
+Rejected by the associate editor, Cristian Mejia, without external review. The letter gives four reasons, all of them about scope rather than method.
+
+One, the manuscript forecasts total annual new passenger car registrations but does not examine the emergence, development, diffusion or impact of a technology, and the powertrain mix is left to future work. Two, the contribution is statistical and procedural, grounded in the forecasting and econometrics literatures rather than in the theory of technology, and it does not engage with work published in the journal. Three, the implications are limited to capacity planning against a corridor and do not discuss societal, policy or environmental consequences. Four, and this is the sentence that matters, the work may be better suited to a journal specialising in forecasting methodology.
+
+What this is. A desk rejection on scope, not a judgement of quality, and no referee reports were produced. The transfer offer from Elsevier therefore carries nothing of value, and the suggested list contains no forecasting journal.
+
+Next outlet. International Journal of Forecasting, which is Elsevier and is the journal the editor named in substance. The manuscript already leads with the protocol, so the change is small: add the forecasting literature that a forecasting journal expects, state in the introduction what the result teaches about forecasting practice rather than about the car market, and keep the application as the test bed rather than the subject.
+
+The transfer offer is declined, since accepting it would place the paper in a journal chosen by an algorithm.

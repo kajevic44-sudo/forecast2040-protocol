@@ -30,7 +30,7 @@ Three things. A protocol that makes the information split auditable, which is un
 
 ### Where the work stands
 
-Four papers from the programme exist as standalone articles. One is under review at Technological Forecasting and Social Change, one at Journal of Cleaner Production, one at Business History, and one is published as a working paper on SSRN and archived on Zenodo. The dissertation itself is complete in structure, at 230 pages and twenty chapters, and is being aligned with the published versions of the papers. Code, data and every derived table are public, each with a hash.
+Four papers from the programme exist as standalone articles. One is prepared for submission to the International Journal of Forecasting, one is under review at Journal of Cleaner Production, one at Business History, and one is published as a working paper on SSRN and archived on Zenodo. The dissertation itself is complete in structure, at 230 pages and twenty chapters, and is being aligned with the published versions of the papers. Code, data and every derived table are public, each with a hash.
 
 ### What I am looking for
 
@@ -42,7 +42,7 @@ The programme sits between three literatures that rarely meet: forecasting metho
 
 ### Selected outputs
 
-Kajevic, A. (2026). The benchmark is hard to beat on this panel: a time-stamped protocol with a machine-checked split for long-horizon car demand. Manuscript under review, Technological Forecasting and Social Change, TFS-D-26-12006.
+Kajevic, A. (2026). The benchmark is hard to beat on this panel: a time-stamped protocol with a machine-checked split for long-horizon car demand. Manuscript prepared for submission to the International Journal of Forecasting.
 
 Kajevic, A. (2026). The date travels with the number: vintage uncertainty in battery life cycle assessment and the carbon payback of electric vehicles. Manuscript under review, Journal of Cleaner Production, JCLEPRO-D-26-42328. https://doi.org/10.5281/zenodo.24982816
 

@@ -18,7 +18,7 @@ I attach six documents, so that you can judge the work without opening the full 
 
 1. Curriculum vitae, one page.
 2. Research statement, two pages, with the question, the design, the findings and what I am asking for.
-3. The methodological paper, under review at Technological Forecasting and Social Change. It sets out the pre-registered rolling-origin protocol and the machine-checked split.
+3. The methodological paper, prepared for submission to the International Journal of Forecasting. It sets out the pre-registered rolling-origin protocol and the machine-checked split.
 4. The battery life cycle paper, under review at Journal of Cleaner Production. It shows that a seven-year-old impact estimate overstates current impact by about a factor of two.
 5. The divestment event study, published as an SSRN working paper. It prices three Volkswagen disposals against 23 peers and states its own power limits in advance.
 6. The ownership register paper, under review at Business History. It codes 40 ownership and control events between 1937 and 2026 and corrects several claims in the existing record.
