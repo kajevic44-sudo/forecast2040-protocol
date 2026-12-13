@@ -1,0 +1,17 @@
+id,study,year,value_low,value_high,value_mid,level,chemistry,region,boundary,reported_by,source_url,access_date
+V01,Majeau-Bettez et al.,2011,200,250,225,pack,unspecified,Europe,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V02,Nealer et al.,2015,73,73,73,pack,unspecified,United States,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V03,Ambrose and Kendall,2016,194,494,344,pack,unspecified,Global,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V04,Dunn et al.,2016,30,50,40,cell,unspecified,United States,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V05,Ellingsen et al.,2016,157,157,157,pack,NMC,Europe,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V06,Kim et al.,2016,140,140,140,pack,NMC,unspecified,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V07,Peters et al.,2016,110,110,110,pack,mixed,Europe,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V08,Hao et al.,2017,96,127,111.5,pack,NMC,China,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V09,Messagie,2017,56,56,56,pack,unspecified,Europe,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V10,Romare and Dahllof,2017,150,200,175,pack,unspecified,unspecified,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V11,Wolfram and Wiedmann,2017,106,106,106,pack,unspecified,Australia,cradle-to-gate,ICCT 2018 Table 1,https://theicct.org/wp-content/uploads/2021/06/EV-life-cycle-GHG_ICCT-Briefing_09022018_vF.pdf,2026-12-13
+V12,Emilsson and Dahllof,2019,61,106,83.5,pack,NMC,Europe,cradle-to-gate,IVL 2019 report,https://www.diva-portal.org/smash/get/diva2%3A1549551/FULLTEXT01.pdf,2026-12-13
+V13,Xu et al.,2022,41,89,65,cell,NMC,Global,cradle-to-gate,Xu et al. 2022,https://www.sciencedirect.com/science/article/pii/S0921344922004402,2026-12-13
+V14,Kim et al.,2023,101,101,101,pack,unspecified,unspecified,cradle-to-gate,Kim et al. 2023,https://pubmed.ncbi.nlm.nih.gov/37515579/,2026-12-13
+V15,Llamas-Orozco et al.,2023,55,55,55,pack,LFP,Global,cradle-to-gate,Llamas-Orozco et al. 2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC10683946/,2026-12-13
+V16,Manjong et al.,2024,94,107,100.5,cell,LFP and NMC,Global,cradle-to-gate,Manjong et al. 2024,https://hero.epa.gov/reference/12350846/,2026-12-13
