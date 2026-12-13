@@ -192,7 +192,8 @@
     "size": 519195,
     "checksum": "18b512a038401809e285fdcb19375baa"
    }
-  ]
+  ],
+  "superseded_by": "10.5281/zenodo.25169347"
  },
  "P05_v28": {
   "deposition_id": 25169260,
@@ -211,6 +212,26 @@
     "name": "P05_v2.8_support.zip",
     "size": 1491197,
     "checksum": "9ec625203c3da0b5b5f87402e3f19915"
+   }
+  ]
+ },
+ "P02_v33": {
+  "deposition_id": 25169347,
+  "doi": "10.5281/zenodo.25169347",
+  "doi_url": "https://doi.org/10.5281/zenodo.25169347",
+  "concept_doi": "10.5281/zenodo.24937943",
+  "html": "https://zenodo.org/records/25169347",
+  "state": "done",
+  "files": [
+   {
+    "name": "P02_v3.3_support.zip",
+    "size": 519197,
+    "checksum": "57b7218fb14547b20e6cda082542d7e9"
+   },
+   {
+    "name": "P02_IJLCA_v33.pdf",
+    "size": 359559,
+    "checksum": "fbabe499b164290e911a234b7a06a935"
    }
   ]
  }

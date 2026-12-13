@@ -114,7 +114,7 @@ The payback table note now states that the lower bound of 40,000 kilometres come
 
 ## Zenodo deposits, 14 December 2026
 
-P02 version 3.2 is published as a new version of the paper record under the concept DOI 10.5281/zenodo.24937943. The version DOI is 10.5281/zenodo.25169258. The deposit carries the manuscript PDF and a support archive with the dataset, the model outputs, the two scripts and the figures.
+P02 version 3.3 is published as a new version of the paper record under the concept DOI 10.5281/zenodo.24937943. The version DOI is 10.5281/zenodo.25169347. Version 3.2 carried the same text with an internal version line reading 3.1; it is superseded. The deposit carries the manuscript PDF and a support archive with the dataset, the model outputs, the two scripts and the figures.
 
 P05 version 2.8 is published as a standalone preprint record. The version DOI is 10.5281/zenodo.25169260 and the concept DOI is recorded in dist/zenodo_depositions.json. The deposit carries the manuscript PDF and a support archive with the return series, the derived tables and the four scripts.
 

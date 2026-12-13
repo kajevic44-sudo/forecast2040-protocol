@@ -88,7 +88,7 @@ P10 is under review at Business History, submission ID 269412792. No change whil
 
 ## Publication actions taken
 
-P02 version 3.2 is on Zenodo, version DOI 10.5281/zenodo.25169258, concept DOI 10.5281/zenodo.24937943.
+P02 version 3.3 is on Zenodo, version DOI 10.5281/zenodo.25169347, concept DOI 10.5281/zenodo.24937943.
 
 P05 version 2.8 is on Zenodo, DOI 10.5281/zenodo.25169260, concept DOI 10.5281/zenodo.25169259.
 

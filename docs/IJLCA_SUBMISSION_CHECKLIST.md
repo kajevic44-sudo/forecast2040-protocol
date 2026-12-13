@@ -1,4 +1,4 @@
-# IJLCA submission checklist, P02 version 3.2, 14 December 2026
+# IJLCA submission checklist, P02 version 3.3, 14 December 2026
 
 The Springer Nature submission portal requires the author's account. The account does not exist yet and activation needs the mailbox at armin.kajevic@outlook.de, so the submission itself has to be completed from a signed-in browser. Everything else is ready.
 
@@ -8,11 +8,11 @@ Journal: The International Journal of Life Cycle Assessment, Springer, ISSN 0948
 
 ## Files to upload
 
-1. dist/submissions/P02_IJLCA_v32.docx, the manuscript, 45 pages double spaced, Times New Roman 10, line numbered.
+1. dist/submissions/P02_IJLCA_v33.docx, the manuscript, 45 pages double spaced, Times New Roman 10, line numbered.
 2. dist/submissions/P02_IJLCA_title_page.docx, the title page with author details, ORCID, corresponding email, acknowledgements, funding, competing interests and data availability.
 3. dist/submissions/P02_IJLCA_cover_letter.docx or the PDF version, the cover letter.
 4. Optional, if the portal asks for figures separately: figures/fig27_p02_vintages.png and figures/fig28_p02_spread.png.
-5. Optional supporting information: dist/P02_v3.2_support.zip, which holds the dataset, the model outputs and the scripts.
+5. Optional supporting information: dist/P02_v3.3_support.zip, which holds the dataset, the model outputs and the scripts.
 
 ## Fields
 
@@ -30,7 +30,7 @@ Funding: none.
 
 Competing interests: none.
 
-Data availability: the statement in the manuscript points to the public repository and to the Zenodo concept DOI 10.5281/zenodo.24937943. The current version DOI is 10.5281/zenodo.25169258.
+Data availability: the statement in the manuscript points to the public repository and to the Zenodo concept DOI 10.5281/zenodo.24937943. The current version DOI is 10.5281/zenodo.25169347.
 
 Declaration of generative AI: the manuscript carries the declaration that AI-assisted tools were used for language editing, English phrasing and limited technical checking of code, and that the author reviewed and takes responsibility for the content.
 
@@ -39,7 +39,7 @@ Suggested reviewers: the portal asks for two or three. They must not be co-autho
 ## Before pressing submit
 
 1. Verify Ambrose and Kendall (2016) at 344 kilograms per kilowatt hour and Dunn et al. (2016) at 40 kilograms per kilowatt hour against the primary studies, and record the page and table in data/model/p02_vintages_v3.csv. These two values set the factor of 8.6 and the payback range, and a referee will check them.
-2. Read the proof PDF once for layout: dist/P02_IJLCA_v32.pdf, 31 pages.
+2. Read the proof PDF once for layout: dist/P02_IJLCA_v33.pdf, 31 pages.
 3. Confirm that the ORCID on the title page matches the one in the manuscript, 0009-0004-1241-8313.
 4. Keep the cover letter date current if the submission slips past 14 December 2026.
 
