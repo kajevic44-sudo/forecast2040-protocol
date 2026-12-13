@@ -1,0 +1,16 @@
+{
+ "patell_recomputed": -1.4521400423377055,
+ "patell_published": -1.4521400419477368,
+ "patell_abs_diff": 3.8996872397945026e-10,
+ "bmp_recomputed": -0.8429726970836907,
+ "bmp_published": -0.8433181845442651,
+ "bmp_abs_diff": 0.0003454874605743896,
+ "mean_car_recomputed": -0.01595627349577246,
+ "mean_car_published": -0.015956273487539877,
+ "mean_car_abs_diff": 8.232584752798644e-12,
+ "corr_autos_peer_ew": 0.8464128691449591,
+ "corr_autos_vw": 0.7866248300549933,
+ "corr_peer_ew_vw": 0.6919154911798396,
+ "synthetic_pre_r2": 0.5594758228162091,
+ "synthetic_pre_rmse": 0.011946544901445009
+}

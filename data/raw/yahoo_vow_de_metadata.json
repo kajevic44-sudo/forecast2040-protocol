@@ -1,0 +1,11 @@
+{
+ "symbol": "VOW.DE",
+ "long_name": "Volkswagen AG",
+ "currency": "EUR",
+ "exchange": "XETRA",
+ "retrieved": "2026-12-13T22:53:52.821084Z",
+ "source": "Yahoo Finance chart API",
+ "range": "2025-01-01 to 2026-12-31",
+ "rows": 496,
+ "url": "https://query1.finance.yahoo.com/v8/finance/chart/VOW.DE?period1=1735689600&period2=1798761600&interval=1d&events=div%2Csplits"
+}

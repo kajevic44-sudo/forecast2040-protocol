@@ -1,0 +1,136 @@
+{
+ "events": {
+  "Italdesign": "2025-12-10",
+  "Everllence": "2026-06-24",
+  "IAV": "2026-08-11"
+ },
+ "window": [
+  -1,
+  1
+ ],
+ "shares": {
+  "ordinary": 295089818,
+  "preferred": 206205445
+ },
+ "published": {
+  "mean_car": -0.015956273487539877,
+  "patell_z": -1.4521400419477368,
+  "bmp_t": -0.8433181845442651
+ },
+ "checks": {
+  "patell_recomputed": -1.4521400423377055,
+  "patell_published": -1.4521400419477368,
+  "patell_abs_diff": 3.8996872397945026e-10,
+  "bmp_recomputed": -0.8429726970836907,
+  "bmp_published": -0.8433181845442651,
+  "bmp_abs_diff": 0.0003454874605743896,
+  "mean_car_recomputed": -0.01595627349577246,
+  "mean_car_published": -0.015956273487539877,
+  "mean_car_abs_diff": 8.232584752798644e-12,
+  "corr_autos_peer_ew": 0.8464128691449591,
+  "corr_autos_vw": 0.7866248300549933,
+  "corr_peer_ew_vw": 0.6919154911798396,
+  "synthetic_pre_r2": 0.5594758228162091,
+  "synthetic_pre_rmse": 0.011946544901445009
+ },
+ "models": [
+  {
+   "model": "one_factor_sector",
+   "n_factors": 1,
+   "r2_estimation": 0.631497168584356,
+   "sigma_daily": 0.010958771869520123,
+   "mean_car": -0.01595627349577246,
+   "median_car": -0.02255282345896044,
+   "patell_z": -1.4521400423377055,
+   "bmp_t": -0.8429726970836907,
+   "car_italdesign": 0.019625700365738446,
+   "car_everllence": -0.04494169739409539,
+   "car_iav": -0.02255282345896044
+  },
+  {
+   "model": "two_factor_sector_market",
+   "n_factors": 2,
+   "r2_estimation": 0.6342742676382309,
+   "sigma_daily": 0.010939477883242166,
+   "mean_car": -0.015224078396426777,
+   "median_car": -0.022270448937102186,
+   "patell_z": -1.3882429332412032,
+   "bmp_t": -0.7951047867384885,
+   "car_italdesign": 0.020896871199867488,
+   "car_everllence": -0.044298657452045635,
+   "car_iav": -0.022270448937102186
+  },
+  {
+   "model": "three_factor_sector_market_peers",
+   "n_factors": 3,
+   "r2_estimation": 0.6391932405527931,
+   "sigma_daily": 0.010887723698803415,
+   "mean_car": -0.015060061726438067,
+   "median_car": -0.02318798951929663,
+   "patell_z": -1.3790580469532645,
+   "bmp_t": -0.8197348477601152,
+   "car_italdesign": 0.020036616677672613,
+   "car_everllence": -0.04202881233769019,
+   "car_iav": -0.02318798951929663
+  },
+  {
+   "model": "synthetic_control_peers",
+   "n_factors": 14,
+   "r2_estimation": 0.5594758228162091,
+   "sigma_daily": 0.011970509910287483,
+   "mean_car": -0.011448379856655727,
+   "median_car": -0.020694645928483926,
+   "patell_z": -0.9563819705639244,
+   "bmp_t": -0.9049953638720601,
+   "car_italdesign": 0.013569929871837728,
+   "car_everllence": -0.020694645928483926,
+   "car_iav": -0.02722042351332098
+  }
+ ],
+ "euro": {
+  "mean_effect_eur": -525827384.85084265,
+  "by_event": [
+   {
+    "model": "one_factor_sector",
+    "event": "Italdesign",
+    "event_date": "2025-12-10",
+    "pricing_date": "2025-12-09",
+    "pref_price_eur": 106.8499984741211,
+    "ord_price_eur": 108.0999984741211,
+    "market_value_pref_eur": 22033051483.60546,
+    "market_value_ord_eur": 31899208875.52867,
+    "market_value_total_eur": 53932260359.13413,
+    "car": 0.019625700365738446,
+    "euro_effect_eur": 1058458381.8553598
+   },
+   {
+    "model": "one_factor_sector",
+    "event": "Everllence",
+    "event_date": "2026-06-24",
+    "pricing_date": "2026-06-23",
+    "pref_price_eur": 77.91999816894531,
+    "ord_price_eur": 79.55000305175781,
+    "market_value_pref_eur": 16067527896.826553,
+    "market_value_ord_eur": 23474395922.442657,
+    "market_value_total_eur": 39541923819.26921,
+    "car": -0.04494169739409539,
+    "euro_effect_eur": -1777081174.6659696
+   },
+   {
+    "model": "one_factor_sector",
+    "event": "IAV",
+    "event_date": "2026-08-11",
+    "pricing_date": "2026-08-10",
+    "pref_price_eur": 75.41999816894531,
+    "ord_price_eur": 76.3499984741211,
+    "market_value_pref_eur": 15552014284.326553,
+    "market_value_ord_eur": 22530107154.02867,
+    "market_value_total_eur": 38082121438.355225,
+    "car": -0.02255282345896044,
+    "euro_effect_eur": -858859361.741918
+   }
+  ],
+  "sd_eur": 1446808165.3672256,
+  "t_stat": -0.6294958574149088
+ }
+}
