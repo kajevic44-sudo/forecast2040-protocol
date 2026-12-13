@@ -19,7 +19,7 @@ Draft id 3903169e-095b-4118-83ff-43a92464aa9e. The Your submissions page at subm
 
 Publishing option recorded on the same day: subscription, nothing to pay. Reviewer preferences: no reviewers opposed. Funders: none.
 
-The manuscript number is issued by email and appears in the classic Editorial Manager under Submissions Being Processed. At 14:22 on 13 December that folder still showed zero entries, which is expected while the record propagates. Record the number here as soon as it arrives.
+Manuscript number IJF-D-26-02134, confirmed by the Editorial Manager message on 13 December 2026. The number is issued in the message titled "Your above referenced submission has been assigned a manuscript number", and the same day the folder Submissions Being Processed in the classic Editorial Manager showed one entry for the author. Track the status at editorialmanager.com/ijf.
 
 ## What was uploaded
 

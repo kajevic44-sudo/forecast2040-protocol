@@ -30,7 +30,7 @@ Three things. A protocol that makes the information split auditable, which is un
 
 ### Where the work stands
 
-Four papers from the programme exist as standalone articles. One was submitted to the International Journal of Forecasting on 13 December 2026, one was rejected at Journal of Cleaner Production and is being rebuilt for the International Journal of Life Cycle Assessment, one is under review at Business History, and one is published as a working paper on SSRN and archived on Zenodo. The dissertation itself is complete in structure, at 230 pages and twenty chapters, and is being aligned with the published versions of the papers. Code, data and every derived table are public, each with a hash.
+Four papers from the programme exist as standalone articles. One was submitted to the International Journal of Forecasting on 13 December 2026, manuscript IJF-D-26-02134, one was rejected at Journal of Cleaner Production and is being rebuilt for the International Journal of Life Cycle Assessment, one is under review at Business History, and one is published as a working paper on SSRN and archived on Zenodo. The dissertation itself is complete in structure, at 230 pages and twenty chapters, and is being aligned with the published versions of the papers. Code, data and every derived table are public, each with a hash.
 
 ### What I am looking for
 
@@ -42,7 +42,7 @@ The programme sits between three literatures that rarely meet: forecasting metho
 
 ### Selected outputs
 
-Kajevic, A. (2026). The benchmark is hard to beat on this panel: a time-stamped protocol with a machine-checked split for long-horizon car demand. Manuscript submitted to the International Journal of Forecasting on 13 December 2026.
+Kajevic, A. (2026). The benchmark is hard to beat on this panel: a time-stamped protocol with a machine-checked split for long-horizon car demand. Manuscript IJF-D-26-02134, submitted to the International Journal of Forecasting on 13 December 2026.
 
 Kajevic, A. (2026). The date travels with the number: vintage uncertainty in battery life cycle assessment and the carbon payback of electric vehicles. Rejected at Journal of Cleaner Production, JCLEPRO-D-26-42328, December 2026, in preparation for the International Journal of Life Cycle Assessment. https://doi.org/10.5281/zenodo.24982816
 

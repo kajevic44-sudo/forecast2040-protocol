@@ -8,12 +8,12 @@ Ovaj dokument je radna verzija. Sve što piše provereno je na dan 9. decembra 2
 
 | Rad | Tema | Status | Gde se vidi |
 |---|---|---|---|
-| P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Predat, u recenziji | Technological Forecasting and Social Change, broj TFS-D-26-12006 |
+| P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Predat 13. decembra 2026, u recenziji | International Journal of Forecasting, broj IJF-D-26-02134 |
 | P05 | Prodaja inženjerskih firmi VW, event study | Objavljen radni papir | SSRN 7769139, Zenodo 24572738 |
 | P02 | Životni ciklus baterija, neizvesnost između generacija studija | Odbijen, priprema za novi časopis | Journal of Cleaner Production, broj JCLEPRO-D-26-42328, odbijen 13. decembra 2026. Sledeće: International Journal of Life Cycle Assessment. Zenodo 24982816 |
 | P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Predat, u recenziji | Business History, submission 269412792, Zenodo 25017675, koncept 24937832 |
 
-Tri rada su sada u pravoj recenziji: P01 kod Technological Forecasting and Social Change, P02 kod Journal of Cleaner Production i P10 kod Business History. Svaki čita urednik i najverovatnije dva do tri recenzenta, a odluka stiže posle nekoliko nedelja ili meseci. P01 i P02 se prate u Editorial Manageru, P10 u Author Portalu Routledgea.
+Tri rada su sada u pokretu: P01 kod International Journal of Forecasting, P02 se priprema za International Journal of Life Cycle Assessment posle odbijanja u Journal of Cleaner Production, a P10 je kod Business History. P01 i P10 čita urednik i najverovatnije dva do tri recenzenta, a odluka stiže posle nekoliko nedelja ili meseci. P01 se prati u Editorial Manageru, P10 u Author Portalu Routledgea.
 
 P05 nije u recenziji. SSRN je arhiv radnih papira, tamo nema recenzenata. Objava na SSRN znači da rad ima javni broj, stalni link i da ga ljudi mogu citirati. Kvalitet se ne proverava, ali se zato rad brzo vidi.
 
