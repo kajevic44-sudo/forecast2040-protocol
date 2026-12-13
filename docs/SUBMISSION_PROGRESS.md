@@ -111,3 +111,11 @@ The volatility table now states that five models are reported in the table and t
 Two corrections from the same read. The IVL 2017 and 2019 reports share one author, Dahllof, and the text no longer says that the authors are constant; it says that the method and the boundary are held constant and that one author is common to both reports.
 
 The payback table note now states that the lower bound of 40,000 kilometres comes from a cell level estimate (Dunn et al. 2016), so it is a lower bound for a pack of this size rather than a pack result, and that the upper bound is reported at pack level in the compilation used here. A sensitivity paragraph reports the median payback across grid intensities of 150 to 350 grams per kilowatt hour (83,000 to 136,000 kilometres) and across consumption of 0.15 to 0.22 kilowatt hours per kilometre (80,000 to 181,000 kilometres), and notes that the ratio between the highest and the lowest record stays at 8.6 because the same comparator applies to every record. The rendered file is dist/P02_IJLCA_v32.pdf, 31 pages.
+
+## Zenodo deposits, 14 December 2026
+
+P02 version 3.2 is published as a new version of the paper record under the concept DOI 10.5281/zenodo.24937943. The version DOI is 10.5281/zenodo.25169258. The deposit carries the manuscript PDF and a support archive with the dataset, the model outputs, the two scripts and the figures.
+
+P05 version 2.8 is published as a standalone preprint record. The version DOI is 10.5281/zenodo.25169260 and the concept DOI is recorded in dist/zenodo_depositions.json. The deposit carries the manuscript PDF and a support archive with the return series, the derived tables and the four scripts.
+
+Before the P02 deposit the structured abstract was cut from 460 to 328 words to meet the IJLCA limit of 400 words, with Purpose at 54, Methods at 94, Results and discussion at 123 and Conclusions at 57 words. The opening section was renamed from Purpose to Introduction.

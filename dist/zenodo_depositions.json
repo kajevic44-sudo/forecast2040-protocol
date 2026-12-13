@@ -1,0 +1,217 @@
+{
+ "P02": {
+  "bucket": "https://zenodo.org/api/files/844772a0-5719-445f-b623-2dac48344bb5",
+  "deposition_id": 24937944,
+  "doi": "10.5281/zenodo.24937944",
+  "doi_url": "https://doi.org/10.5281/zenodo.24937944",
+  "files": [
+   {
+    "checksum": "md5:c800c69987f1b14c430a654c209d9a2a",
+    "name": null,
+    "size": null
+   },
+   {
+    "checksum": "md5:2c0c59b61fb508d141d9154eb0606a15",
+    "name": null,
+    "size": null
+   }
+  ],
+  "html": "https://zenodo.org/deposit/24937944",
+  "state": "done"
+ },
+ "P02_v21": {
+  "bucket": "https://zenodo.org/api/files/83774435-f333-4725-9c21-7a6801fd9547",
+  "concept_doi": "10.5281/zenodo.24937943",
+  "deposition_id": 24958540,
+  "doi": "10.5281/zenodo.24958540",
+  "doi_url": "https://doi.org/10.5281/zenodo.24958540",
+  "files": [
+   {
+    "checksum": "md5:c127ce2b45de7c6748b65db00886b14c",
+    "name": "P02_battery_lca_vintage_v2.pdf",
+    "size": 277869
+   },
+   {
+    "checksum": "md5:f82e73f59fa4c1215d18dc76c67ac998",
+    "name": "P02_v2.1_support.zip",
+    "size": 193999
+   }
+  ],
+  "html": "https://zenodo.org/records/24958540",
+  "state": "done"
+ },
+ "P02_v22": {
+  "concept_doi": "10.5281/zenodo.24937943",
+  "deposition_id": 24982122,
+  "doi": "10.5281/zenodo.24982122",
+  "doi_url": "https://doi.org/10.5281/zenodo.24982122",
+  "files": [
+   {
+    "checksum": "afb09efc078f46d10132dbc612f6112e",
+    "name": "P02_v2.2.pdf",
+    "size": 416361
+   },
+   {
+    "checksum": "9283a75e96471a8734af6fe6593b56c4",
+    "name": "P02_v2.2_support.zip",
+    "size": 550941
+   }
+  ],
+  "html": "https://zenodo.org/records/24982122",
+  "state": "done"
+ },
+ "P02_v23": {
+  "concept_doi": "10.5281/zenodo.24937943",
+  "deposition_id": 24982816,
+  "doi": "10.5281/zenodo.24982816",
+  "doi_url": "https://doi.org/10.5281/zenodo.24982816",
+  "files": [
+   {
+    "checksum": "91e6493e6e97185761be01beeec8b3a8",
+    "name": "P02_v2.3.pdf",
+    "size": 535916
+   },
+   {
+    "checksum": "dce6d587130544faad55c73b40ebd471",
+    "name": "P02_v2.3_support.zip",
+    "size": 790045
+   }
+  ],
+  "html": "https://zenodo.org/records/24982816",
+  "state": "done"
+ },
+ "P10": {
+  "bucket": "https://zenodo.org/api/files/2b8c99f7-d6b4-41f3-9219-fa8a525d9908",
+  "deposition_id": 24937833,
+  "doi": "10.5281/zenodo.24937833",
+  "doi_url": "https://doi.org/10.5281/zenodo.24937833",
+  "files": [
+   {
+    "checksum": "md5:57aeee1157a7d5443d74c6ff3cb02486",
+    "name": null,
+    "size": null
+   },
+   {
+    "checksum": "md5:5f4a9efa4567a64bbf6548917024849d",
+    "name": null,
+    "size": null
+   }
+  ],
+  "html": "https://zenodo.org/deposit/24937833",
+  "state": "done",
+  "superseded_by": "10.5281/zenodo.24976665"
+ },
+ "P10_v30": {
+  "bucket": "https://zenodo.org/api/files/451d24cb-d49f-4bc5-b2cc-41c1dac94a64",
+  "concept_doi": "10.5281/zenodo.24937832",
+  "deposition_id": 24976665,
+  "doi": "10.5281/zenodo.24976665",
+  "doi_url": "https://doi.org/10.5281/zenodo.24976665",
+  "files": [
+   {
+    "checksum": "md5:655fd4232fa056fdd11942e8b1dc6f82",
+    "name": "P10_v3.0.pdf",
+    "sha256": "869733fc876e814ca424064e091aecacd8e61d6720c7bce98eb7acc0e0ca3a18",
+    "size": 235994
+   },
+   {
+    "checksum": "md5:e02eea9fbb417215644f9cf54e5ed7a1",
+    "name": "P10_v3.0_support.zip",
+    "sha256": "c5a1d0fb6bfdeb15b3c9d78b0892b3ee77985353cf8373df4d5b866e0185d305",
+    "size": 436818
+   }
+  ],
+  "html": "https://zenodo.org/records/24976665",
+  "state": "done"
+ },
+ "P10_v31": {
+  "concept_doi": "10.5281/zenodo.24937832",
+  "deposition_id": 24983803,
+  "doi": "10.5281/zenodo.24983803",
+  "doi_url": "https://doi.org/10.5281/zenodo.24983803",
+  "files": [
+   {
+    "checksum": "a84f1a82859b59dd564f7b6d80b1e70e",
+    "name": "P10_v3.1_support.zip",
+    "size": null
+   },
+   {
+    "checksum": "dd8b8e34fc905782a1cdc213f9157672",
+    "name": "P10_v3.1.pdf",
+    "size": null
+   },
+   {
+    "checksum": "b3cfcd7291a625591874861e931c0242",
+    "name": "P10_v3.1.docx",
+    "size": null
+   }
+  ],
+  "html": "https://zenodo.org/records/24983803",
+  "state": "done"
+ },
+ "P10_v32": {
+  "concept_doi": "10.5281/zenodo.24937832",
+  "deposition_id": 25017675,
+  "doi": "10.5281/zenodo.25017675",
+  "doi_url": "https://doi.org/10.5281/zenodo.25017675",
+  "files": [
+   {
+    "checksum": "d01447ab1e8f407f39022cc4d501d470",
+    "name": "P10_v3.2_support.zip",
+    "size": null
+   },
+   {
+    "checksum": "3d28766ce8d0074a57462f9afe0f9b33",
+    "name": "P10_v32.docx",
+    "size": null
+   },
+   {
+    "checksum": "a50c1b835b1bcd58fbe6ae39745cb6ef",
+    "name": "P10_v32.pdf",
+    "size": null
+   }
+  ],
+  "html": "https://zenodo.org/records/25017675",
+  "state": "done"
+ },
+ "P02_v32": {
+  "deposition_id": 25169258,
+  "doi": "10.5281/zenodo.25169258",
+  "doi_url": "https://doi.org/10.5281/zenodo.25169258",
+  "concept_doi": "10.5281/zenodo.24937943",
+  "html": "https://zenodo.org/records/25169258",
+  "state": "done",
+  "files": [
+   {
+    "name": "P02_IJLCA_v32.pdf",
+    "size": 359559,
+    "checksum": "d96113438a794e26e9a6c5d57bc30ed4"
+   },
+   {
+    "name": "P02_v3.2_support.zip",
+    "size": 519195,
+    "checksum": "18b512a038401809e285fdcb19375baa"
+   }
+  ]
+ },
+ "P05_v28": {
+  "deposition_id": 25169260,
+  "doi": "10.5281/zenodo.25169260",
+  "doi_url": "https://doi.org/10.5281/zenodo.25169260",
+  "concept_doi": "10.5281/zenodo.25169259",
+  "html": "https://zenodo.org/records/25169260",
+  "state": "done",
+  "files": [
+   {
+    "name": "P05_v28.pdf",
+    "size": 1313283,
+    "checksum": "33a999c0d63e16a6bb3d60b803b2124f"
+   },
+   {
+    "name": "P05_v2.8_support.zip",
+    "size": 1491197,
+    "checksum": "9ec625203c3da0b5b5f87402e3f19915"
+   }
+  ]
+ }
+}
