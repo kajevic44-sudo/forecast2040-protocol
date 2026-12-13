@@ -1,4 +1,4 @@
-# Dating the number is necessary but not sufficient: method spread in published lithium-ion battery footprints and its consequences for carbon payback
+# Dating the number is necessary but not sufficient: cross-study variation in published lithium-ion battery footprints and its consequences for carbon payback
 
 Armin Kajevic
 
@@ -6,19 +6,19 @@ Independent researcher, Ingolstadt, Germany
 
 Correspondence: armin.kajevic@outlook.de
 
-ORCID: 0009-0008-5472-6109
+ORCID: 0009-0004-1241-8313
 
-Version 3.0, 14 December 2026
+Version 3.1, 14 December 2026
 
 ## Abstract
 
-Purpose. Published estimates of the greenhouse gas footprint of lithium-ion vehicle batteries are used for years after their publication, often without the date attached. This paper asks how much of the variation between published estimates is associated with the year of publication, how much is associated with the method and the boundary, and what the resulting spread does to a carbon payback calculation.
+Purpose. Published estimates of the greenhouse gas footprint of lithium-ion vehicle batteries are used for years after their publication, often without the date attached. This paper asks how much of the variation between published estimates is associated with the year of publication, how much lies within publication years where method and boundary differ, and what the resulting spread does to a carbon payback calculation.
 
 Methods. Sixteen dated cradle-to-gate estimates in kilograms of carbon dioxide equivalent per kilowatt hour of battery capacity, published between 2011 and 2024, were assembled from a published compilation and five primary studies. Each record carries its source, level (cell or pack), region and access date. Log footprints are regressed on the year of publication with heteroskedasticity-robust standard errors, with and without controls. The variance is decomposed into a between-year and a within-year part. Four estimates from two source families are compared directly, holding the method constant. The spread is then passed to a payback model for a 75 kilowatt hour pack.
 
-Results. The sixteen estimates range from 40 to 344 kilograms per kilowatt hour, a factor of 8.6, with a median of 103.5. Inside a single publication year the highest value exceeds the lowest by a median factor of 3.1, and by 8.6 in 2016. The year of publication alone explains 16.7 per cent of the variance in log footprints, with a coefficient of minus 6.3 per cent per year (95 per cent interval minus 12.3 to minus 0.6). Adding the assessment level reduces the coefficient to minus 4.3 per cent and it is no longer significant. Between-year differences account for 30.4 per cent of the total variance and within-year differences for 69.6 per cent. When the method is held constant inside a source family, the date moves the number by about half: 175 to 83.5 kilograms per kilowatt hour between 2017 and 2019, and 65 to 27.5 in a projection to 2050. For a 75 kilowatt hour pack the carbon payback ranges from 40,000 to 344,000 kilometres.
+Results. The sixteen estimates range from 40 to 344 kilograms per kilowatt hour, a factor of 8.6, with a median of 103.5. Inside a single publication year the highest value exceeds the lowest by a median factor of 3.1, and by 8.6 in 2016. The year of publication alone explains 16.7 per cent of the variance in log footprints, with a coefficient of minus 6.3 per cent per year (conventional interval minus 11.6 to minus 0.6). Adding the assessment level reduces the coefficient to minus 4.3 per cent, with a cluster-robust interval from minus 12.1 to plus 3.2 and a permutation p value of 0.29. Adding region raises the coefficient to minus 11.7 per cent, but that specification is unstable with sixteen records and is treated as an upper bound. The coefficient is negative in every leave-one-out estimate, between minus 8.0 and minus 1.8 per cent per year. When the year is treated as a category rather than a line, between-year differences account for 30.4 per cent of the variance and within-year differences for 69.6 per cent. When the method is held constant inside a source family, the date moves the number by about half: 175 to 83.5 kilograms per kilowatt hour between 2017 and 2019, and 65 to 27.5 in a projection to 2050. For a 75 kilowatt hour pack the carbon payback ranges from 40,000 to 344,000 kilometres.
 
-Conclusions. Dating an estimate is necessary, because within a constant method the number falls quickly. It is not sufficient, because across the literature the method moves the number further than the date does. Databases and declarations should carry the year, the boundary and the level together, and payback calculations should propagate the spread rather than use a single value.
+Conclusions. Dating an estimate is necessary, because within a constant method the number falls quickly. It is not sufficient, because across the literature the differences between study designs, boundaries and chemistries move the number further than the date does. Databases and declarations should carry the year, the boundary and the level together, and payback calculations should propagate the spread rather than use a single value.
 
 Keywords: lithium-ion battery; life cycle assessment; carbon footprint; carbon payback; data quality; ISO 14044
 
@@ -94,7 +94,7 @@ The sample was assembled in three passes.
 
 The first pass used the compilation in the International Council on Clean Transportation briefing on battery manufacturing and electric vehicle life cycle emissions (ICCT 2018). Table 1 of that briefing reports eleven cradle-to-gate estimates published between 2011 and 2017, together with the study names. Those eleven records were entered with the values as reported. They are the estimates attributed by the briefing to Majeau-Bettez et al. (2011), Nealer et al. (2015), Ambrose and Kendall (2016), Dunn et al. (2016), Ellingsen et al. (2016), Kim et al. (2016), Peters et al. (2016), Hao et al. (2017), Messagie (2017), Romare and Dahllöf (2017) and Wolfram and Wiedmann (2017). Full bibliographic details for the studies that are not listed separately in the references are in the briefing, Table 1.
 
-The second pass added the two Swedish Environmental Research Institute reports on lithium-ion battery production (IVL 2017, 2019), which report a range for nickel manganese cobalt packs in 2017 and 2019. These two records were already used in an earlier version of this work and were retained because they form a source family with a constant method.
+The second pass added the 2019 report of the Swedish Environmental Research Institute on lithium-ion battery production (Emilsson and Dahllöf 2019), which reports a range for nickel manganese cobalt packs. The 2017 report of the same institute was already in the sample through the compilation, as Romare and Dahllöf (2017), and it was not entered twice. The two reports form a source family with a similar method and a shared author, and they are used together in the within-family comparison.
 
 The third pass added recent primary studies that report a value per kilowatt hour with a stated boundary: Xu et al. (2022), Kim et al. (2023), Llamas-Orozco et al. (2023) and Manjong et al. (2024). The 2024 record reports two chemistries, 107 for lithium iron phosphate and 94 for nickel manganese cobalt, and the midpoint of 100.5 is used with the range retained.
 
@@ -126,7 +126,9 @@ Three specifications are reported. The first includes the year only. The second 
 
 ### 3.5 Variance decomposition
 
-The total sum of squares of the log footprint is decomposed into a between-year component, the sum over years of the number of records in the year times the squared difference between the year mean and the grand mean, and a within-year component, the residual. The between-year share is the fraction of the total that is attributable to differences between year means. It is reported alongside the R squared of the year-only regression, which is the same quantity in a different form.
+The total sum of squares of the log footprint is decomposed into a between-year component, the sum over years of the number of records in the year times the squared difference between the year mean and the grand mean, and a within-year component, the residual. The between-year share is the fraction of the total that is attributable to differences between year means when the year is treated as a category.
+
+This share is not the same quantity as the R squared of the year-only regression, and the two should not be read as one number. The categorical share of 30.4 per cent allows each year to have its own mean, so it captures the full difference between years, including a step change. The R squared of 16.7 per cent forces the year means onto a straight line, so it captures only the linear part of the same variation. A large gap between the two would indicate that the time path is not linear, but with eight publication years the gap cannot be interpreted as a shape. Both are reported because they answer different questions: how much of the variation lies between years at all, and how much of it a linear trend can represent.
 
 The decomposition answers the central question of the paper. If the between-year share is large, the date is the main source of variation and a dated value is enough. If the within-year share is large, the method is the main source of variation and a dated value is not enough.
 
@@ -138,9 +140,9 @@ Two source families provide a direct comparison with the method held constant. T
 
 The carbon payback of a battery is the distance a vehicle must drive before the emissions avoided by using electricity instead of petrol exceed the emissions embodied in the battery. The model used here is deliberately simple and is stated in full so that it can be replaced.
 
-The battery capacity is 75 kilowatt hours. The electric vehicle consumes 0.18 kilowatt hours per kilometre. The grid carbon intensity is 250 grams of carbon dioxide equivalent per kilowatt hour, close to the European average in recent years. The petrol comparator emits 120 grams per kilometre. The avoided emissions per kilometre are therefore 120 minus 0.18 times 250, or 75 grams per kilometre. The embodied emissions are the footprint in kilograms per kilowatt hour multiplied by 75 kilowatt hours. The payback distance is the embodied emissions in grams divided by 75 grams per kilometre.
+The battery capacity is 75 kilowatt hours. The electric vehicle consumes 0.18 kilowatt hours per kilometre at the meter, and the grid carbon intensity of 250 grams of carbon dioxide equivalent per kilowatt hour is applied to that figure, so the charging losses are inside the 0.18 rather than inside the 250. The petrol comparator emits 120 grams per kilometre at the tailpipe, which excludes the emissions from producing and distributing the fuel. The avoided emissions per kilometre are therefore 120 minus 0.18 times 250, or 75 grams per kilometre. The embodied emissions are the footprint in kilograms per kilowatt hour multiplied by 75 kilowatt hours. The payback distance is the embodied emissions in grams divided by 75 grams per kilometre.
 
-The model is applied to every record in the sample. The ratio of the highest to the lowest payback is reported, together with the range in kilometres. The purpose is not to estimate the payback of a particular vehicle but to show how far the answer moves when the published value is changed.
+The model is applied to every record in the sample. The ratio of the highest to the lowest payback is reported, together with the range in kilometres. The purpose is not to estimate the payback of a particular vehicle but to show how far the answer moves when the published value is changed. The result is a battery production payback, not a full vehicle comparison: it does not include the difference in vehicle manufacturing outside the battery, the difference in maintenance, or the end of life of either vehicle. Because the petrol comparator is measured at the tailpipe, the payback reported here is an upper bound for the electric vehicle: including the production and distribution of petrol would raise the avoided emissions and shorten the payback.
 
 ### 3.8 Software and reproducibility
 
@@ -162,7 +164,7 @@ The sixteen estimates range from 40 to 344 kilograms of carbon dioxide equivalen
 
 Table 1 reports the summary statistics. Figure 1 plots the values against the year of publication, with the range reported by each study shown as a vertical line and the level of the assessment shown by colour. Figure 2 plots the ratio of the highest to the lowest value inside each publication year.
 
-The within-year spread is the first substantive result. In 2016, five studies reported values between 40 and 344, a ratio of 8.6. In 2017, four studies reported values between 56 and 175, a ratio of 3.1. In 2023, two studies reported 55 and 101, a ratio of 1.8. The median ratio across the years with more than one record is 3.1. Studies published in the same year, in other words, typically differ from each other by a factor of three.
+The within-year spread is the first substantive result. In 2016, five studies reported values between 40 and 344, a ratio of 8.6. In 2017, four studies reported values between 56 and 175, a ratio of 3.1. In 2023, two studies reported 55 and 101, a ratio of 1.8. The median ratio across the years with more than one record is 3.1. Only three years have more than one record, 2016 with five, 2017 with four and 2023 with two, so the median is a summary of three observations and is reported as such. Studies published in the same year, in these three years, typically differ from each other by a factor of three.
 
 Table 1. Summary statistics of the sixteen published estimates
 
@@ -189,7 +191,7 @@ Figure 2. Ratio of the highest to the lowest published value inside each publica
 
 ### 4.2 The association with the year of publication
 
-Table 2 reports the three specifications. With the year alone, the coefficient is minus 0.0649, which corresponds to a fall of 6.3 per cent per year, with a 95 per cent interval from minus 12.3 to minus 0.6 per cent and a p value of 0.030. Over the thirteen years that separate the first and the last record, the fitted fall is 57.0 per cent. The year alone explains 16.7 per cent of the variance in log footprints.
+Table 2 reports the three specifications. With the year alone, the coefficient is minus 0.0649, which corresponds to a fall of 6.3 per cent per year. The 95 per cent interval runs from minus 0.123 to minus 0.006 in log points, or from minus 11.6 to minus 0.6 per cent per year, and the p value is 0.030. Over the thirteen years that separate the first and the last record, the fitted fall is 57.0 per cent. The year alone explains 16.7 per cent of the variance in log footprints.
 
 Adding the pack dummy reduces the coefficient to minus 0.0443, or 4.3 per cent per year, with a p value of 0.273. The pack dummy is positive, as expected, and the R squared rises to 0.253. The year effect is no longer distinguishable from zero at conventional levels.
 
@@ -197,9 +199,15 @@ Adding the region dummies raises the coefficient to minus 0.1245, or 11.7 per ce
 
 The three specifications bracket the association rather than identify it. The honest summary is that the year is associated with a fall of between 4 and 12 per cent per year, that the association is statistically clear in two of the three specifications, and that it is not robust to the inclusion of the level of the assessment, which is the control that the data support best.
 
+The conventional standard errors treat the sixteen records as independent, which they are not: several share a publication year, and several share authors or a model. The covariance was therefore also estimated by clustering on the publication year, which gives eight clusters and seven degrees of freedom. With the level control, the cluster-robust standard error is 0.0324, the coefficient of minus 0.0443 has a t statistic of minus 1.37 against a t distribution with seven degrees of freedom, and the p value is 0.214. The cluster-robust interval is minus 0.121 to plus 0.032, which in proportional terms runs from minus 11.4 to plus 3.3 per cent per year.
+
+A permutation test provides a second check that does not rely on an asymptotic approximation. The year labels were shuffled across the sixteen records 20,000 times, keeping the level of the assessment fixed, and the coefficient was re-estimated on each draw. The share of draws with a coefficient at least as large in absolute value as the observed one is 0.288. The conclusion is the same as with the clustered errors: the year coefficient with the level control is negative but not distinguishable from zero at conventional levels.
+
+The two checks do not rescue the region specification. With sixteen records and six parameters, three region dummies are estimated from a handful of observations each, and the coefficient of minus 0.1245 should be read as an upper bound on the association rather than as an estimate. It is reported because it shows how sensitive the result is to the control set, not because it is preferred.
+
 Table 2. Regression of the log footprint on the year of publication
 
-| Specification | Coefficient on year | Robust standard error | 95 per cent interval | Change per year, per cent | Change over 13 years, per cent | R squared |
+| Specification | Coefficient on year | Robust standard error | 95 per cent interval, log points | Change per year, per cent | Change over 13 years, per cent | R squared |
 |---|---|---|---|---|---|---|
 | Year only | -0.0649 | 0.0299 | -0.1235 to -0.0064 | -6.3 | -57.0 | 0.167 |
 | Year and level | -0.0443 | 0.0400 | -0.1234 to 0.0349 | -4.3 | -43.7 | 0.253 |
@@ -211,7 +219,7 @@ Note: n equals 16 in all specifications. Standard errors are heteroskedasticity-
 
 Table 3 reports the decomposition. The total sum of squares of the log footprint is 4.662. The between-year component is 1.415, or 30.4 per cent of the total. The within-year component is 3.247, or 69.6 per cent.
 
-The result is the centre of the paper. Less than a third of the variation between published estimates is explained by the year in which they were published. More than two thirds is explained by differences between studies published in the same year, which is to say by method, boundary, chemistry, region and data source.
+The result is the centre of the paper. Less than a third of the variation between published estimates is explained by the year in which they were published. More than two thirds lies in differences between studies published in the same year, which may reflect method, boundary, chemistry, region and data source. The decomposition measures how much of the variation is left inside a year; it does not attribute that residual to a particular cause.
 
 The R squared values tell the same story from a different angle. The year alone explains 16.7 per cent. The level of the assessment raises the share to 25.3 per cent. The full set of controls raises it to 65.0 per cent, which means that most of the variation is associated with observable study characteristics rather than with time.
 
@@ -231,11 +239,15 @@ Table 4 reports eleven alternative specifications. The year coefficient is negat
 
 The coefficient is minus 6.3 per cent in the year-only specification, minus 4.3 per cent with the level control, minus 4.4 per cent in the weighted specification that gives less weight to studies with wide ranges, and minus 3.5 per cent when the top-down outlier of Ambrose and Kendall is removed. It is minus 8.4 per cent when the sample is restricted to pack-level studies and minus 6.4 per cent when the 2024 record is excluded. It is minus 2.1 per cent and statistically indistinguishable from zero when the sample is restricted to studies published from 2015 onward.
 
+The weighted specification uses the inverse of one plus the range squared, so a study that reports a point value receives a weight of one rather than an infinite weight. Even with that adjustment, a reported range is not a standard error, and the specification is a sensitivity check rather than a precision-weighted meta-analysis. It is reported for transparency and not used as the preferred model.
+
 The Theil-Sen estimator, which is robust to outliers, gives minus 7.2 per cent per year. The median regression gives minus 10.8 per cent with a p value of 0.064. The two robust estimators agree with the least squares estimates in sign and in order of magnitude.
 
 The specification that fails is the one that matters most for the interpretation. When the sample is restricted to studies published from 2015 onward, the association disappears. This is consistent with a real decline that happened before 2015 and flattened afterwards, and it is also consistent with a small sample in which the early high values carry the trend. The data cannot distinguish between the two.
 
 The coefficient is stable in sign across specifications and unstable in size. That is the correct description of a sixteen-record meta-analysis, and it is why the paper does not report a single preferred estimate.
+
+The leave-one-out analysis supports the sign and confirms the fragility of the size. Dropping one record at a time and re-estimating the specification with the level control gives coefficients between minus 0.083 and minus 0.018, or between minus 8.0 and minus 1.8 per cent per year. Every one of the sixteen estimates is negative. The smallest coefficient appears when the 2023 lithium iron phosphate record is dropped, and the largest when the 2016 bottom-up record is dropped. No single record changes the sign, and no single record leaves the coefficient significant at the five per cent level in all specifications.
 
 Table 4. Robustness of the year coefficient
 
@@ -251,14 +263,17 @@ Table 4. Robustness of the year coefficient
 | 2024 record excluded | 15 | -0.0660 | 0.041 | -6.4 |
 | Theil-Sen | 16 | -0.0720 | not applicable | -6.9 |
 | Median regression | 16 | -0.1079 | 0.064 | -10.2 |
+| Cluster-robust by year, year and level | 16 | -0.0443 | 0.214 | -4.3 |
+| Permutation test, year and level | 16 | -0.0443 | 0.288 | -4.3 |
+| Leave-one-out range, year and level | 15 each | -0.0831 to -0.0177 | not applicable | -8.0 to -1.8 |
 
-Note: the dependent variable is the log of the midpoint footprint. A Europe-only specification was estimated but is not reported, because the five European records cannot support three parameters; the coefficient is unstable and the standard error exceeds the coefficient.
+Note: the dependent variable is the log of the midpoint footprint. The cluster-robust p value uses a t distribution with seven degrees of freedom, one fewer than the number of publication years. The permutation p value is based on 20,000 shuffles of the year labels. A Europe-only specification was estimated but is not reported, because the five European records cannot support three parameters; the coefficient is unstable and the standard error exceeds the coefficient.
 
 ### 4.5 Within-family comparisons
 
 Table 5 reports the two comparisons in which the method is held constant.
 
-The IVL reports for 2017 and 2019 use the same model structure and the same authors. The 2017 report gives a range of 150 to 200 kilograms per kilowatt hour for a nickel manganese cobalt pack, with a midpoint of 175. The 2019 report gives 61 to 106, with a midpoint of 83.5. The fall is 52.3 per cent in two years, or about 26 per cent per year. That is four times the year-only coefficient from the pooled regression and six times the coefficient with the level control.
+The IVL reports for 2017 and 2019 share an author, Lisbeth Dahllöf, and a similar model structure, although the author order and the co-author differ. The 2017 report gives a range of 150 to 200 kilograms per kilowatt hour for a nickel manganese cobalt pack, with a midpoint of 175. The 2019 report gives 61 to 106, with a midpoint of 83.5. The fall is 52.3 per cent in two years, which corresponds to a log change of minus 0.740 over the two years, or minus 0.370 per year. The year-only coefficient from the pooled regression is minus 0.065, so the within-family change is about 5.7 times the pooled coefficient. The comparison to the coefficient with the level control, minus 0.044, gives a ratio of about 8.4.
 
 The Xu et al. (2022) study reports 41 to 89 kilograms per kilowatt hour for cell production in 2020 and 10 to 45 for 2050, with midpoints of 65 and 27.5. The projected fall is 57.7 per cent over thirty years, or about 2.8 per cent per year. The comparison is not a time series, because the second value is a projection, but it shows the direction and the scale that the authors expect.
 
@@ -268,16 +283,16 @@ Table 5. Within-family comparisons with the method held constant
 
 | Family | Earlier value | Later value | Change, per cent | Years | Implied change per year, per cent |
 |---|---|---|---|---|---|
-| IVL 2017 to IVL 2019 | 175.0 | 83.5 | -52.3 | 2 | -26.2 |
-| Xu et al. 2020 to 2050 projection | 65.0 | 27.5 | -57.7 | 30 | -2.8 |
+| IVL 2017 to IVL 2019 | 175.0 | 83.5 | -52.3 | 2 | -0.370 |
+| Xu et al. 2020 to 2050 projection | 65.0 | 27.5 | -57.7 | 30 | -0.029 |
 
-Note: values are midpoints of the reported ranges in kilograms of carbon dioxide equivalent per kilowatt hour. The second comparison uses a projection and is not an observation.
+Note: values are midpoints of the reported ranges in kilograms of carbon dioxide equivalent per kilowatt hour. The last column is the change in log points per year, which is the unit of the regression coefficient. The second comparison uses a projection and is not an observation.
 
 ### 4.6 Carbon payback
 
 Table 6 reports the payback distance for every record, using the assumptions stated in Section 3.7. The embodied emissions of a 75 kilowatt hour pack range from 3,000 to 25,800 kilograms. The avoided emissions are 75 grams per kilometre. The payback distance therefore ranges from 40,000 to 344,000 kilometres, a ratio of 8.6.
 
-The range is not a confidence interval. It is the range that a decision maker inherits when the published value is chosen without a rule. A procurement office that uses the 2016 top-down estimate will conclude that the battery never pays back its carbon within the life of the vehicle. A procurement office that uses the 2016 bottom-up estimate will conclude that it pays back within two years of average driving. Both are using a published cradle-to-gate estimate from the same year.
+The range is not a confidence interval. It is the range that a decision maker inherits when the published value is chosen without a rule. A procurement office that uses the 2016 top-down estimate will conclude that the battery never pays back its carbon within the life of the vehicle. A procurement office that uses the 2016 bottom-up estimate will conclude that it pays back within about three years of average driving at 13,000 kilometres per year. Both are using a published cradle-to-gate estimate from the same year.
 
 The median record gives 103.5 kilograms per kilowatt hour and a payback of 103,500 kilometres, which is about eight years at 13,000 kilometres per year. The interquartile range of the records gives a payback between 69,000 and 148,500 kilometres.
 
@@ -313,7 +328,7 @@ The practical implication is simple. Every published value used in a calculation
 
 ### 5.2 Dating is not sufficient
 
-The decomposition shows that the year explains less than a third of the variance across the literature. The method, the boundary, the chemistry and the region explain the rest. A dated value from a study with a different boundary is still the wrong value, and the error can be larger than the error from using an undated value with the right boundary.
+The decomposition shows that the year explains less than a third of the variance across the literature. The rest lies within publication years, where study design, boundary, chemistry and region differ. With sixteen records the paper cannot say which of those factors carries most of the residual, and it does not claim to. What it can say is that the residual is larger than the time component, so a dated value from a study with a different boundary is still the wrong value, and the error can be larger than the error from using an undated value with the right boundary.
 
 This is the sense in which dating is not sufficient. The date is one attribute of a number, and it has to travel with the other attributes: the functional unit, the system boundary, the level of the assessment, the chemistry, the region and the data quality. The phrase that gives the paper its title is meant literally. The number should be cited as a tuple, not as a scalar.
 
@@ -331,13 +346,15 @@ The third is a distribution instead of a point. A declaration that reports 100 k
 
 ### 5.4 Implications for the regulation
 
-The European battery regulation fixes the method but not the data year. A manufacturer that follows the delegated act with an inventory from 2019 will produce a declaration that is methodologically correct and empirically dated. The regulation should therefore require the reference year of the inventory to be disclosed alongside the footprint, in the same way that financial statements disclose the reporting period.
+The European battery regulation sets the framework and the essential elements of the declaration, and leaves the detailed calculation rules to a delegated act. It does not fix the data year. A manufacturer that follows the delegated act with an inventory from 2019 will produce a declaration that is methodologically correct and empirically dated. The regulation should therefore require the reference year of the inventory to be disclosed alongside the footprint, in the same way that financial statements disclose the reporting period.
 
 The regulation also changes the functional unit, from one kilowatt hour of capacity to one kilowatt hour of energy delivered over the lifetime. The published literature mostly uses the former. A conversion is possible only if the cycle life and the depth of discharge are known, and those are battery-specific. The gap between the literature and the regulation is therefore another source of incomparability, and it is larger than the spread that this paper measures for a single chemistry.
 
 ### 5.5 Limitations
 
-The sample is small and selected. Sixteen records cannot support a full meta-regression, and the coefficients move across specifications. The paper reports the range rather than a point estimate, but a reader who wants a single number will not find one here.
+The sample is small and selected. Sixteen records cannot support a full meta-regression, and the coefficients move across specifications. The paper reports the range rather than a point estimate, but a reader who wants a single number will not find one here. Eleven of the sixteen records come from a single compilation, and the two extremes that set the factor of 8.6, the top-down estimate of Ambrose and Kendall and the bottom-up estimate of Dunn et al., were checked against that compilation rather than against the primary studies. The dataset records the source URL for each value so that a reader can repeat the check, but the check has not yet been done for those two records.
+
+The year in the regression is the year of publication, not the reference year of the inventory. A study published in 2023 may use production data from 2019, and a study published in 2017 may use data from 2015. The publication year is therefore a proxy for the age of the data, and it is a noisy one. The direction of the bias is not obvious: if recent studies use older inventories, the measured association understates the effect of the data year; if they use current inventories, it overstates it. Reference years were not reported consistently enough across the sixteen records to be coded, and a dataset that codes them is the first requirement for a stronger test.
 
 The values are not independent. Several records share authors and models, and the effective sample size is smaller than sixteen. The within-family comparisons are an attempt to use the dependence rather than to ignore it, but they cover only two families.
 
@@ -363,7 +380,7 @@ The policy consequence is that dating should be mandatory in declarations and da
 
 ## Data availability
 
-The dataset, the regression outputs and the figures are available in the public repository at https://github.com/kajevic44-sudo/forecast2040-protocol. The dataset is `data/model/p02_vintages_v3.csv`; the outputs are in `data/model/p02_v3/`. The archive is deposited at Zenodo under the concept DOI 10.5281/zenodo.24937832. All sources were accessed on 13 December 2026.
+The dataset, the regression outputs and the figures are available in the public repository at https://github.com/kajevic44-sudo/forecast2040-protocol. The dataset is `data/model/p02_vintages_v3.csv`; the outputs are in `data/model/p02_v3/`. The archive is deposited at Zenodo under the concept DOI 10.5281/zenodo.24516636. All sources were accessed on 13 December 2026.
 
 ## Code availability
 
@@ -468,7 +485,7 @@ Zackrisson, Mats, et al. 2010. "Life Cycle Assessment of Lithium-Ion Batteries f
 | V07 | Peters et al. | 2016 | 110.0 | 110.0 | 110.0 | pack | mixed | Europe | ICCT 2018, Table 1 |
 | V08 | Hao et al. | 2017 | 96.0 | 127.0 | 111.5 | pack | NMC | China | ICCT 2018, Table 1 |
 | V09 | Messagie | 2017 | 56.0 | 56.0 | 56.0 | pack | unspecified | Europe | ICCT 2018, Table 1 |
-| V10 | Romare and Dahllof | 2017 | 150.0 | 200.0 | 175.0 | pack | unspecified | unspecified | ICCT 2018, Table 1 |
+| V10 | Romare and Dahllof | 2017 | 150.0 | 200.0 | 175.0 | pack | NMC | unspecified | ICCT 2018, Table 1 |
 | V11 | Wolfram and Wiedmann | 2017 | 106.0 | 106.0 | 106.0 | pack | unspecified | Australia | ICCT 2018, Table 1 |
 | V12 | Emilsson and Dahllof | 2019 | 61.0 | 106.0 | 83.5 | pack | NMC | Europe | IVL 2019 |
 | V13 | Xu et al. | 2022 | 41.0 | 89.0 | 65.0 | cell | NMC | Global | Xu et al. 2022 |
@@ -486,7 +503,7 @@ The analysis is reproduced from the repository root with one command:
 .venv/bin/python tools/p02_model_v3.py
 ```
 
-The command writes `regressions.csv`, `variance.csv`, `robustness.csv`, `spread.csv`, `payback.csv` and `summary.json` to `data/model/p02_v3/`, and the two figures to `figures/`.
+The command writes `regressions.csv`, `variance.csv`, `robustness.csv`, `spread.csv`, `payback.csv` and `summary.json` to `data/model/p02_v3/`, and the two figures to `figures/`. A second command, `.venv/bin/python tools/p02_checks_v3.py`, writes the cluster-robust interval, the permutation p value and the leave-one-out table to the same directory.
 
 Table B1 reports the full robustness table, including the Europe-only specification that is omitted from Table 4.
 
