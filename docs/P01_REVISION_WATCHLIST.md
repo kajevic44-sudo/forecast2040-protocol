@@ -52,3 +52,58 @@ made. The editor will apply the journal format at revision. The archive scripts
 have not been run on a clean machine for this version; the reproduction check
 is recorded in the repository and should be repeated before the revision is
 uploaded.
+
+## 5. The 2040 corridor is pooled, not a German interval
+
+The manuscript says that pooling is what makes the German corridor valid, and
+the abstract calls the band an honest corridor. The body also reports that the
+German-only calibration covers two of six origins, 0.333, against 0.953 for the
+pooled quantile. A pooled interval that covers 95.3 per cent on the panel does
+not thereby cover 90 per cent for Germany, and the text should not imply that it
+does.
+
+Required change. Rename the object throughout as a pooled, empirically
+calibrated scenario corridor applied to Germany. Add one sentence after the
+coverage table: the interval has no German-specific conformal guarantee, the
+German-only calibration covers two of six origins, and the pooled band is used
+because the German-only quantile is estimated on eight origins and is not
+stable. Remove the sentence that says pooling makes the German corridor valid
+and replace it with the weaker statement that pooling is the only calibration
+the sample supports.
+
+## 6. Fourteen origins in the simulation, fifteen in the panel
+
+The panel has fifteen evaluation origins, 2005 to 2019, and the cluster-robust
+variance uses fourteen degrees of freedom, which is correct for fifteen year
+clusters. Section 7.2 describes a simulation with seventeen countries, fourteen
+origins and five horizons, which gives 1,190 cells per replication. The two
+numbers differ, and the manuscript does not explain why.
+
+This is not an error in the results, but it is an unexplained inconsistency in
+the one section that carries the inferential claim. At revision, state the
+reason for the fourteen origin levels in the simulation, and state explicitly
+that the simulation is a calibration of the dependence structure rather than a
+replication of the panel. If the fourteen levels are a coding choice rather than
+a design choice, say so and report the size with fifteen levels as a check.
+
+## 7. Items that are already addressed
+
+The published winner and the re-implemented winner are already separated in
+Section 6.2. The text states that the published first-version winner was the
+ridge on lagged growth at 1.284, that the re-implementation gives 1.360 and
+moves the autoregression to first, and that the ridge is 24 per cent worse than
+the benchmark on the panel. The comparison that follows uses the winner of the
+re-estimated set and says so. No change is needed beyond keeping the paragraph
+in the revision.
+
+The conclusion already says that no candidate is shown to beat the benchmark on
+this sample, and the model confidence set is described as a statement about the
+resolving power of the sample. The phrase hard to beat in the title is
+defended in the text by the three separate statements: first on mean scaled
+error, not significantly better after Holm, and three candidates significantly
+worse. No change is needed.
+
+The divergence rule is disclosed as a post hoc addition, and the common-sample
+check already exists. At revision, move the common-sample table next to the main
+table rather than leaving it among the robustness checks, so that a reader sees
+the two samples side by side.
