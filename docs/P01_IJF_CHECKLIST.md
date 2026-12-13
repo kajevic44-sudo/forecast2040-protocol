@@ -49,3 +49,11 @@ The associate editor at TFS wrote that the work may be better suited to a journa
 Source: https://www.sciencedirect.com/journal/international-journal-of-forecasting/publish/guide-for-authors, read 11 December 2026.
 
 Double anonymized review, so the manuscript carries no author details and the title page is a separate file. Abstract of 100 to 150 words, which is why the 380 word abstract of the TFS version was cut to 139. At least five keywords, and the journal publishes a preferred keyword list. Four to six suggested reviewers outside the author's institution. A complete data set or instructions for obtaining it, with code encouraged. A competing interests statement even when there is nothing to declare. Disclosure of papers published or under review that rest on similar methods or data, with an explanation of how they differ.
+
+## What changed after the review of 13 December 2026
+
+The first version of the anonymised manuscript still carried the repository address, which contains the account name, on the data availability page. It is now replaced by a statement that the package accompanies the submission and that its public location is withheld to preserve double anonymized review, with the editors holding the archive. A reader can still reproduce everything, because the package itself is uploaded as supplementary material rather than linked.
+
+The title page now carries a short section on related papers and prior dissemination. It names the German-only working paper, the concept DOI, the TFS desk rejection and what the panel adds. That satisfies the journal's requirement to disclose papers built on similar methods or data, and it keeps the disclosure off the file that reviewers see.
+
+The check to run before submitting is one command on the rendered PDF: pdftotext on the manuscript and search for the surname, the ORCID, the word Zenodo and the word GitHub. The only hit must be the IEA Global EV Outlook reference.
