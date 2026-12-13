@@ -134,7 +134,7 @@ The decomposition answers the central question of the paper. If the between-year
 
 ### 3.6 Within-family comparisons
 
-Two source families provide a direct comparison with the method held constant. The IVL reports for 2017 and 2019 use the same model structure and the same authors, and report a range for nickel manganese cobalt packs. The Xu et al. (2022) study reports a 2020 value and a 2050 projection for cell production using the same model. The percentage change between the two members of each family is computed and compared with the between-year coefficient from the regression.
+Two source families provide a direct comparison with the method held constant. The IVL reports for 2017 and 2019 use the same model structure, share one author (Dahllof), and report a range for nickel manganese cobalt packs. The Xu et al. (2022) study reports a 2020 value and a 2050 projection for cell production using the same model. The percentage change between the two members of each family is computed and compared with the between-year coefficient from the regression.
 
 ### 3.7 Payback model
 
@@ -277,7 +277,7 @@ The IVL reports for 2017 and 2019 share an author, Lisbeth Dahllöf, and a simil
 
 The Xu et al. (2022) study reports 41 to 89 kilograms per kilowatt hour for cell production in 2020 and 10 to 45 for 2050, with midpoints of 65 and 27.5. The projected fall is 57.7 per cent over thirty years, or about 2.8 per cent per year. The comparison is not a time series, because the second value is a projection, but it shows the direction and the scale that the authors expect.
 
-The two comparisons point in the same direction. Inside a family, where the method, the boundary and the authors are constant, the date moves the number by about half within a few years. Across families, the method moves the number by a factor of eight. The pooled regression averages the two effects and therefore understates the first and overstates the second.
+The two comparisons point in the same direction. Inside a family, where the method and the boundary are held constant and one author is common to both reports, the date moves the number by about half within a few years. Across families, the method moves the number by a factor of eight. The pooled regression averages the two effects and therefore understates the first and overstates the second.
 
 Table 5. Within-family comparisons with the method held constant
 
@@ -294,7 +294,7 @@ Table 6 reports the payback distance for every record, using the assumptions sta
 
 The range is not a confidence interval. It is the range that a decision maker inherits when the published value is chosen without a rule. A procurement office that uses the 2016 top-down estimate will conclude that the battery never pays back its carbon within the life of the vehicle. A procurement office that uses the 2016 bottom-up estimate will conclude that it pays back within about three years of average driving at 13,000 kilometres per year. Both are using a published cradle-to-gate estimate from the same year.
 
-The median record gives 103.5 kilograms per kilowatt hour and a payback of 103,500 kilometres, which is about eight years at 13,000 kilometres per year. The interquartile range of the records gives a payback between 69,000 and 148,500 kilometres.
+The median record gives 103.5 kilograms per kilowatt hour and a payback of 103,500 kilometres, which is about eight years at 13,000 kilometres per year. The interquartile range of the records gives a payback between 69,000 and 148,500 kilometres. The result is sensitive to the driving assumptions in level but not in ratio. Across grid intensities of 150 to 350 grams per kilowatt hour at the stated consumption, the avoided emissions range from 57 to 93 grams per kilometre and the median payback from 83,000 to 136,000 kilometres; varying consumption between 0.15 and 0.22 kilowatt hours per kilometre widens the range to 80,000 to 181,000 kilometres. The ratio between the highest and the lowest record stays at 8.6 in every case, because the same comparator is applied to every record, so the spread is a property of the footprints and not of the driving assumptions.
 
 Table 6. Carbon payback for a 75 kilowatt hour pack, selected records
 
@@ -316,7 +316,7 @@ Table 6. Carbon payback for a 75 kilowatt hour pack, selected records
 | Majeau-Bettez et al. | 2011 | 225.0 | 16,875 | 225,000 |
 | Ambrose and Kendall | 2016 | 344.0 | 25,800 | 344,000 |
 
-Note: assumptions are a 75 kilowatt hour pack, 0.18 kilowatt hours per kilometre, a grid intensity of 250 grams per kilowatt hour, and a petrol comparator of 120 grams per kilometre, giving 75 grams avoided per kilometre.
+Note: assumptions are a 75 kilowatt hour pack, 0.18 kilowatt hours per kilometre, a grid intensity of 250 grams per kilowatt hour, and a petrol comparator of 120 grams per kilometre, giving 75 grams avoided per kilometre. The lowest record, Dunn et al. (2016) at 40 kilograms per kilowatt hour, is a cell level estimate and not a pack estimate; it is included because it is the lower bound of the published range, and the payback it implies, 40,000 kilometres, is therefore a lower bound for a pack of this size rather than a pack result. The upper bound, Ambrose and Kendall (2016) at 344 kilograms per kilowatt hour, is reported at pack level in the compilation used here and is retained as such.
 
 ## 5 Discussion
 

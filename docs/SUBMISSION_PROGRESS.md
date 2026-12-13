@@ -97,3 +97,17 @@ Findings. The sixteen values range from 40 to 344 kilograms of carbon dioxide eq
 What changed in the argument. The earlier version claimed that most of the uncertainty lay between vintages. With sixteen records that claim does not survive: the method dominates the date across the literature, while the date dominates inside a family. The paper now says both, and the title carries the distinction. This is a weaker claim than the one submitted to Journal of Cleaner Production and it is the claim the data support.
 
 Where it goes next. International Journal of Life Cycle Assessment, Springer, structured abstract, author-date references, ISO 14040 and 14044 paragraph in the methods. The rendered file is dist/P02_IJLCA_v30.pdf, 28 pages. Not submitted; awaiting the author's check.
+
+## P05, version 2.8, 14 December 2026
+
+Three corrections from the referee-style read of version 2.7. Table numbering: the event level z table is Table 10, the mean CAR under four expected return models is Table 11 and the euro translation is Table 12. In version 2.7 two tables carried the number 10.
+
+The euro translation now converts the log return to a simple percentage before it is applied, exp of the log return minus one. Everllence at minus 4.49 log points becomes minus 4.39 per cent, and the effects become plus 1.07, minus 1.74 and minus 0.85 billion, with a mean of minus 0.51, a standard deviation of 1.43 and a t statistic of minus 0.61. The same percentage is applied to both share tranches, which is now stated in the text as a valuation assumption: the ordinary shares are thinly traded and have no price series that can carry an event study, so the preferred return is used as the return on the equity as a whole.
+
+The volatility table now states that five models are reported in the table and the 120 and 250 day windows in the note, and the text reports the Italdesign z of 1.99 under the 20 day rolling scale, which would count as a rejection in the opposite direction. The rendered file is dist/P05_v28.pdf, 61 pages.
+
+## P02, version 3.2, 14 December 2026
+
+Two corrections from the same read. The IVL 2017 and 2019 reports share one author, Dahllof, and the text no longer says that the authors are constant; it says that the method and the boundary are held constant and that one author is common to both reports.
+
+The payback table note now states that the lower bound of 40,000 kilometres comes from a cell level estimate (Dunn et al. 2016), so it is a lower bound for a pack of this size rather than a pack result, and that the upper bound is reported at pack level in the compilation used here. A sensitivity paragraph reports the median payback across grid intensities of 150 to 350 grams per kilowatt hour (83,000 to 136,000 kilometres) and across consumption of 0.15 to 0.22 kilowatt hours per kilometre (80,000 to 181,000 kilometres), and notes that the ratio between the highest and the lowest record stays at 8.6 because the same comparator applies to every record. The rendered file is dist/P02_IJLCA_v32.pdf, 31 pages.
