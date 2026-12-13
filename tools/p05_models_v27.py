@@ -274,7 +274,8 @@ def euro_effect(panel: pd.DataFrame, cars: np.ndarray, model: str) -> pd.DataFra
             "market_value_ord_eur": float(value_ord),
             "market_value_total_eur": float(total),
             "car": float(car),
-            "euro_effect_eur": float(car * total),
+            "car_pct": float(np.expm1(car)),
+            "euro_effect_eur": float(np.expm1(car) * total),
         })
     return pd.DataFrame(rows)
 

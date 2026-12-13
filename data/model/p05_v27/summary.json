@@ -88,7 +88,7 @@
   }
  ],
  "euro": {
-  "mean_effect_eur": -525827384.85084265,
+  "mean_effect_eur": -506024651.26331586,
   "by_event": [
    {
     "model": "one_factor_sector",
@@ -101,7 +101,8 @@
     "market_value_ord_eur": 31899208875.52867,
     "market_value_total_eur": 53932260359.13413,
     "car": 0.019625700365738446,
-    "euro_effect_eur": 1058458381.8553598
+    "car_pct": 0.01981955049460917,
+    "euro_effect_eur": 1068913157.4762675
    },
    {
     "model": "one_factor_sector",
@@ -114,7 +115,8 @@
     "market_value_ord_eur": 23474395922.442657,
     "market_value_total_eur": 39541923819.26921,
     "car": -0.04494169739409539,
-    "euro_effect_eur": -1777081174.6659696
+    "car_pct": -0.04394677939762902,
+    "euro_effect_eur": -1737740203.0432763
    },
    {
     "model": "one_factor_sector",
@@ -127,10 +129,11 @@
     "market_value_ord_eur": 22530107154.02867,
     "market_value_total_eur": 38082121438.355225,
     "car": -0.02255282345896044,
-    "euro_effect_eur": -858859361.741918
+    "car_pct": -0.022300409644920707,
+    "euro_effect_eur": -849246908.2229385
    }
   ],
-  "sd_eur": 1446808165.3672256,
-  "t_stat": -0.6294958574149088
+  "sd_eur": 1434460494.32644,
+  "t_stat": -0.611003516190896
  }
 }
