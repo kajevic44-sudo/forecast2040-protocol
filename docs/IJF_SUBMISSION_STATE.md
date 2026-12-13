@@ -11,9 +11,17 @@ The IJF Editorial Manager at editorialmanager.com/ijf does not carry the article
 
 The classic Editorial Manager account was created in this session for the same person: username armin.kajevic@outlook.de, confirmation email received 13 December 2026. The classic interface still cannot be used for submission because its article type list is empty.
 
-## Draft in progress
+## Submitted
 
-Draft id 3903169e-095b-4118-83ff-43a92464aa9e, at the step submission-files-upload.
+The submission was completed on 13 December 2026 at 14:21 in the submission service. The confirmation page reads "Your manuscript has now been submitted" and lists the journal, the article type Full Length Article, the title and one author, Armin Kajevic, corresponding author, armin.kajevic@outlook.de, Independent researcher, Ingolstadt, Germany.
+
+Draft id 3903169e-095b-4118-83ff-43a92464aa9e. The Your submissions page at submit.editorialmanager.com/IJF/submissions lists the manuscript with status Submitted, submitted 13 December 2026, last updated 13 December 2026. The same page still lists the two closed attempts: Journal of Cleaner Production, submitted 9 December 2026, status Completed - Reject, and Technological Forecasting and Social Change, submitted 29 November 2026, status Completed - Reject.
+
+Publishing option recorded on the same day: subscription, nothing to pay. Reviewer preferences: no reviewers opposed. Funders: none.
+
+The manuscript number is issued by email and appears in the classic Editorial Manager under Submissions Being Processed. At 14:22 on 13 December that folder still showed zero entries, which is expected while the record propagates. Record the number here as soon as it arrives.
+
+## What was uploaded
 
 Required uploads, as the service names them:
 - Manuscript without author details: dist/submissions/P01_IJF_manuscript.pdf

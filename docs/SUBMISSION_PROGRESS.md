@@ -6,13 +6,14 @@ Last updated 13 December 2026.
 
 | Paper | Version | Archive | Journal | Status | Date |
 |---|---|---|---|---|---|
-| P01 | 2.5.1 | GitHub, tag v1.3.23 and later | Technological Forecasting and Social Change, rejected. Package for the International Journal of Forecasting built | TFS-D-26-12006 rejected without review on 10 December 2026, IJF submission pending | 27 November 2026 |
+| P01 | 2.5.1 | GitHub, tag v1.3.23 and later | International Journal of Forecasting | Submitted 13 December 2026 at 14:21, status Submitted, manuscript number pending | 13 December 2026 |
 | P05 | 2.6 | SSRN 7769139, Zenodo 24572738 | none planned | Working paper published | 29 November 2026 |
 | P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production, rejected | JCLEPRO-D-26-42328 rejected on 13 December 2026, one sentence, no numbered comments | 9 December 2026 |
 | P10 | 3.2 | Zenodo 25017675, concept 24937832, GitHub tag v1.3.25 | Business History | Submitted, submission ID 269412792, with editor | 9 December 2026 |
 
 ## Log
 
+- 13 December 2026. P01 submitted to the International Journal of Forecasting at 14:21 through the new Elsevier submission service, draft 3903169e-095b-4118-83ff-43a92464aa9e. Article type Full Length Article, files manuscript without author details, title page with author details, declaration of competing interests and cover letter, publishing option subscription at no charge, no reviewers opposed, no funders. The Your submissions page shows status Submitted. The manuscript number arrives by email and is recorded in docs/IJF_SUBMISSION_STATE.md when it does. The route exists because the classic IJF Editorial Manager carries no article types for this account.
 - 13 December 2026. P02 rejected at Journal of Cleaner Production, manuscript JCLEPRO-D-26-42328. The decision letter carries a single sentence, that the manuscript does not meet the required quality standards, and no numbered referee comments. This is a desk rejection on editorial judgement rather than a report. Elsevier offered a transfer within the same family, declined, since the paper is a life cycle assessment contribution and belongs in an LCA journal.
 - 13 December 2026. Elsevier transfer for TFS-D-26-12006 declined. P01 package for the International Journal of Forecasting complete and ready to submit.
 - 27 November 2026. P01 submitted to Technological Forecasting and Social Change. Confirmation received, manuscript number TFS-D-26-12006.
@@ -23,10 +24,9 @@ Last updated 13 December 2026.
 
 ## Next actions
 
-1. Armin signs in at editorialmanager.com/IJF with Continue with Elsevier and submits the P01 package from dist/submissions/, following docs/P01_IJF_CHECKLIST.md.
-2. Decline the Elsevier transfer for TFS-D-26-12006 and for JCLEPRO-D-26-42328.
-3. Rebuild P02 for the International Journal of Life Cycle Assessment, Springer, and submit.
-4. Send the professor emails from docs/OUTREACH_EMAIL_PACK.md.
+1. Record the IJF manuscript number when the confirmation email arrives, then replace the phrase prepared for submission wherever it describes P01.
+2. Rebuild P02 for the International Journal of Life Cycle Assessment, Springer, and submit.
+3. Send the professor emails from docs/OUTREACH_EMAIL_PACK.md.
 ## 9 December 2026
 
 P02 submitted to Journal of Cleaner Production at 15:33 through the new Elsevier submission service. Article type Original article. Files: manuscript PDF, title page DOCX, cover letter, highlights, support archive. Data statement points to Zenodo 10.5281/zenodo.24982816. Awaiting the confirmation email with the manuscript number. A follow up message to the editorial office is needed to change the publishing option from open access to subscription and to align the affiliation, which the submission record shows as Ingolstadt University of Applied Sciences.
