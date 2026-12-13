@@ -17,6 +17,8 @@ Three features may be of interest to your readers. The protocol is public and ti
 
 For full disclosure: the manuscript was submitted to Technological Forecasting and Social Change in November 2026 and returned on 10 December without external review. The associate editor's assessment was that the contribution is statistical and procedural rather than about the diffusion of technology, and that the work would be better suited to a journal specialising in forecasting methodology. I have taken that as a statement about the correct outlet rather than about the quality of the work, and I have revised the introduction so that the paper states from the first page what it teaches about forecasting practice. No referee reports were produced at the previous journal.
 
+Two deviations from the protocol were adopted after the first execution, the divergence rule and the ARIMA specification, and both are labelled post hoc in the manuscript rather than presented as pre-registered. The external timestamp covers the protocol file as frozen, not the analyses added afterwards, and the paper says so where the timestamp is described.
+
 The manuscript is not under consideration elsewhere. A single-market version of the same protocol was circulated as a working paper in 2026; the present paper supersedes it, and the differences are described in Sections 6 and 8. Other papers from the same programme use different data and different methods and are disclosed in the submission system.
 
 The replication package, the raw data, the code and the Lean module are public, and the manuscript is prepared for double anonymized review with author details confined to the title page.
