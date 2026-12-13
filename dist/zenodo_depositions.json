@@ -233,6 +233,27 @@
     "size": 359559,
     "checksum": "fbabe499b164290e911a234b7a06a935"
    }
+  ],
+  "superseded_by": "10.5281/zenodo.25169449"
+ },
+ "P02_v34": {
+  "deposition_id": 25169449,
+  "doi": "10.5281/zenodo.25169449",
+  "doi_url": "https://doi.org/10.5281/zenodo.25169449",
+  "concept_doi": "10.5281/zenodo.24937943",
+  "html": "https://zenodo.org/records/25169449",
+  "state": "done",
+  "files": [
+   {
+    "name": "P02_v3.4_support.zip",
+    "size": 519505,
+    "checksum": "ea893f213ad6026f411f09eb374b0a4f"
+   },
+   {
+    "name": "P02_IJLCA_v34.pdf",
+    "size": 359836,
+    "checksum": "a3e732150619610ba8fc9d12c09cda60"
+   }
   ]
  }
 }

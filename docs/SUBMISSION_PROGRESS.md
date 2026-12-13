@@ -114,7 +114,7 @@ The payback table note now states that the lower bound of 40,000 kilometres come
 
 ## Zenodo deposits, 14 December 2026
 
-P02 version 3.3 is published as a new version of the paper record under the concept DOI 10.5281/zenodo.24937943. The version DOI is 10.5281/zenodo.25169347. Version 3.2 carried the same text with an internal version line reading 3.1; it is superseded. The deposit carries the manuscript PDF and a support archive with the dataset, the model outputs, the two scripts and the figures.
+P02 version 3.4 is published as a new version of the paper record under the concept DOI 10.5281/zenodo.24937943. The version DOI is 10.5281/zenodo.25169449. Version 3.3 is superseded. The change from 3.3 to 3.4 records the provenance of the two extreme values: both are midpoints of ranges in the ICCT table, 194 to 494 for Ambrose and Kendall and 30 to 50 for Dunn, and the Ambrose range is confirmed in the published abstract of the primary study. The deposit carries the manuscript PDF and a support archive with the dataset, the model outputs, the two scripts and the figures.
 
 P05 version 2.8 is published as a standalone preprint record. The version DOI is 10.5281/zenodo.25169260 and the concept DOI is recorded in dist/zenodo_depositions.json. The deposit carries the manuscript PDF and a support archive with the return series, the derived tables and the four scripts.
 

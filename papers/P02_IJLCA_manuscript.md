@@ -8,7 +8,7 @@ Correspondence: armin.kajevic@outlook.de
 
 ORCID: 0009-0004-1241-8313
 
-Version 3.3, 14 December 2026
+Version 3.4, 14 December 2026
 
 ## Abstract
 
@@ -316,7 +316,7 @@ Table 6. Carbon payback for a 75 kilowatt hour pack, selected records
 | Majeau-Bettez et al. | 2011 | 225.0 | 16,875 | 225,000 |
 | Ambrose and Kendall | 2016 | 344.0 | 25,800 | 344,000 |
 
-Note: assumptions are a 75 kilowatt hour pack, 0.18 kilowatt hours per kilometre, a grid intensity of 250 grams per kilowatt hour, and a petrol comparator of 120 grams per kilometre, giving 75 grams avoided per kilometre. The lowest record, Dunn et al. (2016) at 40 kilograms per kilowatt hour, is a cell level estimate and not a pack estimate; it is included because it is the lower bound of the published range, and the payback it implies, 40,000 kilometres, is therefore a lower bound for a pack of this size rather than a pack result. The upper bound, Ambrose and Kendall (2016) at 344 kilograms per kilowatt hour, is reported at pack level in the compilation used here and is retained as such.
+Note: assumptions are a 75 kilowatt hour pack, 0.18 kilowatt hours per kilometre, a grid intensity of 250 grams per kilowatt hour, and a petrol comparator of 120 grams per kilometre, giving 75 grams avoided per kilometre. The lowest record, Dunn et al. (2016), is the midpoint of a 30 to 50 kilograms per kilowatt hour range for cell production, so the payback it implies, 40,000 kilometres, is a lower bound for a pack of this size rather than a pack result. The upper bound, Ambrose and Kendall (2016), is the midpoint of a 194 to 494 kilograms per kilowatt hour range reported at pack level.
 
 ## 5 Discussion
 
@@ -352,7 +352,7 @@ The regulation also changes the functional unit, from one kilowatt hour of capac
 
 ### 5.5 Limitations
 
-The sample is small and selected. Sixteen records cannot support a full meta-regression, and the coefficients move across specifications. The paper reports the range rather than a point estimate, but a reader who wants a single number will not find one here. Eleven of the sixteen records come from a single compilation, and the two extremes that set the factor of 8.6, the top-down estimate of Ambrose and Kendall and the bottom-up estimate of Dunn et al., were checked against that compilation rather than against the primary studies. The dataset records the source URL for each value so that a reader can repeat the check, but the check has not yet been done for those two records.
+The sample is small and selected. Sixteen records cannot support a full meta-regression, and the coefficients move across specifications. The paper reports the range rather than a point estimate, but a reader who wants a single number will not find one here. Eleven of the sixteen records come from a single compilation, and the two extremes that set the factor of 8.6, the top-down estimate of Ambrose and Kendall and the bottom-up estimate of Dunn et al., are midpoints of ranges reported in that compilation. The Ambrose and Kendall range of 194 to 494 kilograms per kilowatt hour is confirmed in the published abstract of the primary study. The Dunn range of 30 to 50 was not opened in the primary report, which is an Argonne National Laboratory summary; the record is the midpoint of the range that the compilation attributes to it. The dataset records the source URL for each value so that a reader can repeat the check.
 
 The year in the regression is the year of publication, not the reference year of the inventory. A study published in 2023 may use production data from 2019, and a study published in 2017 may use data from 2015. The publication year is therefore a proxy for the age of the data, and it is a noisy one. The direction of the bias is not obvious: if recent studies use older inventories, the measured association understates the effect of the data year; if they use current inventories, it overstates it. Reference years were not reported consistently enough across the sixteen records to be coded, and a dataset that codes them is the first requirement for a stronger test.
 
