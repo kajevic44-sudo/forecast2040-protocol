@@ -44,7 +44,7 @@ The programme sits between three literatures that rarely meet: forecasting metho
 
 Kajevic, A. (2026). The benchmark is hard to beat on this panel: a time-stamped protocol with a machine-checked split for long-horizon car demand. Manuscript prepared for submission to the International Journal of Forecasting.
 
-Kajevic, A. (2026). The date travels with the number: vintage uncertainty in battery life cycle assessment and the carbon payback of electric vehicles. Manuscript under review, Journal of Cleaner Production, JCLEPRO-D-26-42328. https://doi.org/10.5281/zenodo.24982816
+Kajevic, A. (2026). The date travels with the number: vintage uncertainty in battery life cycle assessment and the carbon payback of electric vehicles. Rejected at Journal of Cleaner Production, JCLEPRO-D-26-42328, December 2026, in preparation for the International Journal of Life Cycle Assessment. https://doi.org/10.5281/zenodo.24982816
 
 Kajevic, A. (2026). Ownership transitions in the German automotive industry, 1937 to 2026: a dated event register and an exploratory capital-cycle application. Manuscript under review, Business History, submission 269412792. https://doi.org/10.5281/zenodo.25017675
 

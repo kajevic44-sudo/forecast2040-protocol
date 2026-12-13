@@ -1,18 +1,20 @@
 # Submission progress
 
-Last updated 9 December 2026.
+Last updated 13 December 2026.
 
 ## Papers
 
 | Paper | Version | Archive | Journal | Status | Date |
 |---|---|---|---|---|---|
-| P01 | 2.5.1 | GitHub, tag v1.3.23 and later | Technological Forecasting and Social Change | Submitted, manuscript TFS-D-26-12006, under review | 27 November 2026 |
+| P01 | 2.5.1 | GitHub, tag v1.3.23 and later | Technological Forecasting and Social Change, rejected. Package for the International Journal of Forecasting built | TFS-D-26-12006 rejected without review on 10 December 2026, IJF submission pending | 27 November 2026 |
 | P05 | 2.6 | SSRN 7769139, Zenodo 24572738 | none planned | Working paper published | 29 November 2026 |
-| P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production | Submitted, manuscript JCLEPRO-D-26-42328, with editor | 9 December 2026 |
+| P02 | 2.3 | Zenodo 24982816, GitHub tag v1.3.23 | Journal of Cleaner Production, rejected | JCLEPRO-D-26-42328 rejected on 13 December 2026, one sentence, no numbered comments | 9 December 2026 |
 | P10 | 3.2 | Zenodo 25017675, concept 24937832, GitHub tag v1.3.25 | Business History | Submitted, submission ID 269412792, with editor | 9 December 2026 |
 
 ## Log
 
+- 13 December 2026. P02 rejected at Journal of Cleaner Production, manuscript JCLEPRO-D-26-42328. The decision letter carries a single sentence, that the manuscript does not meet the required quality standards, and no numbered referee comments. This is a desk rejection on editorial judgement rather than a report. Elsevier offered a transfer within the same family, declined, since the paper is a life cycle assessment contribution and belongs in an LCA journal.
+- 13 December 2026. Elsevier transfer for TFS-D-26-12006 declined. P01 package for the International Journal of Forecasting complete and ready to submit.
 - 27 November 2026. P01 submitted to Technological Forecasting and Social Change. Confirmation received, manuscript number TFS-D-26-12006.
 - 29 November 2026. P05 version 2.6 deposited on SSRN, abstract 7769139, and on Zenodo, record 24572738.
 - 8 December 2026. P02 version 2.3 published on Zenodo, version DOI 10.5281/zenodo.24982816, concept DOI 10.5281/zenodo.24937943, GitHub tag v1.3.23.
@@ -21,9 +23,10 @@ Last updated 9 December 2026.
 
 ## Next actions
 
-1. Armin signs in to Editorial Manager for Journal of Cleaner Production with the account kajevic44@gmail.com, which Elsevier confirmed as the primary address for that journal, and submits the pack in dist/submissions/.
-2. Build the anonymised P10 version 3.1 for Business History, 8,000 to 10,000 words, abstract 150 words, five to twelve keywords, and create the Taylor and Francis account.
-3. Send the first five professor emails from the master plan, Netherlands and Belgium first.
+1. Armin signs in at editorialmanager.com/IJF with Continue with Elsevier and submits the P01 package from dist/submissions/, following docs/P01_IJF_CHECKLIST.md.
+2. Decline the Elsevier transfer for TFS-D-26-12006 and for JCLEPRO-D-26-42328.
+3. Rebuild P02 for the International Journal of Life Cycle Assessment, Springer, and submit.
+4. Send the professor emails from docs/OUTREACH_EMAIL_PACK.md.
 ## 9 December 2026
 
 P02 submitted to Journal of Cleaner Production at 15:33 through the new Elsevier submission service. Article type Original article. Files: manuscript PDF, title page DOCX, cover letter, highlights, support archive. Data statement points to Zenodo 10.5281/zenodo.24982816. Awaiting the confirmation email with the manuscript number. A follow up message to the editorial office is needed to change the publishing option from open access to subscription and to align the affiliation, which the submission record shows as Ingolstadt University of Applied Sciences.
@@ -66,3 +69,13 @@ What this is. A desk rejection on scope, not a judgement of quality, and no refe
 Next outlet. International Journal of Forecasting, which is Elsevier and is the journal the editor named in substance. The manuscript already leads with the protocol, so the change is small: add the forecasting literature that a forecasting journal expects, state in the introduction what the result teaches about forecasting practice rather than about the car market, and keep the application as the test bed rather than the subject.
 
 The transfer offer is declined, since accepting it would place the paper in a journal chosen by an algorithm.
+
+## P02, decision at Journal of Cleaner Production, 13 December 2026
+
+Rejected with a single sentence: the problems addressed are potentially of interest to the readership, but the manuscript does not meet the required quality standards. There are no numbered comments, no reviewer number, and no indication that a referee read it. The phrase reviewers' comments is a template field. This is an editorial desk rejection.
+
+What it means. Nothing about the finding, because nobody examined the finding. The most common cause for a paper of this shape at that journal is fit: a life cycle assessment meta-analysis with four source families and an illustrative payback calculation is not a cleaner production study, it does not measure a production process, and the journal receives several thousand submissions a year and rejects most of them at this stage.
+
+Where it goes next. International Journal of Life Cycle Assessment, Springer. The paper argues that published footprints are not exchangeable across study generations, which is a claim about LCA practice and about how a database number should be dated when it is reused. That is the readership that has to act on it. The alternative, if the editors there see the sample of four source families as too thin, is Journal of Industrial Ecology, which publishes the same kind of methodological audit with a wider remit.
+
+What changes for the submission. Springer format rather than Elsevier, author-date references in the journal's own style, structured abstract if the guide asks for one, and a short paragraph that places the paper against the ISO 14040 and 14044 framework, since that is the vocabulary the reviewers will use. The evidence, the numbers and the code do not change.
