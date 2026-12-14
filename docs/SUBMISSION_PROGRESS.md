@@ -119,3 +119,13 @@ P02 version 3.4 is published as a new version of the paper record under the conc
 P05 version 2.8 is published as a standalone preprint record. The version DOI is 10.5281/zenodo.25169260 and the concept DOI is recorded in dist/zenodo_depositions.json. The deposit carries the manuscript PDF and a support archive with the return series, the derived tables and the four scripts.
 
 Before the P02 deposit the structured abstract was cut from 460 to 328 words to meet the IJLCA limit of 400 words, with Purpose at 54, Methods at 94, Results and discussion at 123 and Conclusions at 57 words. The opening section was renamed from Purpose to Introduction.
+
+## Portal attempt, 14 December 2026
+
+The journal does not use SNAPP. The Springer page sends authors to Editorial Manager at https://www.editorialmanager.com/jlca/, and the SNAPP address for the journal returns Not Found. The checklist has been corrected.
+
+No account existed for armin.kajevic@outlook.de at Editorial Manager, and the address kajevic44@gmail.com, which works at the Elsevier journals, is not known to this system. A registration was attempted with the username arminkajevic, the title Mr, the degree MSc, the position independent researcher, Technische Hochschule Ingolstadt as the institution (Ringgold 64382), Ingolstadt 85049, Germany, four personal classifications (data availability, uncertainties in LCA, carbon footprinting, policies and support in relation to LCA) and four keywords (life cycle assessment, lithium-ion battery, carbon footprint, uncertainty). The form accepted every field and returned to the journal home page without an active login, which is what an account awaiting e-mail verification looks like.
+
+Two things follow. First, the verification message sent to armin.kajevic@outlook.de has to be opened, or the account has to be created again from a signed-in browser. Second, the files cannot be uploaded until that login exists.
+
+SSRN is reachable from a normal browser but not from this sandbox, which receives a Cloudflare 403 on every automated request. The paper page is live at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139. The revision to version 2.8 has to be posted from a signed-in session, either by the author in two minutes or through a browser takeover.

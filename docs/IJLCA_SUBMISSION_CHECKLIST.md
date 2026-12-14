@@ -1,8 +1,14 @@
 # IJLCA submission checklist, P02 version 3.4, 14 December 2026
 
-The Springer Nature submission portal requires the author's account. The account does not exist yet and activation needs the mailbox at armin.kajevic@outlook.de, so the submission itself has to be completed from a signed-in browser. Everything else is ready.
+The journal does not use SNAPP. The submission portal is Editorial Manager at https://www.editorialmanager.com/jlca/. The SNAPP address https://submission.springernature.com/new-submission/11367/3 returns Not Found and must not be used.
 
-Portal: https://submission.springernature.com/new-submission/11367/3
+The account needs activation through the mailbox at armin.kajevic@outlook.de. A registration attempt on 14 December 2026 with username arminkajevic and the address armin.kajevic@outlook.de ended on the journal home page without an active login, which is the behaviour of an account waiting for e-mail verification. The verification message, or a fresh registration, is the only remaining step before the files can be uploaded. Everything else is ready.
+
+Portal: https://www.editorialmanager.com/jlca/
+
+Login: https://www.editorialmanager.com/jlca/login.ashx
+
+Register: https://www.editorialmanager.com/jlca/PreRegistration.aspx
 
 Journal: The International Journal of Life Cycle Assessment, Springer, ISSN 0948-3349.
 
