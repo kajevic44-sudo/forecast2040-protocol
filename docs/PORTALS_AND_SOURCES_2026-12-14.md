@@ -27,3 +27,13 @@ The table reports Ambrose and Kendall 2016 as 194 to 494 kilograms of carbon dio
 Source: https://link.springer.com/journal/11367/submission-guidelines
 
 Structured abstract maximum 400 words: Purpose 75, Methods 125, Results and discussion 125, Conclusions 75. Six to eight keywords. Original research guideline 12 layout pages, explicitly not strict. References author and year in parentheses, list alphabetized. Manuscript in Word.
+
+## IJLCA Editorial Manager, working notes
+
+Account: arminkajevic, created 14 December 2026, ORCID not yet linked in the profile. The login form sits in a frame named login (login.asp). The author menu is in the frame named content. The whole application runs in a frameset, so every action has to target the content frame.
+
+Draft submission number JLCA-S-26-01372, begun 13 December 2026, status Incomplete. Resume from Incomplete Submissions, then the link whose href contains submit_revision.asp.
+
+Article type page: select ddlArticleType (Original Paper has value 2), then the button id proceedButton, which posts back through __doPostBack.
+
+Attach files page: the item type selector ddSubmissionItemType is inside a container with display none until a file is chosen. Item types are Manuscript (6), Figure (7), Table (8), Supplementary Material (1000000002), Authorship change form (1000000005), LaTeX supporting files (1000000007) and Link(s) to supporting data (1000000009). The visible Browse button is btnChooseFiles and it calls fileInput.click(), so the upload has to be driven with a file chooser event. The confirm button is btnSubmit, Attach This File. The journal has no separate Title Page item type, so the manuscript DOCX, which already carries the title page, is the single manuscript file.

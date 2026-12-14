@@ -129,3 +129,13 @@ No account existed for armin.kajevic@outlook.de at Editorial Manager, and the ad
 Two things follow. First, the verification message sent to armin.kajevic@outlook.de has to be opened, or the account has to be created again from a signed-in browser. Second, the files cannot be uploaded until that login exists.
 
 SSRN is reachable from a normal browser but not from this sandbox, which receives a Cloudflare 403 on every automated request. The paper page is live at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769139. The revision to version 2.8 has to be posted from a signed-in session, either by the author in two minutes or through a browser takeover.
+
+## 14 December 2026, IJLCA attachment defect
+
+Six drafts exist in Editorial Manager for the International Journal of Life Cycle Assessment: JLCA-S-26-01372, started manually on 13 December, and JLCA-S-26-01373 to JLCA-S-26-01377, created while testing the attachment step. In every draft the manuscript uploads and appears in the file list, but the item type cannot be saved. The row reverts to Choose after every save, the bulk change by file extension behaves the same way, and the progress bar reports Attach Files as missing, so the system will not build the PDF.
+
+The cause is on the journal side and is not specific to one draft or one session. The technical description and a ready message to the editorial office are in docs/IJLCA_PORTAL_ISSUE_2026-12-14.md. The package itself is complete: manuscript in Word with title page, supplementary archive with data and code, cover letter, title, abstract, keywords and declarations.
+
+## 14 December 2026, SSRN
+
+The revision of P05 was submitted through Armin's own browser and accepted. The confirmation page shows SSRN Abstract ID 7823218, which is a new record, while the earlier submission carried 7769139. The title field stored raw HTML markup that came with the pasted text, so the public title currently reads as a font tag followed by the title. Both points need correction from My Papers: the title has to be replaced with plain text, and the duplicate record has to be removed or withdrawn.
