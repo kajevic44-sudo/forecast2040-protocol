@@ -139,3 +139,11 @@ The cause is on the journal side and is not specific to one draft or one session
 ## 14 December 2026, SSRN
 
 The revision of P05 was submitted through Armin's own browser and accepted. The confirmation page shows SSRN Abstract ID 7823218, which is a new record, while the earlier submission carried 7769139. The title field stored raw HTML markup that came with the pasted text, so the public title currently reads as a font tag followed by the title. Both points need correction from My Papers: the title has to be replaced with plain text, and the duplicate record has to be removed or withdrawn.
+
+## 14 December 2026, P10 redirected to the European Review of Economic History
+
+Business History declined P10 at the editorial screening stage, without external review. The decision letter states that the paper's focus is macroeconomic and financial rather than the historical development of businesses, and recommends a journal with a stronger focus on economic or financial history.
+
+The paper was therefore prepared for the European Review of Economic History: version 3.3, abstract cut to 98 words, four keywords, American spelling, references converted to the author and date form, data availability rewritten to name the Zenodo DOI 10.5281/zenodo.25017675 and the commitment to deposit the replication package in OPEN ICPSR on acceptance. The submission file is a single PDF with the title page, and the cover letter answers the Business History objection directly.
+
+Submission runs through ScholarOne at https://mc.manuscriptcentral.com/ereh. The site sits behind Cloudflare and requires an account with a postal address and a telephone number, which the author has to supply once.
