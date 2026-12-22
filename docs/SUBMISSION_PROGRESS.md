@@ -147,3 +147,19 @@ Business History declined P10 at the editorial screening stage, without external
 The paper was therefore prepared for the European Review of Economic History: version 3.3, abstract cut to 98 words, four keywords, American spelling, references converted to the author and date form, data availability rewritten to name the Zenodo DOI 10.5281/zenodo.25017675 and the commitment to deposit the replication package in OPEN ICPSR on acceptance. The submission file is a single PDF with the title page, and the cover letter answers the Business History objection directly.
 
 Submission runs through ScholarOne at https://mc.manuscriptcentral.com/ereh. The site sits behind Cloudflare and requires an account with a postal address and a telephone number, which the author has to supply once.
+
+## 22 December 2026, P01 desk rejected at the International Journal of Forecasting
+
+The Editor-in-Chief, Pierre Pinson, rejected IJF-D-26-02134 without external review. The letter gives the reason openly: submissions have at least doubled since the summer, on top of a 40 per cent year-on-year increase, much of it AI assisted, and the journal publishes only 100 to 150 papers a year. The editor states that the significance of the contribution and the quality of the paper are not sufficient for consideration, and that AI supported research tends to address narrow questions. The decision was taken early to save the author months.
+
+Nothing in the letter concerns the method, the data, the code or the internal consistency of the paper. It is a positioning decision by the editor, not a refereed verdict. Three consequences follow. The journal is closed for this manuscript in its present form. The sentence in the dissertation that describes P01 as under review at the International Journal of Forecasting is now wrong and has to be changed. And the revision has to raise significance rather than add estimators, because the objection is that the question is too narrow for a general forecasting journal.
+
+Elsevier then sent a transfer recommendation for IJF-D-26-02134. It is declined, like the earlier TFS and JCLEPRO offers, because a transfer would place the paper in a journal chosen by an algorithm rather than by fit.
+
+## 22 December 2026, IJLCA reminder
+
+The International Journal of Life Cycle Assessment sent a standard reminder that the JLCA-S-26-0137x draft is recorded as incomplete and will be removed after 14 days. The cause remains the item type defect documented on 14 December. The deadline falls around 5 January 2027. The options are to retry the attachment step once more and, if it fails again, to send the prepared message to the editorial office so that the clock stops with a record of the defect.
+
+## 22 December 2026, Taylor and Francis transfer offer for P10
+
+Taylor and Francis offered a transfer of the Business History submission, 269412792, to Cogent Business and Management. It is declined. Cogent is a broad open access journal with an article processing charge, it has no profile in economic or financial history, and accepting would put P10 in two places at once while the European Review of Economic History version is being submitted.
