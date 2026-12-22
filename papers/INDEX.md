@@ -7,7 +7,7 @@ dash characters and no emphasis asterisks, as the submission rules require.
 
 | File | Title | Target journal | What it settles |
 |---|---|---|---|
-| P01_forecast_protocol.md | Fixing the model before the backtest: a pre-registered protocol with a machine-checked split | International Journal of Forecasting | The selection rule is fixed before the backtest, and the split is proved in Lean, so no result can be chosen after the fact. |
+| P01_JoF_v30.md | How much forecasting model does a car maker need? Benchmark-first evidence from seventeen European markets, 1991 to 2024 | Journal of Forecasting, in preparation | The selection rule is fixed before the backtest, the split is proved in Lean, and the benchmark survives an asymmetric loss, so no result can be chosen after the fact. |
 | P02_battery_lca_vintage.md | Data vintage in traction battery life cycle assessment | Applied Energy | A seven-year-old impact estimate overstates current impact by about a factor of two, so battery numbers carry a date. |
 | P03_used_vehicles.md | The second life of the German car | Transportation Research Part D | The used car export is a term in the balance of the new car market, not a residual. |
 | P04_china_certification.md | Crossing the Wall: certification, vehicle data and asymmetric regulation | Regulation and Governance | The barrier that fell was private certification, and the data question is a three level problem: obligation, capability, occurrence. |

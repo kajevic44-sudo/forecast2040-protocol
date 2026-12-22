@@ -8,12 +8,12 @@ Ovaj dokument je radna verzija. Sve što piše provereno je na dan 9. decembra 2
 
 | Rad | Tema | Status | Gde se vidi |
 |---|---|---|---|
-| P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Predat 13. decembra 2026, u recenziji | International Journal of Forecasting, broj IJF-D-26-02134 |
+| P01 | Pre-registrovani protokol sa mašinski proverenom podelom informacija | Odbijen na uredničkom nivou 22. decembra 2026, prepravljen za novi časopis | Journal of Forecasting, verzija 3.0 spremna |
 | P05 | Prodaja inženjerskih firmi VW, event study | Objavljen radni papir | SSRN 7769139, Zenodo 24572738 |
 | P02 | Životni ciklus baterija, neizvesnost između generacija studija | Odbijen, priprema za novi časopis | Journal of Cleaner Production, broj JCLEPRO-D-26-42328, odbijen 13. decembra 2026. Sledeće: International Journal of Life Cycle Assessment. Zenodo 24982816 |
 | P10 | Vlasničke tranzicije u nemačkoj auto industriji 1937 do 2026 | Predat, u recenziji | Business History, submission 269412792, Zenodo 25017675, koncept 24937832 |
 
-Tri rada su sada u pokretu: P01 kod International Journal of Forecasting, P02 se priprema za International Journal of Life Cycle Assessment posle odbijanja u Journal of Cleaner Production, a P10 je kod Business History. P01 i P10 čita urednik i najverovatnije dva do tri recenzenta, a odluka stiže posle nekoliko nedelja ili meseci. P01 se prati u Editorial Manageru, P10 u Author Portalu Routledgea.
+Tri rada su u pokretu: P01 je odbijen na uredničkom nivou u International Journal of Forecasting 22. decembra 2026 i prepravljen je za Journal of Forecasting, P02 se priprema za International Journal of Life Cycle Assessment posle odbijanja u Journal of Cleaner Production, a P10 je posle odbijanja u Business History pripremljen za European Review of Economic History.
 
 P05 nije u recenziji. SSRN je arhiv radnih papira, tamo nema recenzenata. Objava na SSRN znači da rad ima javni broj, stalni link i da ga ljudi mogu citirati. Kvalitet se ne proverava, ali se zato rad brzo vidi.
 

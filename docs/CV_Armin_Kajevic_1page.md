@@ -14,7 +14,7 @@ Twenty years in the automotive industry across development, software, constructi
 
 Doctoral programme, "Forecasting the German automotive industry and Volkswagen to 2040", independent, pre-registered rolling-origin protocol, twelve standalone papers, public repository and Zenodo archive.
 
-- P01, pre-registered protocol with a machine-checked information split, submitted to the International Journal of Forecasting on 13 December 2026, manuscript IJF-D-26-02134.
+- P01, pre-registered protocol with a machine-checked information split, revised in December 2026 for submission to the Journal of Forecasting.
 - P05, event study of the Volkswagen divestment programme, SSRN abstract 7769139 and Zenodo record 24572738.
 - P02, battery life-cycle assessment and vintage uncertainty, Zenodo record 24982816.
 - P10, ownership transitions in the German automotive industry, 1937 to 2026, event register and capital-cycle application, Zenodo record 24983803.
