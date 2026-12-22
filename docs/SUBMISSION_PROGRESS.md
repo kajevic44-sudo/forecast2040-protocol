@@ -163,3 +163,9 @@ The International Journal of Life Cycle Assessment sent a standard reminder that
 ## 22 December 2026, Taylor and Francis transfer offer for P10
 
 Taylor and Francis offered a transfer of the Business History submission, 269412792, to Cogent Business and Management. It is declined. Cogent is a broad open access journal with an article processing charge, it has no profile in economic or financial history, and accepting would put P10 in two places at once while the European Review of Economic History version is being submitted.
+
+## 23 December 2026, P01 version 3.0 for the Journal of Forecasting
+
+The paper was rebuilt around the decision rather than the protocol. New title, a 247 word abstract that opens with the capacity commitment, a new Section 5.5 that re-scores the archived panel errors under an asymmetric loss, and a conclusion that prices the result. The asymmetric loss uses L = k max(0, -e) + max(0, e), with k the cost of a one per cent shortfall relative to a one per cent surplus, computed by tools/p01_decision_loss.py on the 13,610 panel cells. The benchmark stays first at 1:1, 2:1 and 3:1. The best flexible model is 20.6 per cent more expensive at 2:1 and 19.1 per cent more expensive at 3:1. Tables were renumbered so the new table is Table 5, and the manuscript is 45 pages.
+
+Journal of Forecasting uses Wiley Authors at https://authors.wiley.com/journal/for, which redirects to wiley.scienceconnect.io for sign in. Single blind review, ORCID required, APA reference style, free format accepted at submission, no submission fee, preprints allowed. The account sign in needs a link sent to the author email, so the first submission step needs one click from Armin.

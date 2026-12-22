@@ -2,6 +2,8 @@
 
 Armin Kajevic
 
+Running title: Model complexity for car demand
+
 ORCID 0009-0004-1241-8313
 
 Correspondence: armin.kajevic@outlook.de
@@ -13,7 +15,7 @@ Concept DOI 10.5281/zenodo.24516636
 ## Abstract
 Car makers commit capacity, tooling and battery supply years before demand is known, so the practical question is not which model wins a table but how much model complexity a planner can justify. This paper answers it with a pre-registered comparison on seventeen European markets from 1991 to 2024, 216 rolling origins and 13,610 usable forecast errors, covering thirteen candidates and a naive benchmark. The protocol was frozen and externally time-stamped before evaluation, and the two deviations adopted during execution are labelled post hoc. The benchmark wins at every horizon, with a mean absolute scaled error of 1.913 against 1.969 for damped Holt, no candidate is significantly better after Holm correction and three are significantly worse. The result survives an asymmetric loss: at cost ratios of 2:1 and 3:1 the benchmark remains first and the best flexible model is 19 to 21 per cent more expensive. A single-market version had produced an 18.5 per cent gain for a flexible model in Germany; on the panel that model is 5.3 per cent worse and the rank correlation is 0.41. A Monte Carlo study shows that one-way clustering understates the standard error when countries share an annual shock, while two-way clustering holds size between 3.7 and 4.7 per cent. The 2040 German projection is 2.86 million registrations with a 90 per cent band from 0.61 to 5.10 million. For this class of series the defensible rule is benchmark first, and the honest corridor is wider than the published one.
 
-Keywords: forecast evaluation, rolling origin, pre-registration, conformal prediction, panel data, automotive demand
+Keywords: forecast evaluation, rolling origin, pre-registration, conformal prediction, decision loss, automotive demand
 
 JEL: C12, C32, C52, C53, L62
 
