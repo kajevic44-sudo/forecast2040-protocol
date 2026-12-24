@@ -1,0 +1,7 @@
+Subject: Attach Files item type cannot be saved, submission JLCA-S-26-01377
+
+I cannot complete submission JLCA-S-26-01377 because the Attach Files step does not save the item type. The manuscript uploads and appears in the file list, but the item type returns to Choose after every save, the bulk change by file extension behaves the same way, and the progress bar reports Attach Files as missing, so the system will not build the PDF. The same behaviour appears in six drafts, JLCA-S-26-01372 to JLCA-S-26-01377, and in two browsers, so it is not specific to one session. The manuscript, title page, cover letter and supplementary archive are already uploaded. Could you set the item type on my behalf, or tell me how to complete the step, so that the submission is not removed as incomplete. I can send a screenshot of the step and of the browser console.
+
+Where to send it: https://support.springernature.com/en/support/tickets/new?ticket_form=journal_contact_form
+
+Fill: email armin.kajevic@outlook.de, subject as above, role Author, affiliation Technische Hochschule Ingolstadt, journal The International Journal of Life Cycle Assessment, manuscript ID JLCA-S-26-01377, paste the text above, tick the captcha, submit.
