@@ -173,3 +173,9 @@ Journal of Forecasting uses Wiley Authors at https://authors.wiley.com/journal/f
 ## 24 December 2026, IJLCA ticket opened
 
 The Springer Nature journal contact form accepted the report of the Attach Files defect and returned ticket 12245703. The message states that the item type cannot be saved in any of the six drafts JLCA-S-26-01372 to JLCA-S-26-01377, that the progress bar reports Attach Files as missing and that no PDF can be built. The journal's reminder of 24 December gives three days before the incomplete submission is removed, and states that a submission is not withdrawn once the editorial office has been contacted about a problem. The ticket is therefore the record that stops the clock.
+
+## 24 December 2026, P10 submitted to the European Review of Economic History
+
+The manuscript was submitted through ScholarOne and the site issued manuscript number EREH-2026-209. The submission carries the article type Article, the title "Ownership transitions in the German automotive industry, 1937 to 2026: a dated event register and an exploratory capital-cycle application", the 98 word abstract, four keywords (ownership transitions, German automotive industry, corporate control, capital cycle) and the JEL codes G32, G21 and N24. The uploaded files are the manuscript PDF and the cover letter, the second marked as a supplementary file not for review. The declaration states no funding, no prior submission to the journal and no special issue, and it confirms the data and code sharing policy with the Data Availability Statement naming the Zenodo record 10.5281/zenodo.25017675.
+
+Two details are worth recording for the next submission on this platform. The keyword and JEL boxes are typeahead fields whose Add button only fires from the keyboard: type the term, press Tab and then Enter. The final Submit control opens a confirmation dialogue that is dismissed by the Yes button inside the dialogue, not by the page button that opened it.
